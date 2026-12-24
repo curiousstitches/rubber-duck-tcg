@@ -1416,12 +1416,186 @@ input.search{width:100%;background:var(--panel);border:1px solid var(--edge);
   color:var(--ink);border-radius:13px;padding:12px 15px;font-size:.94rem;
   margin-bottom:11px;outline:none}
 input.search:focus{border-color:var(--cyan)}
+/* ============ TILT RIPS STYLE REVEAL: MARKET VALUE + SELL BACK ============ */
+.rvvalue{font:800 .72rem 'Chakra Petch',system-ui;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--gold);min-height:1.15em;text-align:center;text-shadow:0 0 12px rgba(255,216,61,.35)}
+.rvacts{display:flex;gap:9px;width:100%;max-width:420px;justify-content:center;flex-wrap:wrap}
+.rvacts .btn{flex:1;min-width:128px;max-width:300px!important}
+#rvSell{background:linear-gradient(96deg,#ffd83d,#ff9a3d);color:#1a1204;
+  box-shadow:0 8px 26px rgba(255,216,61,.24);border:0;font:800 .9rem/1 'Chakra Petch',system-ui;
+  text-transform:uppercase;letter-spacing:.05em;border-radius:15px;padding:15px}
+#rvSell:active{transform:translateY(2px) scale(.99)}
+#rvSell[disabled]{opacity:.4;pointer-events:none}
+
+/* ============ POKÉMON-STYLE DUCK DUEL ============ */
+#v-battle2{padding-bottom:28px}
+.pk-topbar{background:linear-gradient(160deg,rgba(22,30,58,.9),rgba(12,16,34,.82))!important}
+.pk-teamhp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:7px}
+.pk-thp{display:flex;align-items:center;gap:6px;font:800 .58rem 'Chakra Petch',system-ui;letter-spacing:.08em;color:var(--dim)}
+.pk-thp .hpbig{flex:1;height:8px}
+.pk-thp b{font:800 .7rem 'Outfit',system-ui;color:var(--ink);min-width:30px;text-align:right}
+.pk-thp.foe b{text-align:right}
+.pk-stadium{position:relative;border-radius:20px;overflow:hidden;padding:26px 10px 12px;margin-bottom:10px;
+  background:
+    radial-gradient(120% 95% at 50% 0%,rgba(72,98,190,.4),transparent 60%),
+    radial-gradient(120% 80% at 50% 100%,rgba(160,60,150,.28),transparent 60%),
+    repeating-linear-gradient(115deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px),
+    linear-gradient(180deg,#141d3a,#080c1a 55%,#141d3a);
+  border:1px solid #33406e;
+  box-shadow:inset 0 0 46px rgba(0,0,0,.55),0 14px 34px rgba(0,0,0,.45)}
+.pk-stadium::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(0,255,242,.5),rgba(255,67,224,.5),transparent)}
+.pk-arena-name{position:absolute;top:8px;left:0;right:0;text-align:center;z-index:4;
+  font:800 .54rem 'Chakra Petch',system-ui;letter-spacing:.14em;color:rgba(234,238,255,.6);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
+.pk-arena-bonus{color:var(--gold)}
+.pk-duel{display:flex;flex-direction:column;gap:7px;position:relative;z-index:2}
+.pk-side{display:flex;align-items:center;gap:9px;
+  background:linear-gradient(90deg,rgba(24,34,66,.82),rgba(18,26,52,.45));
+  border:1px solid rgba(74,96,160,.45);border-radius:15px;padding:8px 9px;position:relative}
+.pk-side.me{border-color:rgba(0,255,242,.28)}
+.pk-side.foe{flex-direction:row-reverse;
+  background:linear-gradient(270deg,rgba(52,22,48,.75),rgba(20,26,52,.4));
+  border-color:rgba(180,70,140,.35)}
+.pk-portrait{position:relative;flex:0 0 auto;width:82px;aspect-ratio:5/7;border-radius:11px;overflow:hidden;
+  border:2px solid #3a4a86;background:#0b0f1e;
+  box-shadow:0 8px 20px rgba(0,0,0,.6),0 0 16px var(--glow,rgba(0,0,0,0));
+  transition:transform .2s;z-index:2}
+.pk-side.foe .pk-portrait{border-color:#5a3a7a}
+.pk-portrait.r5{border-color:#ffd83d}
+.pk-portrait.r4{border-color:#ff43e0}
+.pk-portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.pk-portrait.dead{opacity:.45;filter:grayscale(1)}
+.pk-portrait .pk-el{position:absolute;top:3px;left:3px;font:800 .42rem 'Chakra Petch',system-ui;
+  letter-spacing:.05em;padding:2px 5px;border-radius:99px;background:rgba(6,8,16,.86);
+  border:1px solid var(--el,#8b95bd);color:var(--el,#fff);max-width:calc(100% - 6px);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-hpwrap{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.pk-side.foe .pk-hpwrap{align-items:flex-end;text-align:right}
+.pk-cname{font:800 .8rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.03em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;line-height:1.15}
+.pk-sub{font:700 .52rem 'Chakra Petch',system-ui;color:var(--dim);letter-spacing:.03em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.pk-hpbar{width:100%;height:11px;border-radius:99px;background:#0a0e1c;border:1px solid #2d3a68;
+  overflow:hidden;position:relative}
+.pk-hpbar i{display:block;height:100%;border-radius:99px;transition:width .55s cubic-bezier(.3,1,.4,1);
+  background:linear-gradient(90deg,#3dff9e,#00fff2);box-shadow:0 0 10px rgba(0,255,242,.45)}
+.pk-side.foe .pk-hpbar i{background:linear-gradient(90deg,#ffd83d,#ff5a5a);box-shadow:0 0 10px rgba(255,90,90,.4)}
+.pk-hpnum{font:800 .6rem 'Outfit',system-ui;color:var(--dim)}
+.pk-hpnum b{font:900 .82rem 'Chakra Petch',system-ui;color:var(--ink)}
+.pk-meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.pk-side.foe .pk-meta{flex-direction:row-reverse}
+.pk-energy{display:flex;gap:1px;font-size:.62rem;line-height:1}
+.pk-energy>span{opacity:.2;filter:grayscale(1);transition:.2s}
+.pk-energy>span.on{opacity:1;filter:none;text-shadow:0 0 8px #ffd83d}
+.pk-statuses{display:flex;gap:3px;flex-wrap:wrap}
+.pk-st{font:800 .42rem 'Chakra Petch',system-ui;padding:1px 5px;border-radius:99px;
+  letter-spacing:.05em;text-transform:uppercase;line-height:1.5}
+.pk-st.burn{background:rgba(255,120,40,.2);color:#ff9a4d;border:1px solid #a34a1a}
+.pk-st.poison{background:rgba(61,255,158,.16);color:#8dffc4;border:1px solid #2a8a5c}
+.pk-st.freeze{background:rgba(120,200,255,.18);color:#9fe0ff;border:1px solid #357aa8}
+.pk-st.regen{background:rgba(0,255,242,.14);color:#63f7ff;border:1px solid #1e7a80}
+.pk-st.weaken{background:rgba(180,120,255,.18);color:#c9a8ff;border:1px solid #5a3a9a}
+.pk-st.guard{background:rgba(255,216,61,.16);color:#ffd83d;border:1px solid #8a7016}
+.pk-bench{display:flex;gap:4px;flex:0 0 auto;align-self:center}
+.pk-bmini{position:relative;width:30px;aspect-ratio:5/7;border-radius:6px;overflow:hidden;
+  border:1.5px solid #33406e;background:#0b0f1e;cursor:pointer;transition:.15s;flex:0 0 auto}
+.pk-bmini img{width:100%;height:100%;object-fit:cover;display:block}
+.pk-bmini.act{border-color:var(--cyan);box-shadow:0 0 8px rgba(0,255,242,.55)}
+.pk-bmini.dead{filter:grayscale(1) brightness(.42);cursor:default}
+.pk-bmini.dead::after{content:"✖";position:absolute;inset:0;display:flex;align-items:center;
+  justify-content:center;font-size:.62rem;color:#ff7a7a}
+.pk-bmini i{position:absolute;left:0;bottom:0;height:3px;background:#3dff9e;display:block}
+.pk-side.foe .pk-bmini{cursor:default}
+.pk-bmini:active:not(.dead){transform:scale(.9)}
+.pk-vsline{display:flex;align-items:center;justify-content:center;gap:8px;
+  font:900 .58rem 'Chakra Petch',system-ui;color:var(--gold);letter-spacing:.18em}
+.pk-vsline::before,.pk-vsline::after{content:"";flex:1;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,216,61,.45),transparent)}
+.pk-portrait.pk-lunge-l{animation:pkLungeL .55s cubic-bezier(.3,.7,.3,1)}
+.pk-portrait.pk-lunge-r{animation:pkLungeR .55s cubic-bezier(.3,.7,.3,1)}
+@keyframes pkLungeL{0%{transform:none}42%{transform:translate(24px,-10px) scale(1.13) rotate(3deg)}100%{transform:none}}
+@keyframes pkLungeR{0%{transform:none}42%{transform:translate(-24px,-10px) scale(1.13) rotate(-3deg)}100%{transform:none}}
+.pk-portrait.pk-hit{animation:pkHit .46s ease-out}
+@keyframes pkHit{0%{filter:brightness(2.6) saturate(1.4)}18%{transform:translate(-7px,0)}36%{transform:translate(7px,0)}
+  54%{transform:translate(-4px,0)}72%{transform:translate(3px,0)}100%{transform:none;filter:none}}
+.pk-portrait.pk-guardfx{animation:pkGuardFx .6s ease-out}
+@keyframes pkGuardFx{0%{box-shadow:0 0 0 0 rgba(255,216,61,.85),0 0 16px var(--glow,transparent)}
+  100%{box-shadow:0 0 0 15px rgba(255,216,61,0),0 0 16px var(--glow,transparent)}}
+.pk-portrait.pk-faint{animation:pkFaint .72s ease-in forwards}
+@keyframes pkFaint{0%{opacity:1}35%{filter:brightness(2.2) grayscale(.6);transform:scale(1.04) rotate(-4deg)}
+  100%{transform:translateY(26px) rotate(12deg) scale(.66);opacity:0;filter:grayscale(1)}}
+.pk-float{position:absolute;z-index:20;pointer-events:none;
+  font:900 1.55rem 'Chakra Petch',system-ui;text-shadow:0 0 10px currentColor,0 3px 0 rgba(0,0,0,.85);
+  animation:pkFloat 1s ease-out forwards}
+@keyframes pkFloat{0%{opacity:0;transform:translateY(6px) scale(.5)}
+  18%{opacity:1;transform:translateY(-8px) scale(1.25)}
+  100%{opacity:0;transform:translateY(-54px) scale(1)}}
+.pk-callout{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);z-index:25;pointer-events:none;
+  font:900 .92rem 'Chakra Petch',system-ui;letter-spacing:.06em;text-transform:uppercase;
+  padding:6px 15px;border-radius:99px;background:rgba(6,8,16,.88);border:1px solid currentColor;
+  text-shadow:0 0 10px currentColor;opacity:0;white-space:nowrap;animation:pkCall 1.15s ease-out forwards;
+  max-width:94vw}
+@keyframes pkCall{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}
+  15%{opacity:1;transform:translate(-50%,-50%) scale(1.14)}
+  75%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  100%{opacity:0;transform:translate(-50%,-64%) scale(.9)}}
+.pk-moves{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
+.pk-move{position:relative;text-align:left;border-radius:14px;padding:9px 10px;border:1px solid #2c3a68;
+  background:linear-gradient(150deg,#1a2444,#0f152b);color:var(--ink);font-family:'Outfit',system-ui,sans-serif;
+  display:flex;flex-direction:column;gap:4px;transition:.14s;overflow:hidden;cursor:pointer}
+.pk-move:active{transform:scale(.97)}
+.pk-move.strike{border-color:#7a3a4a;background:linear-gradient(150deg,#3a1c2c,#1a1024)}
+.pk-move.sig{border-color:#5a4a9a;background:linear-gradient(150deg,#251d55,#120f2c)}
+.pk-move.guard{border-color:#3d6a58;background:linear-gradient(150deg,#12302a,#0d1a22)}
+.pk-move[disabled]{opacity:.36;pointer-events:none;filter:grayscale(.4)}
+.pk-mv-top{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%}
+.pk-mv-top b{font:800 .7rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-mv-cost{font:800 .56rem 'Chakra Petch',system-ui;color:#ffd83d;flex:0 0 auto;letter-spacing:.02em}
+.pk-move small{font-size:.58rem;line-height:1.3;color:var(--dim);display:block}
+.pk-efftag{font:800 .5rem 'Chakra Petch',system-ui;padding:1px 6px;border-radius:99px;align-self:flex-start;
+  letter-spacing:.04em;text-transform:uppercase}
+.pk-efftag.up{background:rgba(61,255,158,.16);color:#8dffc4}
+.pk-efftag.down{background:rgba(255,90,90,.16);color:#ff9a9a}
+.pk-efftag.even{background:rgba(139,149,189,.14);color:var(--dim)}
+.pk-trainers{margin-bottom:8px}
+.pk-trainers h4{font:800 .56rem 'Chakra Petch',system-ui;letter-spacing:.1em;color:var(--dim);
+  margin:0 0 5px;text-transform:uppercase}
+.pk-items{display:flex;gap:6px;overflow-x:auto;padding-bottom:3px;scrollbar-width:none}
+.pk-items::-webkit-scrollbar{display:none}
+.pk-item{flex:0 0 auto;width:118px;text-align:left;border-radius:11px;border:1px solid #2c3a68;
+  background:linear-gradient(155deg,#14243a,#0d1526);padding:7px 8px;display:flex;flex-direction:column;
+  gap:2px;cursor:pointer;transition:.15s;font-family:'Outfit',system-ui,sans-serif;color:var(--ink)}
+.pk-item b{font:800 .58rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
+.pk-item small{font-size:.53rem;line-height:1.25;color:var(--dim);flex:1;display:block}
+.pk-item em{font:800 .48rem 'Chakra Petch',system-ui;color:#3dff9e;font-style:normal;text-transform:uppercase;letter-spacing:.04em}
+.pk-item.staged{border-color:#3dff9e;box-shadow:0 0 12px rgba(61,255,158,.4);transform:translateY(-2px)}
+.pk-item.spent{opacity:.32;pointer-events:none}
+.pk-item[disabled]{opacity:.45;pointer-events:none}
+.pk-hint{font:700 .68rem 'Outfit',system-ui;color:var(--dim);text-align:center;min-height:1.2em;
+  margin-bottom:8px;line-height:1.45}
+.pk-hint b{color:var(--gold)}
+#b2Log.pk-log{background:#080b16;border:1px solid var(--edge);border-radius:13px;padding:10px 11px;
+  max-height:128px;overflow-y:auto;font-size:.72rem;line-height:1.6;color:var(--dim)}
+#b2Log.pk-log .win{color:var(--gold);font-weight:800}
+.b2iconbtn{color:#ff9a9a}
+@media (max-width:400px){
+  .pk-portrait{width:66px}
+  .pk-bmini{width:24px}
+  .pk-cname{font-size:.7rem}
+  .pk-side{gap:6px;padding:7px}
+  .pk-mv-top b{font-size:.62rem}
+  .pk-move{padding:8px 8px}
+  .pk-float{font-size:1.3rem}
+  .pk-callout{font-size:.78rem}
+}
 </style>
 </head><body>
 <script>
 // ---- cache-busting: if this page is stale, force a real reload ----
 (function(){
-  var myVersion = "0f915bf5f641";
+  var myVersion = "7c4e9a1b2d63";
   fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })
     .then(function(r){ return r.text(); })
     .then(function(latest){
@@ -1637,9 +1811,8 @@ input.search:focus{border-color:var(--cyan)}
       <div class="hd"><h2>Battle</h2><span>Pick a mode</span></div>
       <div class="panel">
         <h3>How it works</h3>
-        <p>Five duck slots each, face down. Pick one and declare <b>attack</b> or
-           <b>defend</b> — neither of you sees the other's choice until you both commit.
-           A beaten duck goes to the graveyard and its own value comes off your health.</p>
+        <p>Your <b>3 strongest ducks</b> form a team. Each duck has its own HP and ⚡ energy.
+           Each turn pick a move: <b>Strike</b> (1⚡), your duck's <b>Signature</b> ability (2⚡), <b>Guard</b> (+1⚡, take less damage) or <b>Switch</b> to a bench duck. Faster ducks act first, and elements hit harder or weaker based on type. Knock out all 3 opposing ducks to win.</p>
       </div>
       <div class="panel" id="battleOnlinePanel">
         <h3><span class="lbLiveDot"></span>Online Now</h3>
@@ -1650,60 +1823,32 @@ input.search:focus{border-color:var(--cyan)}
     </div>
   </section>
 
-  <!-- ============ BATTLE 2 (test mode -- new mechanic) ============ -->
+  <!-- ============ BATTLE — DUCK DUEL (Pokémon-style) ============ -->
   <section class="view" id="v-battle2">
-    <div class="b2topbar">
+    <div class="b2topbar pk-topbar">
       <div class="b2topbar-row">
-        <h2>⚔️ Battle</h2>
+        <h2>⚔️ Duck Duel</h2>
         <span id="b2TurnLabel">Turn 1</span>
         <span class="b2arenaIcon" id="b2ArenaBanner" title=""></span>
         <button class="b2iconbtn danger" id="b2Concede" title="Concede match">🏳️</button>
       </div>
-      <div class="b2hpCompact">
-        <div class="b2hpRow"><span class="hpname">FOE</span><span class="hpbig"><i id="b2FoeHp" style="width:100%"></i></span><b id="b2FoeHpNum">800</b>
-          <span class="b2pileMini" id="b2FoeGravePile">⚰️<b id="b2FoeGraveNum">0</b></span>
-          <span class="b2pileMini" id="b2FoeDeckPile">🂠<b id="b2FoeDeckNum">0</b></span></div>
-        <div class="b2hpRow"><span class="hpname">YOU</span><span class="hpbig"><i id="b2MyHp" style="width:100%"></i></span><b id="b2MyHpNum">800</b>
-          <span class="b2pileMini" id="b2MyDeckPile">🂠<b id="b2MyDeckNum">0</b></span>
-          <span class="b2pileMini" id="b2MyGravePile">⚰️<b id="b2MyGraveNum">0</b></span></div>
+      <div class="pk-teamhp">
+        <div class="pk-thp foe"><span>FOE</span><span class="hpbig"><i id="pkFoeTeamHp" style="width:100%"></i></span><b id="pkFoeTeamNum">0</b></div>
+        <div class="pk-thp me"><span>YOU</span><span class="hpbig"><i id="pkMyTeamHp" style="width:100%"></i></span><b id="pkMyTeamNum">0</b></div>
       </div>
     </div>
 
-    <div class="b2card" id="b2Card" style="display:none">
-      <button class="btn ghost" id="b2CardClose" style="float:right;padding:5px 10px">✕</button>
-      <div id="b2CardBody"></div>
+    <div id="pkStage" class="pk-stadium"></div>
+
+    <div class="pk-moves" id="pkMoves"></div>
+
+    <div class="pk-trainers" id="pkItemsWrap">
+      <h4>🎒 Trainer items — free to use, one per turn</h4>
+      <div class="hand pk-items" id="pkItemHand"></div>
     </div>
 
-    <div id="b2Scene" class="b2scene">
-      <div class="b2side foe" id="b2FoeSide">
-        <div class="b2label">Opponent's Field</div>
-        <div class="b2row" id="b2FoeRow">
-          <div class="b2hidden">🔒 Hidden until both players are ready</div>
-        </div>
-      </div>
-      <div class="b2side mine">
-        <div class="b2label">Your Field</div>
-        <div class="b2row" id="b2MyRow"></div>
-      </div>
-      <div id="b2DuelStage" class="b2duelstage">
-        <div class="b2cardsRow">
-          <div class="b2duelcard mine" id="b2DuelMine"></div>
-          <div class="b2duelvs">⚔️</div>
-          <div class="b2duelcard foe" id="b2DuelFoe"></div>
-        </div>
-        <div class="b2diceRow">
-          <div class="b2diecol">
-            <div class="b2die mine" id="b2DieMine">?</div>
-            <div class="b2dietag" id="b2DieTagMine"></div>
-          </div>
-          <div class="b2diecol">
-            <div class="b2die foe" id="b2DieFoe">?</div>
-            <div class="b2dietag" id="b2DieTagFoe"></div>
-          </div>
-        </div>
-        <div class="b2duelresult" id="b2DuelResult"></div>
-      </div>
-    </div>
+    <div class="pk-hint" id="pkHint"></div>
+    <div id="b2Log" class="pk-log"></div>
 
     <div id="b2EndPanel" class="b2endpanel" style="display:none">
       <div class="b2endtitle" id="b2EndTitle"></div>
@@ -1713,25 +1858,6 @@ input.search:focus{border-color:var(--cyan)}
         <button class="btn" id="b2EndRematch">Rematch</button>
       </div>
     </div>
-
-    <div class="b2stance" id="b2StanceRow" style="display:none">
-      <button class="b2stancebtn on" id="b2StanceAttack" data-s="attack">⚔️ Attack</button>
-      <button class="b2stancebtn" id="b2StanceDefend" data-s="defend">🛡️ Defend</button>
-    </div>
-    <div class="b2status" id="b2Status"></div>
-
-    <div class="adBtns" style="grid-template-columns:1fr">
-      <button class="btn ghost" id="b2ScoutBtn" style="display:none;margin-bottom:8px">🔭 Scout (50 💩) — reveal one enemy card</button>
-      <button class="btn" id="b2ReadyBtn">✅ Ready</button>
-    </div>
-
-    <div class="handhead">
-      <span>YOUR HAND · <b id="b2HandCount">0</b></span>
-      <span id="b2PlacementsLeft">3 placements left</span>
-    </div>
-    <div class="hand" id="b2Hand"></div>
-
-    <div id="b2Log" style="margin-top:10px"></div>
   </section>
   <section class="view" id="v-deck">
     <div class="hd"><h2>Your deck</h2><span id="deckCount">0 / 50</span></div>
@@ -1855,7 +1981,11 @@ input.search:focus{border-color:var(--cyan)}
   <div class="rvcount" id="rvCount"></div>
   <div id="revealSlot"></div>
   <div class="rvhit" id="rvHit"></div>
-  <button class="btn" id="rvNext" style="max-width:300px">Next</button>
+  <div class="rvvalue" id="rvValue"></div>
+  <div class="rvacts" id="rvActs">
+    <button class="btn ghost" id="rvSell" style="max-width:300px">Sell back</button>
+    <button class="btn" id="rvNext" style="max-width:300px">Keep · Next</button>
+  </div>
   <div id="packSummary" class="packSummary" style="display:none">
     <h3>Pack Complete</h3>
     <div id="packSummaryGrid" class="psgrid"></div>
@@ -2021,6 +2151,9 @@ function odds(){
 
 /* what a duplicate sells for */
 const SELL = {1:25, 2:60, 3:150, 4:400, 5:1200};
+/* Tilt Rips style: every pull shows a in-game card value, and you can sell it back for 90% */
+function marketValue(d){ return Math.round((SELL[d.rarity] || 25) * (d.variant ? 1.8 : 1)); }
+function sellbackValue(d){ return Math.round(marketValue(d) * 0.9); }
 
 /* ---------------- pack types ---------------- */
 const PACKS = [
@@ -2155,33 +2288,28 @@ function startPresence(){
   }catch(e){ /* presence is a nice-to-have, never block the game over it */ }
 }
 
-/* ============ BATTLE 2 -- new mechanic (test mode) ============ */
+/* ============ BATTLE — POKÉMON-STYLE DUCK DUEL ============ */
 let B2 = null;
+let PK_TIMERS = [];
+let pkPollTimer = null;
+function pkSleep(ms){ return new Promise(r => { const t = setTimeout(r, ms); PK_TIMERS.push(t); }); }
+function pkClearTimers(){ PK_TIMERS.forEach(t => clearTimeout(t)); PK_TIMERS = []; }
+function pkRnd(){ return Math.random(); }
 
-function b2DrawOne(fromMy){
-  const deck = fromMy ? B2.myDeck : B2.foeDeck;
-  const hand = fromMy ? B2.myHand : B2.foeHand;
-  if(!deck.length) return false;
-  hand.push(deck.pop());
-  return true;
-}
+const PK_MAX_ENERGY = 3;
+const PK_COST = { strike: 1, signature: 2, guard: 0, switch: 0 };
 
-const B2_ABILITY_CATEGORY = {
+const PK_ABILITY_CATEGORY = {
   burn:'empower', poison:'empower', bleed:'empower', flare:'empower', crush:'empower',
   sharpen:'empower', overload:'empower', melt:'empower', hack:'empower', shatter:'empower',
-  erase:'empower', chain:'empower', split:'empower', swarm:'empower', jolt:'empower', gust:'empower',
-  freeze:'weaken', stun:'weaken', blind:'weaken', confuse:'weaken', curse:'weaken',
-  hex:'weaken', pressure:'weaken', lull:'weaken', wash:'weaken', smother:'weaken',
+  erase:'empower', chain:'empower', split:'empower', swarm:'empower', jolt:'empower',
+  gust:'empower', charge:'empower', pressure:'weaken',
+  freeze:'control', stun:'control', blind:'control', confuse:'control',
+  curse:'weaken', hex:'weaken', lull:'weaken', wash:'weaken', smother:'weaken',
   shield:'shield', armor:'shield', warp:'shield', phase:'shield', reflect:'shield',
   refract:'shield', dazzle:'shield', rewind:'shield', clash:'shield', spectrum:'shield',
   regen:'heal', drain:'heal', siphon:'heal', soothe:'heal',
 };
-function b2AbilityEffect(card){
-  if(!card || !card.ability) return null;
-  const cat = B2_ABILITY_CATEGORY[card.ability];
-  if(!cat) return null;
-  return { category: cat, name: card.abilityName || card.ability };
-}
 
 const B2_ARENAS = [
   { id:'tidal',  name:'Tidal Shallows',  theme:'tidal',  desc:'Tidal ducks hit 12% harder here.' },
@@ -2202,53 +2330,363 @@ function b2PickArena(matchId){
   return B2_ARENAS[Math.floor(Math.random()*B2_ARENAS.length)];
 }
 
-function b2Start(mode, foeDeck, foeName){
-  const online = !!foeDeck;
-  B2 = {
-    mode, myDeck: myPool(), foeDeck: online ? foeDeck.slice() : foePool(mode),
-    online, foeName: foeName || 'Opponent',
-    myHand: [], foeHand: [],
-    myField: [null,null,null,null,null], foeField: [null,null,null,null,null],
-    myGrave: [], foeGrave: [],
-    foeKnownField: [null,null,null,null,null],
-    turn: 1, placementsThisTurn: 0, maxPlacements: 3, placedThisTurn: [],
-    myReady: false, foeReady: false, selected: null,
-    myDuelist: [], foeDuelist: [], myStance: 'attack', foeStance: 'attack',
-    myHp: maxHp(), foeHp: maxHp(),
-    arena: b2PickArena(online ? (window.DuckNet && DuckNet.match ? DuckNet.match.id : null) : null),
+/* ---------------- small helpers ---------------- */
+function pkAbility(card){
+  if(!card || !card.ability) return null;
+  const cat = PK_ABILITY_CATEGORY[card.ability] || 'empower';
+  return { key: card.ability, cat, name: card.abilityName || card.ability,
+           text: card.abilityText || '' };
+}
+function pkArtOf(card){
+  if(card.isItem) return 'cards/items/' + (card.art || (card.name.toLowerCase().replace(/\s+/g,'_')+'_item.png'));
+  return 'cards/ducks/' + (card.hero || (card.name+'_hero.png'));
+}
+function pkMaxHpOf(card){ return Math.round(110 + (card.def||70)*1.5 + (card.rarity||1)*10); }
+function pkEff(attTheme, defTheme){
+  if(!attTheme || !defTheme) return 1;
+  const e = (typeof ELB === 'function') ? ELB(attTheme, defTheme) : 0;
+  return Math.max(0.5, Math.min(1.8, 1 + (e||0)));
+}
+function pkEffTag(eff){
+  if(eff >= 1.25) return '<span class="pk-efftag up">▲ super effective</span>';
+  if(eff <= 0.82) return '<span class="pk-efftag down">▼ not very effective</span>';
+  return '<span class="pk-efftag even">● neutral</span>';
+}
+function pkRngFromSeeds(a, b, turn){
+  let s = ((a|0) * 73856093 ^ (b|0) * 19349663 ^ (turn|0) * 83492791) >>> 0;
+  if(!s) s = 1;
+  return function(){
+    s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0;
+    return s / 4294967296;
   };
-  for(let i=0;i<7;i++) b2DrawOne(true);
-  for(let i=0;i<7;i++) b2DrawOne(false);
+}
 
-  $('#battleSetup').style.display = 'none';
-  $$('.view').forEach(v=>v.classList.remove('on'));
-  $('#v-battle2').classList.add('on');
-  document.body.classList.add('in-battle');
-  $('#b2Scene').classList.add('placing');
-  $('#b2Log').innerHTML = '';
-  const arenaBanner = document.getElementById('b2ArenaBanner');
-  if(arenaBanner){
-    arenaBanner.innerHTML = `📍 ${B2.arena.name}`;
-    arenaBanner.title = `${B2.arena.name} — ${B2.arena.desc}`;
+/* ---------------- team building ---------------- */
+function pkMakeFighter(card){
+  const hp = pkMaxHpOf(card);
+  return { card, hp, maxHp: hp, energy: 0, st: {}, guard: 0, shield: 0, boost: 0, fainted: false };
+}
+function pkBuildSide(list){
+  const arr = (list||[]).filter(Boolean);
+  let ducks = arr.filter(c => c && !c.isItem && c.hero);
+  const items = arr.filter(c => c && c.isItem);
+  let sorted = ducks.slice().sort((a,b) =>
+    ((b.atk||0)+(b.def||0)+(b.spd||0)) - ((a.atk||0)+(a.def||0)+(a.spd||0)));
+  if(!sorted.length && Array.isArray(S.dex) && S.dex.length){
+    sorted = S.dex.filter(d => d.rarity <= 2).slice(0,3);
   }
-  const scoutBtn = document.getElementById('b2ScoutBtn');
-  if(scoutBtn) scoutBtn.style.display = online ? 'none' : 'block';
-  b2UpdateHpBars();
-  b2Log(`<b>${mode.n}</b> begins${online?' against '+B2.foeName:''}. You drew 7 cards.`);
-  b2Log(`📍 Arena: <b>${B2.arena.name}</b> — ${B2.arena.desc}`);
-  b2Render();
+  return {
+    team: sorted.slice(0,3).map(pkMakeFighter),
+    hand: items.slice(0,3),
+    active: 0,
+    itemsUsed: {},
+  };
+}
+function pkActive(sideKey){
+  if(!B2) return null;
+  const side = B2[sideKey];
+  if(!side) return null;
+  return side.team[side.active] || null;
+}
+function pkTeamAlive(sideKey){
+  return B2[sideKey].team.filter(x => !x.fainted).length;
+}
+function pkTeamHp(sideKey){
+  return B2[sideKey].team.reduce((a,f) => a + Math.max(0, f.hp), 0);
+}
+function pkTeamMax(sideKey){
+  const m = B2[sideKey].team.reduce((a,f) => a + f.maxHp, 0);
+  return m || 1;
 }
 
-function b2Exit(){
-  if(B2 && B2.online && window.DuckNet && DuckNet.match){ DuckNet.leave().catch(()=>{}); NET=false; }
-  const endPanel = document.getElementById('b2EndPanel'); if(endPanel) endPanel.style.display='none';
-  $('#v-battle2').classList.remove('on');
-  $('#battleSetup').style.display = 'block';
-  $('#v-battle').classList.add('on');
-  document.body.classList.remove('in-battle');
-  B2 = null;
+/* ---------------- items (trainer cards) ---------------- */
+function pkItemSummary(item){
+  if(!item) return '';
+  const b = item.behaviour || '';
+  if(b === 'heal') return 'Heals the active duck for 25% HP';
+  if(b === 'shield' || b === 'evasion' || b === 'stability') return 'Shield: next hit taken is cut by 50%';
+  if(b === 'tempo' || b === 'insight' || b === 'utility') return '+1 energy and heals 15% HP';
+  if(b === 'control' || b === 'bind' || b === 'deception') return 'Weakens the foe: −20% attack for 2 turns';
+  if(b === 'aura' || b === 'growth' || b === 'surge' || b === 'burst' || b === 'ambush' || b === 'rally' || b === 'amplify') return 'Boost: next attack deals +30% damage';
+  return 'Boost: next attack deals +20% damage';
+}
+function pkApplyItem(sideKey, idx, notes){
+  const side = B2[sideKey];
+  if(!side || side.itemsUsed[idx]) return;
+  const item = side.hand[idx];
+  if(!item) return;
+  side.itemsUsed[idx] = true;
+  const f = pkActive(sideKey);
+  if(!f || f.fainted) return;
+  const who = sideKey === 'me' ? 'You' : 'Foe';
+  const b = item.behaviour || '';
+  if(b === 'heal'){
+    const h = Math.round(f.maxHp * 0.25);
+    f.hp = Math.min(f.maxHp, f.hp + h);
+    notes.push(`${who} use <b>${esc(item.name)}</b>: +${h} HP.`);
+  } else if(b === 'shield' || b === 'evasion' || b === 'stability'){
+    f.shield = 2;
+    notes.push(`${who} use <b>${esc(item.name)}</b>: shield raised.`);
+  } else if(b === 'tempo' || b === 'insight' || b === 'utility'){
+    f.energy = Math.min(PK_MAX_ENERGY, f.energy + 1);
+    const h = Math.round(f.maxHp * 0.15);
+    f.hp = Math.min(f.maxHp, f.hp + h);
+    notes.push(`${who} use <b>${esc(item.name)}</b>: +1 energy, +${h} HP.`);
+  } else if(b === 'control' || b === 'bind' || b === 'deception'){
+    const foe = pkActive(sideKey === 'me' ? 'foe' : 'me');
+    if(foe){ foe.st.weaken = 2; foe.st.weakenAmt = 0.2; }
+    notes.push(`${who} use <b>${esc(item.name)}</b>: foe weakened.`);
+  } else {
+    f.boost = (b === 'aura' || b === 'growth' || b === 'surge' || b === 'burst' || b === 'ambush' || b === 'rally' || b === 'amplify') ? 0.3 : 0.2;
+    notes.push(`${who} use <b>${esc(item.name)}</b>: next attack boosted.`);
+  }
 }
 
+/* ---------------- damage ---------------- */
+function pkCalcDamage(att, def, factor, ability, rng, notes){
+  const arena = B2 && B2.arena;
+  let dmg = (att.card.atk || 70) * factor;
+  const eff = pkEff(att.card.theme, def.card.theme);
+  if(arena && arena.theme && att.card.theme === arena.theme) dmg *= 1.12;
+  if(att.st.weaken > 0) dmg *= (1 - (att.st.weakenAmt || 0.2));
+  if(att.boost > 0){
+    const b = att.boost; dmg *= 1 + b; att.boost = 0;
+    notes.push(`Item boost: +${Math.round(b*100)}% power.`);
+  }
+  const crit = rng() < 0.08;
+  const roll = 0.9 + rng() * 0.2;
+  dmg *= roll * eff * (crit ? 1.5 : 1);
+  dmg *= 100 / (100 + (def.card.def || 70) * 0.4);
+
+  // defender passives (from its card ability)
+  const dab = pkAbility(def.card);
+  let dodged = false;
+  if(dab){
+    if(dab.key === 'armor' || dab.key === 'shield') dmg *= 0.88;
+    if((dab.key === 'phase' || dab.key === 'warp') && rng() < 0.15) dodged = true;
+  }
+  if(def.guard > 0) dmg *= 0.4;
+  if(def.shield > 0) dmg *= 0.5;
+
+  dmg = Math.max(1, Math.round(dmg));
+  if(dodged) dmg = 0;
+  return { dmg, eff, crit, dodged };
+}
+
+function pkApplySignature(att, def, ab, res, rng, notes){
+  if(!ab) return;
+  if(ab.cat === 'weaken'){
+    def.st.weaken = 2; def.st.weakenAmt = 0.2;
+    notes.push(`<b>${esc(def.card.name)}</b> is weakened (−20% attack, 2 turns).`);
+  } else if(ab.cat === 'shield'){
+    att.shield = 2;
+    notes.push(`<b>${esc(att.card.name)}</b> raises a shield (−50% next hit taken).`);
+  } else if(ab.cat === 'heal'){
+    const h = Math.round(att.maxHp * 0.15);
+    att.hp = Math.min(att.maxHp, att.hp + h);
+    notes.push(`<b>${esc(att.card.name)}</b> recovers ${h} HP.`);
+    if(ab.key === 'drain' || ab.key === 'siphon'){
+      const d = Math.round(res.dmg * 0.3);
+      if(d > 0){ att.hp = Math.min(att.maxHp, att.hp + d); notes.push(`Drain restores ${d} more HP.`); }
+    }
+  } else if(ab.cat === 'control'){
+    if(res.dmg > 0 && rng() < 0.4){
+      def.st.freeze = 1;
+      notes.push(`<b>${esc(def.card.name)}</b> is frozen and will skip its next action!`);
+    }
+  } else if(ab.cat === 'empower'){
+    if(ab.key === 'burn'){ def.st.burn = 2; notes.push(`<b>${esc(def.card.name)}</b> is burning!`); }
+    if(ab.key === 'poison' || ab.key === 'bleed'){ def.st.poison = 2; notes.push(`<b>${esc(def.card.name)}</b> is poisoned!`); }
+  }
+}
+
+/* ---------------- render ---------------- */
+function pkCardAnim(sideKey, cls, ms){
+  const el = document.getElementById(sideKey === 'me' ? 'pkMyPortrait' : 'pkFoePortrait');
+  if(!el) return;
+  el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
+  if(ms) setTimeout(() => { try{ el.classList.remove(cls); }catch(e){} }, ms);
+}
+function pkFloat(sideKey, text, color){
+  const stage = document.getElementById('pkStage');
+  const el = document.getElementById(sideKey === 'me' ? 'pkMyPortrait' : 'pkFoePortrait');
+  if(!stage || !el) return;
+  const pr = stage.getBoundingClientRect(), er = el.getBoundingClientRect();
+  const d = document.createElement('div');
+  d.className = 'pk-float';
+  d.textContent = text;
+  d.style.color = color || '#fff';
+  d.style.left = Math.max(4, er.left - pr.left + er.width/2 - 22) + 'px';
+  d.style.top = Math.max(18, er.top - pr.top) + 'px';
+  stage.appendChild(d);
+  setTimeout(() => { try{ d.remove(); }catch(e){} }, 1050);
+}
+function pkCallout(text, color){
+  const stage = document.getElementById('pkStage');
+  if(!stage) return;
+  const old = stage.querySelector('.pk-callout');
+  if(old) old.remove();
+  const d = document.createElement('div');
+  d.className = 'pk-callout';
+  d.textContent = text;
+  d.style.color = color || '#ffd83d';
+  stage.appendChild(d);
+  setTimeout(() => { try{ d.remove(); }catch(e){} }, 1250);
+}
+function pkStatusChips(f){
+  const out = [];
+  if(f.guard > 0) out.push('<span class="pk-st guard">Guarding</span>');
+  if(f.shield > 0) out.push('<span class="pk-st guard">Shield</span>');
+  if(f.boost > 0) out.push('<span class="pk-st regen">Charged</span>');
+  ['burn','poison','freeze','regen','weaken'].forEach(k => {
+    if(f.st[k] > 0) out.push(`<span class="pk-st ${k}">${k}${f.st[k] > 1 ? ' ' + f.st[k] : ''}</span>`);
+  });
+  return out.join('');
+}
+function pkSideHtml(sideKey, isFoe){
+  const side = B2[sideKey];
+  const f = side.team[side.active];
+  if(!f) return '';
+  const card = f.card;
+  const stars = '★'.repeat(card.rarity || 1);
+  const pct = Math.max(0, Math.round(f.hp / f.maxHp * 100));
+  const elCol = card.glow || '#8b95bd';
+  const energy = Array.from({length: PK_MAX_ENERGY}, (_,i) => `<span class="${i < f.energy ? 'on' : ''}">⚡</span>`).join('');
+  const bench = side.team.map((m, i) => {
+    const dead = m.fainted ? ' dead' : '';
+    const act = i === side.active ? ' act' : '';
+    const mpct = Math.max(0, Math.round(m.hp / m.maxHp * 100));
+    const tip = `${m.card.name} — ${Math.max(0,Math.round(m.hp))}/${m.maxHp} HP` + (!isFoe && !dead && !act ? ' · tap to switch' : '');
+    return `<div class="pk-bmini${act}${dead}" data-i="${i}" title="${esc(tip)}"><img src="${pkArtOf(m.card)}" alt="">${dead ? '' : `<i style="width:${mpct}%"></i>`}</div>`;
+  }).join('');
+  return `<div class="pk-side ${isFoe ? 'foe' : 'me'}">
+      <div class="pk-portrait r${card.rarity||1}${f.fainted ? ' dead' : ''}" id="${isFoe ? 'pkFoePortrait' : 'pkMyPortrait'}" style="--glow:${elCol}">
+        <img id="${isFoe ? 'pkFoeCard' : 'pkMyCard'}" src="${pkArtOf(card)}" alt="${esc(card.name)}">
+        <span class="pk-el" style="--el:${elCol}">${esc(card.elementLabel || (card.theme || '').toUpperCase() || 'DUCK')}</span>
+      </div>
+      <div class="pk-hpwrap">
+        <div class="pk-cname">${esc(card.name)} <span style="color:${elCol}">${stars}</span></div>
+        <div class="pk-sub">ATK ${card.atk || '–'} · DEF ${card.def || '–'} · SPD ${card.spd || '–'}</div>
+        <div class="pk-hpbar"><i style="width:${pct}%;${pct < 30 ? 'background:linear-gradient(90deg,#ff8a5a,#ff4a5a)' : ''}"></i></div>
+        <div class="pk-hpnum">HP <b>${Math.max(0, Math.round(f.hp))}</b> / ${f.maxHp}</div>
+        <div class="pk-meta"><span class="pk-energy" title="Energy">${energy}</span><span class="pk-statuses">${pkStatusChips(f)}</span></div>
+      </div>
+      <div class="pk-bench">${bench}</div>
+    </div>`;
+}
+function pkRender(){
+  if(!B2) return;
+  const stage = $('#pkStage');
+  if(!stage) return;
+  stage.innerHTML =
+    `<div class="pk-arena-name">📍 ${esc(B2.arena.name)}${B2.arena.theme ? ` · <span class="pk-arena-bonus">${esc(B2.arena.theme.toUpperCase())} +12%</span>` : ''}</div>` +
+    `<div class="pk-duel">${pkSideHtml('foe', true)}<div class="pk-vsline">VS</div>${pkSideHtml('me', false)}</div>`;
+
+  const myHp = pkTeamHp('me'), foeHp = pkTeamHp('foe');
+  const mh = $('#pkMyTeamHp'), fh = $('#pkFoeTeamHp');
+  if(mh) mh.style.width = Math.max(0, Math.round(myHp / pkTeamMax('me') * 100)) + '%';
+  if(fh) fh.style.width = Math.max(0, Math.round(foeHp / pkTeamMax('foe') * 100)) + '%';
+  const mn = $('#pkMyTeamNum'), fn = $('#pkFoeTeamNum');
+  if(mn) mn.textContent = Math.max(0, Math.round(myHp));
+  if(fn) fn.textContent = Math.max(0, Math.round(foeHp));
+
+  pkRenderMoves();
+  pkRenderItems();
+
+  $$('#pkStage .pk-side.me .pk-bmini').forEach(el => {
+    el.onclick = () => {
+      if(!B2 || B2.busy || B2.ready || B2.over) return;
+      const i = +el.dataset.i;
+      const m = B2.me.team[i];
+      if(!m || m.fainted || i === B2.me.active) return;
+      pkChooseAction({ type: 'switch', bench: i });
+    };
+  });
+}
+function pkRenderMoves(){
+  const box = $('#pkMoves');
+  if(!box || !B2) return;
+  const my = pkActive('me'), foe = pkActive('foe');
+  if(!my || !foe || my.fainted){ box.innerHTML = ''; pkRenderHint(); return; }
+  const ab = pkAbility(my.card);
+  const locked = B2.busy || B2.ready || B2.over;
+  const eff = pkEff(my.card.theme, foe.card.theme);
+  const tag = pkEffTag(eff);
+  const canStrike = my.energy >= 1 && !locked;
+  const canSig = my.energy >= 2 && !locked;
+  const hasBench = B2.me.team.some((m,i) => !m.fainted && i !== B2.me.active);
+  box.innerHTML =
+    `<button class="pk-move strike" id="pkMvStrike" ${canStrike ? '' : 'disabled'}>
+      <span class="pk-mv-top"><b>${esc(my.card.move || 'Strike')}</b><span class="pk-mv-cost">⚡1</span></span>
+      <small>Strike · ${esc(my.card.elementLabel || my.card.theme || '')} · power ${Math.round(my.card.atk || 70)}</small>
+      ${tag}
+    </button>
+    <button class="pk-move sig" id="pkMvSig" ${canSig ? '' : 'disabled'}>
+      <span class="pk-mv-top"><b>${esc(ab ? ab.name : 'Signature')}</b><span class="pk-mv-cost">⚡2</span></span>
+      <small>Signature · ${esc(ab && ab.text ? ab.text : 'a powerful technique')}</small>
+      ${tag}
+    </button>
+    <button class="pk-move guard" id="pkMvGuard" ${locked ? 'disabled' : ''}>
+      <span class="pk-mv-top"><b>Guard</b><span class="pk-mv-cost">+⚡</span></span>
+      <small>Brace: −60% damage this turn · +1 energy · heal 5% HP</small>
+      <span class="pk-efftag even">defensive</span>
+    </button>
+    <button class="pk-move guard" id="pkMvSwitch" ${locked || !hasBench ? 'disabled' : ''}>
+      <span class="pk-mv-top"><b>Switch</b><span class="pk-mv-cost">free</span></span>
+      <small>Tap a bench duck above, or press here to rotate to the next one</small>
+      <span class="pk-efftag even">uses your turn</span>
+    </button>`;
+  const s = $('#pkMvStrike'); if(s) s.onclick = () => pkChooseAction({ type: 'strike' });
+  const sg = $('#pkMvSig'); if(sg) sg.onclick = () => pkChooseAction({ type: 'signature' });
+  const g = $('#pkMvGuard'); if(g) g.onclick = () => pkChooseAction({ type: 'guard' });
+  const sw = $('#pkMvSwitch'); if(sw) sw.onclick = () => {
+    if(!B2 || B2.busy || B2.ready || B2.over) return;
+    const team = B2.me.team;
+    for(let k = 1; k < team.length; k++){
+      const i = (B2.me.active + k) % team.length;
+      if(i !== B2.me.active && !team[i].fainted){ pkChooseAction({ type: 'switch', bench: i }); return; }
+    }
+  };
+  pkRenderHint();
+}
+function pkRenderHint(){
+  const hint = $('#pkHint');
+  if(!hint || !B2) return;
+  if(B2.over){ hint.innerHTML = '&nbsp;'; return; }
+  if(B2.ready){ hint.innerHTML = '⏳ Waiting for opponent…'; return; }
+  if(B2.busy){ hint.innerHTML = '&nbsp;'; return; }
+  const my = pkActive('me');
+  const staged = (B2.stagedItem !== null && B2.stagedItem !== undefined) ? B2.me.hand[B2.stagedItem] : null;
+  hint.innerHTML = `Pick a move for <b>${esc(my ? my.card.name : 'your duck')}</b>` +
+    (staged ? ` · item staged: <b>${esc(staged.name)}</b>` : '') +
+    `<br>⚡ fills every turn. Guard earns energy. Faster ducks act first.`;
+}
+function pkRenderItems(){
+  const wrap = $('#pkItemsWrap'), box = $('#pkItemHand');
+  if(!wrap || !box || !B2) return;
+  if(!B2.me.hand.length){ wrap.style.display = 'none'; return; }
+  wrap.style.display = '';
+  const locked = B2.busy || B2.ready || B2.over;
+  box.innerHTML = B2.me.hand.map((it, i) => {
+    const used = !!B2.me.itemsUsed[i];
+    const staged = B2.stagedItem === i;
+    return `<button class="pk-item${staged ? ' staged' : ''}${used ? ' spent' : ''}" data-i="${i}" ${locked || used ? 'disabled' : ''}>
+      <b>${it.icon || '🧪'} ${esc(it.effect || it.name)}</b>
+      <small>${esc(pkItemSummary(it))}</small>
+      <em>${used ? 'used' : staged ? 'staged ✓ tap to cancel' : 'tap to stage'}</em>
+    </button>`;
+  }).join('');
+  box.querySelectorAll('.pk-item').forEach(el => {
+    el.onclick = () => {
+      if(!B2 || B2.busy || B2.ready || B2.over) return;
+      const i = +el.dataset.i;
+      if(B2.me.itemsUsed[i]) return;
+      B2.stagedItem = (B2.stagedItem === i) ? null : i;
+      SND.tap?.();
+      pkRenderItems(); pkRenderMoves();
+    };
+  });
+}
 function b2Log(html){
   const log = $('#b2Log');
   if(!log) return;
@@ -2258,669 +2696,470 @@ function b2Log(html){
   log.scrollTop = log.scrollHeight;
 }
 
-/* ============ 3D BATTLE SCENE (Three.js, free/open-source) ============ */
-function b2CameraTo(){ /* no-op: 3D camera system removed */ }
-
-
-function b2SetStance(s){
-  if(!B2 || B2.myReady) return;
-  B2.myStance = s;
-  document.getElementById('b2StanceAttack').classList.toggle('on', s==='attack');
-  document.getElementById('b2StanceDefend').classList.toggle('on', s==='defend');
-}
-
-function b2DuelistRoles(field, duelistIdxs){
-  const idxs = (duelistIdxs||[]).filter(i => field[i]);
-  if(!idxs.length) return { primary:null, support:null, primaryIdx:null, supportIdx:null };
-  const cards = idxs.map(i => ({ i, card: field[i].card }));
-  const ducks = cards.filter(c => !c.card.isItem);
-  const items = cards.filter(c => c.card.isItem);
-  if(ducks.length){
-    // a duck always fights, regardless of which slot was tapped first - items never fight directly
-    const primary = ducks[0];
-    const support = ducks[1] || items[0] || null;
-    return { primary: primary.card, support: support ? support.card : null,
-             primaryIdx: primary.i, supportIdx: support ? support.i : null };
+/* ---------------- start / exit ---------------- */
+function b2Start(mode, foeDeck, foeName){
+  const online = !!foeDeck && !!(window.DuckNet && DuckNet.match);
+  const mineList = (online && Array.isArray(window._onlineDeck) && window._onlineDeck.length)
+    ? window._onlineDeck.slice()
+    : myPool();
+  const foeList = online ? foeDeck.slice() : foePool(mode);
+  const mySide = pkBuildSide(mineList);
+  const foeSide = pkBuildSide(foeList);
+  if(!mySide.team.length || !foeSide.team.length){
+    toast('You need at least one duck card to battle'); return;
   }
-  // no duck selected: pure item pairing, both buffs apply but nothing fights this slot
-  return { primary:null, support: items[0] ? items[0].card : null,
-           primaryIdx:null, supportIdx: items[0] ? items[0].i : null,
-           secondaryItem: items[1] ? items[1].card : null, secondaryItemIdx: items[1] ? items[1].i : null };
+  const matchId = online ? DuckNet.match.id : null;
+  pkClearTimers();
+  clearInterval(pkPollTimer);
+  B2 = {
+    mode, online, foeName: foeName || 'Opponent',
+    me: mySide, foe: foeSide,
+    side: online ? (DuckNet.side || 'p1') : 'p1',
+    arena: b2PickArena(matchId),
+    turn: 1, busy: false, ready: false, over: false,
+    stagedItem: null, mySeed: 0, myLastAction: null,
+  };
+  $('#battleSetup').style.display = 'none';
+  $$('.view').forEach(v => v.classList.remove('on'));
+  $('#v-battle2').classList.add('on');
+  document.body.classList.add('in-battle');
+  const endPanel = document.getElementById('b2EndPanel'); if(endPanel) endPanel.style.display = 'none';
+  const pkStage = document.getElementById('pkStage');
+  if(pkStage) pkStage.innerHTML = '';
+  $('#b2Log').innerHTML = '';
+  const arenaBanner = document.getElementById('b2ArenaBanner');
+  if(arenaBanner){ arenaBanner.innerHTML = '📍 ' + B2.arena.name; arenaBanner.title = B2.arena.desc; }
+  b2Log(`<b>${esc(mode.n || mode.k || 'Battle')}</b> begins${online ? ' against ' + esc(B2.foeName) : ''}.`);
+  b2Log(`📍 <b>${esc(B2.arena.name)}</b> — ${B2.arena.desc}`);
+  b2Log(`🦆 Your team: ${mySide.team.map(f => '<b>' + esc(f.card.name) + '</b>').join(', ')}.`);
+  pkStartTurn(true);
 }
-
-function b2SelectDuelist(i){
-  if(!B2 || B2.myReady) return;
-  const slot = B2.myField[i];
-  if(!slot) return;
-  const idx = B2.myDuelist.indexOf(i);
-  if(idx >= 0){
-    B2.myDuelist.splice(idx, 1); // tap again to deselect
-  }else if(B2.myDuelist.length < 2){
-    B2.myDuelist.push(i);
-  }else{
-    B2.myDuelist.shift(); // already have 2 - the oldest choice cycles out
-    B2.myDuelist.push(i);
-  }
-  b2RenderFields();
+function b2Exit(){
+  clearInterval(pkPollTimer);
+  pkClearTimers();
+  if(B2 && B2.online && window.DuckNet && DuckNet.match){ DuckNet.leave().catch(()=>{}); NET = false; }
+  const endPanel = document.getElementById('b2EndPanel'); if(endPanel) endPanel.style.display = 'none';
+  $('#v-battle2').classList.remove('on');
+  $('#battleSetup').style.display = 'block';
+  $('#v-battle').classList.add('on');
+  document.body.classList.remove('in-battle');
+  B2 = null;
 }
-
-function b2AIPickDuelist(){
-  const options = B2.foeField.map((s,i)=> s ? i : -1).filter(i=>i>=0);
-  if(!options.length){ B2.foeDuelist = []; B2.foeReady = true; b2SyncKnownField(); return; }
-  // known opposing field gives the AI something real to weigh against, not a blind guess
-  const knownFoes = B2.myField.filter(s=>s).map(s=>s.card);
-  const ducks = options.filter(i => !B2.foeField[i].card.isItem);
-  const candidates = ducks.length ? ducks : options;
-  let best = candidates[0], bestScore = -Infinity;
-  candidates.forEach(i => {
-    const card = B2.foeField[i].card;
-    let score = card.atk || 0;
-    if(knownFoes.length){
-      const avgAdvantage = knownFoes.reduce((sum,foe) => sum + ELB(card.theme, foe.theme), 0) / knownFoes.length;
-      score += avgAdvantage * 40;
-    }
-    if(score > bestScore){ bestScore = score; best = i; }
+function pkStartTurn(first){
+  if(!B2 || B2.over) return;
+  ['me','foe'].forEach(k => {
+    const f = pkActive(k);
+    if(f && !f.fainted) f.energy = Math.min(PK_MAX_ENERGY, f.energy + 1);
   });
-  const picks = [best];
-  const supportOptions = options.filter(i => i !== best);
-  if(supportOptions.length){
-    // prefer an item for the free buff, otherwise a second duck for the stat bonus
-    const itemSupport = supportOptions.find(i => B2.foeField[i].card.isItem);
-    picks.push(itemSupport !== undefined ? itemSupport : supportOptions[0]);
-  }
-  B2.foeDuelist = picks;
-  const foeCard = B2.foeField[best].card;
-  const strongestKnown = knownFoes.length ? Math.max(...knownFoes.map(f=>f.atk||0)) : 0;
-  B2.foeStance = (foeCard.atk||0) < strongestKnown ? 'defend' : 'attack';
-  B2.foeReady = true; b2SyncKnownField();
+  B2.busy = false; B2.ready = false; B2.stagedItem = null;
+  const tl = $('#b2TurnLabel'); if(tl) tl.textContent = 'Turn ' + B2.turn;
+  if(!first) b2Log(`<b>— Turn ${B2.turn} —</b>`);
+  else b2Log(`<b>— Turn 1 —</b> Pick your move!`);
+  pkRender();
 }
 
-function b2Ready(){
-  if(!B2 || B2.myReady) return;
-  const roles = b2DuelistRoles(B2.myField, B2.myDuelist);
-  if(!roles.primary && B2.myField.some(s=>s)){
-    if(!confirm('You have no champion selected — your opponent may strike unopposed. Ready anyway?')) return;
+/* ---------------- player actions ---------------- */
+async function pkChooseAction(action){
+  if(!B2 || B2.busy || B2.ready || B2.over) return;
+  if(action.type === 'switch'){
+    const m = B2.me.team[action.bench];
+    if(!m || m.fainted || action.bench === B2.me.active) return;
+  } else if(action.type === 'strike' || action.type === 'signature'){
+    const my = pkActive('me');
+    const cost = PK_COST[action.type] || 0;
+    if(!my || my.energy < cost){ toast('Not enough energy'); return; }
   }
-  B2.myReady = true;
-  $('#b2Status').textContent = 'Waiting for opponent...';
-  const myRoll = rollD100('me');
-  if(B2.online){
-    b2OnlineSubmitAndWait(myRoll);
-  } else {
-    if(!B2.foeReady){ b2AIPlace(); b2AIPickDuelist(); }
-    setTimeout(() => b2StartDuel(myRoll), 500);
-  }
+  action.item = (B2.stagedItem === undefined) ? null : B2.stagedItem;
+  if(B2.online){ await pkOnlineSubmit(action); return; }
+  const foeAction = pkAIDecide();
+  await pkResolveTurn(action, foeAction, pkRnd);
 }
-
-async function b2OnlineSubmitAndWait(myRoll){
-  if(!window.DuckNet || !DuckNet.match) return;
-  const roles = b2DuelistRoles(B2.myField, B2.myDuelist);
-  const duelistCards = [roles.primary, roles.support].filter(Boolean);
-  await DuckNet.move(B2.turn, { duelist: duelistCards, placements: B2.placedThisTurn }, B2.myStance, myRoll);
-
-  const poll = setInterval(async () => {
-    const moves = await DuckNet.movesFor(B2.turn);
-    if(moves.length < 2) return;
-    clearInterval(poll);
+async function pkOnlineSubmit(action){
+  if(!window.DuckNet || !DuckNet.match){ toast('Connection lost'); return; }
+  B2.busy = true; B2.ready = true; B2.myLastAction = action;
+  const seed = 1 + Math.floor(Math.random() * 1000000000);
+  B2.mySeed = seed;
+  pkRender();
+  try{
+    await DuckNet.move(B2.turn, { active: B2.me.active, action }, action.type, seed);
+  }catch(e){
+    toast('Could not send your move — try again');
+    B2.busy = false; B2.ready = false; B2.myLastAction = null;
+    pkRender(); return;
+  }
+  pkPollOnline();
+}
+function pkPollOnline(){
+  clearInterval(pkPollTimer);
+  const turnAt = B2.turn;
+  pkPollTimer = setInterval(async () => {
+    if(!B2 || B2.over || B2.turn !== turnAt){ clearInterval(pkPollTimer); return; }
+    if(!window.DuckNet || !DuckNet.match){ clearInterval(pkPollTimer); return; }
+    let moves = [];
+    try{ moves = await DuckNet.movesFor(turnAt); }catch(e){ return; }
+    if(!moves || moves.length < 2) return;
     const foeMove = moves.find(m => m.player_id !== DuckNet.me.id);
     if(!foeMove) return;
-    (foeMove.card.placements||[]).forEach(p => { B2.foeField[p.slot] = { card: p.card, attacked:false }; });
-    B2.foeDuelist = [];
-    B2.foeStance = foeMove.stance === 'defend' ? 'defend' : 'attack';
-    (foeMove.card.duelist||[]).forEach(dCard => {
-      const idx = B2.foeField.findIndex(s => s && s.card && s.card.name === dCard.name);
-      if(idx>=0) B2.foeDuelist.push(idx);
-    });
-    B2.foeReady = true; b2SyncKnownField();
-    setTimeout(() => b2StartDuel(myRoll, foeMove.roll), 500);
-  }, 1200);
+    clearInterval(pkPollTimer);
+    if(!B2 || B2.over || B2.turn !== turnAt) return;
+    const fa = (foeMove.card && foeMove.card.action) || { type: foeMove.stance || 'guard', item: null };
+    const foeAction = Object.assign({ type: 'guard', item: null, bench: -1 }, fa);
+    const foeSeed = foeMove.roll | 0;
+    const seedP1 = B2.side === 'p1' ? B2.mySeed : foeSeed;
+    const seedP2 = B2.side === 'p1' ? foeSeed : B2.mySeed;
+    const rng = pkRngFromSeeds(seedP1, seedP2, turnAt);
+    await pkResolveTurn(B2.myLastAction, foeAction, rng);
+  }, 900);
 }
 
-function b2RollDiceVisual(rA, rB, onDone){
-  const dMine = $('#b2DieMine'), dFoe = $('#b2DieFoe');
-  dMine.classList.remove('rolling'); dFoe.classList.remove('rolling');
-  document.getElementById('b2DieTagMine').className = 'b2dietag';
-  document.getElementById('b2DieTagFoe').className = 'b2dietag';
-  void dMine.offsetWidth; void dFoe.offsetWidth; // restart animation
-  dMine.classList.add('rolling'); dFoe.classList.add('rolling');
-  let ticks = 0;
-  const spin = setInterval(() => {
-    dMine.textContent = 1 + Math.floor(Math.random()*100);
-    dFoe.textContent = 1 + Math.floor(Math.random()*100);
-    ticks++;
-    if(ticks > 9){
-      clearInterval(spin);
-      dMine.textContent = rA;
-      dFoe.textContent = rB;
-      const showTag = (el, roll) => {
-        const p = rollPower(roll);
-        el.textContent = p.tag ? p.tag : Math.round(p.mult*100)+'%';
-        el.className = 'b2dietag show ' + (roll===100?'crit':roll===1?'fumble':'normal');
-      };
-      showTag(document.getElementById('b2DieTagMine'), rA);
-      showTag(document.getElementById('b2DieTagFoe'), rB);
-      onDone && onDone();
-    }
-  }, 65);
-}
+/* ---------------- AI ---------------- */
+function pkAIDecide(){
+  const foe = pkActive('foe'), me = pkActive('me');
+  const side = B2.foe;
+  const action = { type: 'strike', bench: -1, item: null };
+  if(!foe || !me || foe.fainted || me.fainted) return action;
 
-function b2StartDuel(presetMyRoll, presetFoeRoll){
-  const sceneEl = document.getElementById('b2Scene');
-  if(sceneEl) sceneEl.scrollIntoView({behavior:'smooth', block:'start'});
-  const myRoles = b2DuelistRoles(B2.myField, B2.myDuelist);
-  const foeRoles = b2DuelistRoles(B2.foeField, B2.foeDuelist);
-  const myCard = myRoles.primary, foeCard = foeRoles.primary;
-  const rA = presetMyRoll!==undefined ? presetMyRoll : rollD100('me');
-  const rB = presetFoeRoll!==undefined ? presetFoeRoll : rollD100('foe');
-
-  $('#b2FoeSide').classList.add('fadeout');
-  $('#b2Scene').querySelector('.b2side.mine').classList.add('fadeout');
-  $('#b2Hand').parentElement.style.display = 'none';
-  const supportTag = c => c ? `<div class="b2support">+ ${c.name}</div>` : '';
-  $('#b2DuelMine').innerHTML = myCard
-    ? `<img src="${b2CardArt(myCard)}"><b>${myCard.name}</b>${supportTag(myRoles.support)}`
-    : `<div class="b2duelempty">No champion</div>${supportTag(myRoles.support)}`;
-  $('#b2DuelFoe').innerHTML = foeCard
-    ? `<img src="${b2CardArt(foeCard)}"><b>${foeCard.name}</b>${supportTag(foeRoles.support)}`
-    : `<div class="b2duelempty">No champion</div>${supportTag(foeRoles.support)}`;
-  $('#b2DuelResult').textContent = '';
-  $('#b2DuelStage').classList.add('clash');
-
-  b2RollDiceVisual(rA, rB, () => {
-    setTimeout(() => b2ResolveDuel(myRoles, foeRoles, rA, rB), 300);
+  // pick an item
+  let healIdx = -1, shieldIdx = -1, tempoIdx = -1, boostIdx = -1;
+  side.hand.forEach((it, i) => {
+    if(side.itemsUsed[i]) return;
+    const b = it.behaviour || '';
+    if(b === 'heal'){ if(healIdx < 0) healIdx = i; }
+    else if(b === 'shield' || b === 'evasion' || b === 'stability'){ if(shieldIdx < 0) shieldIdx = i; }
+    else if(b === 'tempo' || b === 'insight' || b === 'utility'){ if(tempoIdx < 0) tempoIdx = i; }
+    else if(boostIdx < 0) boostIdx = i;
   });
-}
+  const hpPct = foe.hp / foe.maxHp;
+  if(healIdx >= 0 && hpPct < 0.55) action.item = healIdx;
+  else if(shieldIdx >= 0 && hpPct < 0.7) action.item = shieldIdx;
+  else if(tempoIdx >= 0 && foe.energy < 2) action.item = tempoIdx;
+  else if(boostIdx >= 0 && foe.energy >= 1) action.item = boostIdx;
 
-function b2ThemeSynergy(card, field, duelistIdx){
-  if(!card || !card.theme) return 0;
-  let matches = 0;
-  field.forEach((s,i) => { if(i!==duelistIdx && s && s.card && s.card.theme===card.theme) matches++; });
-  return matches * 0.05; // +5% per other same-theme card on your own field
-}
+  const eff = pkEff(foe.card.theme, me.card.theme);
+  const est = (factor) => Math.round((foe.card.atk || 70) * factor * eff * 100 / (100 + (me.card.def || 70) * 0.4));
+  const strikeDmg = est(1.0), sigDmg = est(0.85);
 
-function b2ArenaBonus(card, arena){
-  if(!card || !arena || !arena.theme) return 0;
-  return card.theme === arena.theme ? 0.12 : 0;
-}
-
-function b2CalcPower(card, field, duelistIdx, roll, arena){
-  let power = card.atk * rollPower(roll).mult;
-  power *= (1 + b2ThemeSynergy(card, field, duelistIdx));
-  power *= (1 + b2ArenaBonus(card, arena));
-  const ability = b2AbilityEffect(card);
-  if(ability && ability.category==='empower') power *= 1.15;
-  return { power, ability };
-}
-
-function b2ApplySupportBonus(roles, side, abilityNotes, field){
-  // items always resolve first and get consumed; duck sidekicks contribute a standing bonus and stay on the field
-  let bonusPower = 0;
-  if(!roles.support) return bonusPower;
-  if(roles.support.isItem){
-    bonusPower += roles.support.value || 20;
-    abilityNotes.push(`${side} play <b>${roles.support.name}</b> first: ${roles.support.text||roles.support.effect||'a boost'}.`);
-    if(roles.supportIdx !== null && roles.supportIdx !== undefined && field[roles.supportIdx]){
-      field[roles.supportIdx] = null; // consumed - single use
-    }
-  }else{
-    bonusPower += Math.round((roles.support.atk||0) * 0.3);
-    abilityNotes.push(`${side} sidekick <b>${roles.support.name}</b> backs up the attack.`);
+  // sometimes switch to a better matchup when in trouble
+  const bench = side.team.map((m, i) => ({ m, i })).filter(x => !x.m.fainted && x.i !== side.active);
+  if(bench.length && hpPct < 0.5 && eff <= 0.85){
+    const better = bench.find(x => pkEff(x.m.card.theme, me.card.theme) >= 1.15);
+    if(better && pkRnd() < 0.5) return { type: 'switch', bench: better.i, item: action.item };
   }
-  return bonusPower;
-}
-
-function b2ResolveDuel(myRoles, foeRoles, rA, rB){
-  const myCard = myRoles.primary, foeCard = foeRoles.primary;
-  const resultEl = $('#b2DuelResult');
-  const mineEl = $('#b2DuelMine'), foeEl = $('#b2DuelFoe');
-  if(mineEl) mineEl.style.setProperty('--lunge','24px');
-  if(foeEl) foeEl.style.setProperty('--lunge','-24px');
-  if(mineEl) mineEl.classList.add('strike');
-  if(foeEl) foeEl.classList.add('strike');
-  const arena = B2.arena;
-  const abilityNotes = [];
-
-  // item supports resolve first and get consumed, regardless of how the duel goes
-  const myBonus = b2ApplySupportBonus(myRoles, 'You', abilityNotes, B2.myField);
-  const foeBonus = b2ApplySupportBonus(foeRoles, 'They', abilityNotes, B2.foeField);
-
-  if(myCard && foeCard){
-    const ebA = ELB(myCard.theme, foeCard.theme), ebB = ELB(foeCard.theme, myCard.theme);
-    const calcA = b2CalcPower(myCard, B2.myField, myRoles.primaryIdx, rA, arena);
-    const calcB = b2CalcPower(foeCard, B2.foeField, foeRoles.primaryIdx, rB, arena);
-    let pA = (calcA.power + myBonus) * (1+ebA), pB = (calcB.power + foeBonus) * (1+ebB);
-    if(calcA.ability && calcA.ability.category==='weaken'){ pB *= 0.85; abilityNotes.push(`${myCard.name}'s ${calcA.ability.name} weakens their foe.`); }
-    if(calcB.ability && calcB.ability.category==='weaken'){ pA *= 0.85; abilityNotes.push(`${foeCard.name}'s ${calcB.ability.name} weakens their foe.`); }
-    const mR = mineEl.getBoundingClientRect(), fR = foeEl.getBoundingClientRect();
-    fxBurst((mR.right+fR.left)/2, (mR.top+mR.bottom)/2, 'fire', 24);
-    if(pA===pB){
-      if(myCard.atk!==foeCard.atk){ if(myCard.atk>foeCard.atk) pA+=0.01; else pB+=0.01; }
-    }
-    if(pA>pB){
-      let dmg = Math.round(pA-pB);
-      if(B2.myStance==='defend') dmg = Math.round(dmg*0.5);   // I'm the winner defending -> I deal less
-      if(B2.foeStance==='defend') dmg = Math.round(dmg*0.5);  // foe is the loser defending -> they take less
-      if(calcB.ability && calcB.ability.category==='shield'){ dmg = Math.round(dmg*0.7); abilityNotes.push(`${foeCard.name}'s ${calcB.ability.name} softens the blow.`); }
-      B2.foeHp -= dmg;
-      B2.foeGrave.push({card: B2.foeField[foeRoles.primaryIdx].card, turn: B2.turn, lostTo: myCard.name});
-      B2.foeField[foeRoles.primaryIdx]=null;
-      resultEl.innerHTML = `<b>${myCard.name}</b> wins! (roll ${rA} vs ${rB}) — ${dmg} damage.`;
-      b2Log(`⚔️ <b>${myCard.name}</b> defeats <b>${foeCard.name}</b> — ${dmg} damage.`);
-    }else if(pB>pA){
-      let dmg = Math.round(pB-pA);
-      if(B2.foeStance==='defend') dmg = Math.round(dmg*0.5);  // foe is the winner defending -> they deal less
-      if(B2.myStance==='defend') dmg = Math.round(dmg*0.5);   // I'm the loser defending -> I take less
-      if(calcA.ability && calcA.ability.category==='shield'){ dmg = Math.round(dmg*0.7); abilityNotes.push(`${myCard.name}'s ${calcA.ability.name} softens the blow.`); }
-      B2.myHp -= dmg;
-      B2.myGrave.push({card: B2.myField[myRoles.primaryIdx].card, turn: B2.turn, lostTo: foeCard.name});
-      B2.myField[myRoles.primaryIdx]=null;
-      resultEl.innerHTML = `<b>${foeCard.name}</b> wins! (roll ${rB} vs ${rA}) — ${dmg} damage.`;
-      b2Log(`⚔️ Their <b>${foeCard.name}</b> defeats <b>${myCard.name}</b> — ${dmg} damage.`);
-    }else{
-      B2.myGrave.push({card: B2.myField[myRoles.primaryIdx].card, turn: B2.turn, lostTo: foeCard.name+' (tie)'});
-      B2.foeGrave.push({card: B2.foeField[foeRoles.primaryIdx].card, turn: B2.turn, lostTo: myCard.name+' (tie)'});
-      B2.myField[myRoles.primaryIdx]=null; B2.foeField[foeRoles.primaryIdx]=null;
-      resultEl.textContent = `Perfectly tied — both champions fall.`;
-      b2Log(`⚔️ Perfectly tied — both <b>${myCard.name}</b> and <b>${foeCard.name}</b> fall.`);
-    }
-    if(calcA.ability && calcA.ability.category==='heal'){ const h=Math.round(myCard.atk*0.15); B2.myHp=Math.min(maxHp(),B2.myHp+h); abilityNotes.push(`${myCard.name}'s ${calcA.ability.name} heals you for ${h}.`); }
-    if(calcB.ability && calcB.ability.category==='heal'){ const h=Math.round(foeCard.atk*0.15); B2.foeHp=Math.min(maxHp(),B2.foeHp+h); abilityNotes.push(`${foeCard.name}'s ${calcB.ability.name} heals them for ${h}.`); }
-  }else if(myCard && !foeCard){
-    const calcA = b2CalcPower(myCard, B2.myField, myRoles.primaryIdx, rA, arena);
-    let dmg = Math.round(calcA.power + myBonus);
-    if(B2.myStance==='defend') dmg = Math.round(dmg*0.5);
-    B2.foeHp -= dmg;
-    resultEl.innerHTML = `No opponent champion — <b>${myCard.name}</b> strikes their health for ${dmg}.`;
-    b2Log(`💥 <b>${myCard.name}</b> strikes unopposed for ${dmg}.`);
-    if(calcA.ability && calcA.ability.category==='heal'){ const h=Math.round(myCard.atk*0.15); B2.myHp=Math.min(maxHp(),B2.myHp+h); abilityNotes.push(`${myCard.name}'s ${calcA.ability.name} heals you for ${h}.`); }
-  }else if(foeCard && !myCard){
-    const calcB = b2CalcPower(foeCard, B2.foeField, foeRoles.primaryIdx, rB, arena);
-    let dmg = Math.round(calcB.power + foeBonus);
-    if(B2.foeStance==='defend') dmg = Math.round(dmg*0.5);
-    B2.myHp -= dmg;
-    resultEl.innerHTML = `No champion to defend — their <b>${foeCard.name}</b> strikes for ${dmg}.`;
-    b2Log(`💥 Their <b>${foeCard.name}</b> strikes unopposed for ${dmg}.`);
-    if(calcB.ability && calcB.ability.category==='heal'){ const h=Math.round(foeCard.atk*0.15); B2.foeHp=Math.min(maxHp(),B2.foeHp+h); abilityNotes.push(`${foeCard.name}'s ${calcB.ability.name} heals them for ${h}.`); }
-  }else{
-    resultEl.textContent = `Neither side had a champion this turn.`;
+  if(foe.energy >= 2){
+    if(sigDmg >= me.hp) return Object.assign(action, { type: 'signature' });
+    if(eff >= 1.0 || pkRnd() < 0.6) return Object.assign(action, { type: 'signature' });
   }
-  if(abilityNotes.length) abilityNotes.forEach(n => b2Log(`✨ ${n}`));
-  b2UpdateHpBars();
-  if(B2.online && window.DuckNet && DuckNet.match){
-    const p1hp = DuckNet.side==='p1' ? B2.myHp : B2.foeHp;
-    const p2hp = DuckNet.side==='p1' ? B2.foeHp : B2.myHp;
-    DuckNet.setHp(p1hp, p2hp, B2.turn+1).catch(()=>{});
+  if(foe.energy >= 1){
+    if(strikeDmg >= me.hp || hpPct > 0.3 || pkRnd() < 0.65) return Object.assign(action, { type: 'strike' });
+    return Object.assign(action, { type: 'guard' });
   }
-  const over = B2.myHp<=0 || B2.foeHp<=0;
-  if(over){ setTimeout(() => b2FinishMatch(B2.foeHp<=0), 1800); return; }
-  setTimeout(b2EndDuel, 2200);
+  return Object.assign(action, { type: 'guard' });
 }
 
-function b2EndDuel(){
-  $('#b2DuelStage').classList.remove('clash');
-  setTimeout(() => {
-    $('#b2FoeSide').classList.remove('fadeout');
-    $('#b2Scene').querySelector('.b2side.mine').classList.remove('fadeout');
-    $('#b2Hand').parentElement.style.display = '';
-    const topbar = document.querySelector('.b2topbar');
-    if(topbar) topbar.scrollIntoView({behavior:'smooth', block:'start'});
-    b2NextTurn();
-  }, 450);
+/* ---------------- faints / end ---------------- */
+function pkSendNext(sideKey){
+  const side = B2[sideKey];
+  const cur = side.team[side.active];
+  if(cur && !cur.fainted) return;
+  const next = side.team.findIndex(x => !x.fainted);
+  if(next >= 0){
+    side.active = next;
+    b2Log(`${sideKey === 'me' ? '🦆 You send' : '🦆 Foe sends'} out <b>${esc(side.team[next].card.name)}</b>!`);
+  }
+}
+async function pkHandleFaint(sideKey){
+  const f = pkActive(sideKey);
+  if(!f || !f.fainted) return false;
+  if(pkTeamAlive(sideKey) === 0) return true;
+  pkSendNext(sideKey);
+  pkRender();
+  await pkSleep(360);
+  return false;
+}
+async function pkEndBattle(won){
+  if(!B2 || B2.over) return;
+  B2.over = true; B2.busy = true;
+  b2Log(won ? '<span class="win">🏆 All opposing ducks fainted — you win!</span>'
+            : '<span class="win">All your ducks fainted — defeat.</span>');
+  pkRender();
+  await pkSleep(1100);
+  if(!B2) return;
+  b2FinishMatch(won);
 }
 
-function b2UpdateHpBars(){
-  const max = maxHp();
-  const my = Math.max(0,Math.round(B2.myHp/max*100));
-  const foe = Math.max(0,Math.round(B2.foeHp/max*100));
-  const myBar=$('#b2MyHp'), foeBar=$('#b2FoeHp');
-  if(myBar) myBar.style.width = my+'%';
-  if(foeBar) foeBar.style.width = foe+'%';
-  const myNum=$('#b2MyHpNum'), foeNum=$('#b2FoeHpNum');
-  if(myNum) myNum.textContent = Math.max(0,Math.round(B2.myHp));
-  if(foeNum) foeNum.textContent = Math.max(0,Math.round(B2.foeHp));
+/* ---------------- turn resolution ---------------- */
+async function pkResolveTurn(myAction, foeAction, rng){
+  if(!B2 || B2.over) return;
+  B2.busy = true; B2.ready = false; B2.myLastAction = null;
+  pkRender();
+
+  const p1Key = B2.side === 'p2' ? 'foe' : 'me';
+  const p2Key = p1Key === 'me' ? 'foe' : 'me';
+  const actOf = k => k === 'me' ? myAction : foeAction;
+
+  // 1. staged items resolve first, p1 then p2 (same order on both clients)
+  const usedItemNotes = [];
+  for(const k of [p1Key, p2Key]){
+    const a = actOf(k);
+    if(!a) continue;
+    if(a.item !== null && a.item !== undefined && !B2[k].itemsUsed[a.item]){
+      pkApplyItem(k, a.item, usedItemNotes);
+    }
+  }
+  B2.me.stagedItem = null; B2.foe.stagedItem = null;
+  if(usedItemNotes.length){
+    usedItemNotes.forEach(n => b2Log('🎒 ' + n));
+    pkRender();
+    await pkSleep(650);
+  }
+
+  // 2. speed decides who acts first (p1 wins speed ties on both clients)
+  const mySpd = (pkActive('me') || {card:{}}).card.spd || 50;
+  const foeSpd = (pkActive('foe') || {card:{}}).card.spd || 50;
+  let meFirst;
+  if(mySpd === foeSpd) meFirst = (B2.side !== 'p2');
+  else meFirst = mySpd > foeSpd;
+  const order = meFirst ? ['me','foe'] : ['foe','me'];
+
+  for(const k of order){
+    if(!B2 || B2.over) return;
+    const other = k === 'me' ? 'foe' : 'me';
+    const action = actOf(k) || { type: 'guard', item: null };
+    const att = pkActive(k), def = pkActive(other);
+    if(!att || att.fainted || !def) continue;
+
+    if(action.type === 'switch'){
+      const side = B2[k];
+      const target = side.team[action.bench];
+      if(target && !target.fainted && action.bench !== side.active){
+        side.active = action.bench;
+        b2Log(`🔄 ${k === 'me' ? 'You send' : 'Foe sends'} out <b>${esc(target.card.name)}</b>!`);
+        pkRender();
+        pkCardAnim(k, 'pk-guardfx', 600);
+        await pkSleep(600);
+      }
+      continue;
+    }
+
+    if(att.st.freeze > 0){
+      b2Log(`🧊 <b>${esc(att.card.name)}</b> is frozen solid and can't move!`);
+      pkCardAnim(k, 'pk-hit', 400);
+      await pkSleep(560);
+      continue;
+    }
+
+    if(action.type === 'guard'){
+      att.guard = 1;
+      att.energy = Math.min(PK_MAX_ENERGY, att.energy + 1);
+      const h = Math.round(att.maxHp * 0.05);
+      att.hp = Math.min(att.maxHp, att.hp + h);
+      b2Log(`🛡️ <b>${esc(att.card.name)}</b> braces (+1⚡, +${h} HP).`);
+      pkRender();
+      pkCardAnim(k, 'pk-guardfx', 600);
+      await pkSleep(560);
+      continue;
+    }
+
+    // strike or signature
+    const cost = PK_COST[action.type] || 1;
+    if(att.energy < cost){
+      att.guard = 1; att.energy = Math.min(PK_MAX_ENERGY, att.energy + 1);
+      b2Log(`🛡️ <b>${esc(att.card.name)}</b> is out of energy and braces.`);
+      pkRender();
+      await pkSleep(480);
+      continue;
+    }
+    att.energy -= cost;
+    const ab = pkAbility(att.card);
+    const isSig = action.type === 'signature';
+    let factor = isSig ? 0.85 : 1.0;
+    if(isSig && ab && ab.cat === 'empower') factor = 1.05;
+
+    pkRender();
+    pkCardAnim(k, k === 'me' ? 'pk-lunge-l' : 'pk-lunge-r', 560);
+    if(typeof SND !== 'undefined') SND.tap?.();
+    await pkSleep(260);
+
+    const notes = [];
+    const res = pkCalcDamage(att, def, factor, ab, rng, notes);
+    const label = isSig
+      ? `${esc(att.card.name)}'s <b>${esc(ab ? ab.name : 'Signature')}</b>`
+      : `${esc(att.card.name)}'s strike`;
+
+    if(res.dodged){
+      b2Log(`💨 ${label} — <b>${esc(def.card.name)}</b> dodged it!`);
+      pkRender();
+      pkCardAnim(other, 'pk-guardfx', 500);
+      pkCallout('DODGED!', '#9fe0ff');
+      await pkSleep(600);
+      continue;
+    }
+
+    const dmg = res.dmg;
+    def.hp = Math.max(0, def.hp - dmg);
+    if(isSig && ab) pkApplySignature(att, def, ab, res, rng, notes);
+
+    // reflect passive
+    const dab = pkAbility(def.card);
+    if(dab && (dab.key === 'reflect' || dab.key === 'refract') && dmg > 0){
+      const refl = Math.max(1, Math.round(dmg * 0.15));
+      att.hp = Math.max(0, att.hp - refl);
+      notes.push(`<b>${esc(def.card.name)}</b> reflects ${refl} damage back!`);
+    }
+
+    const eff = res.eff;
+    const effTxt = eff >= 1.25 ? ' — super effective!' : eff <= 0.82 ? ' — not very effective…' : '';
+    b2Log(`⚔️ ${label} hits <b>${esc(def.card.name)}</b> for <b>${dmg}</b>${res.crit ? ' (critical!)' : ''}${effTxt}`);
+    if(notes.length) notes.forEach(n => b2Log('✨ ' + n));
+
+    pkRender();
+    pkFloat(other, '-' + dmg, res.crit ? '#ffd83d' : eff >= 1.25 ? '#ff6b6b' : '#ffffff');
+    pkCardAnim(other, 'pk-hit', 450);
+    if(res.crit) pkCallout('CRITICAL HIT!', '#ffd83d');
+    else if(eff >= 1.25) pkCallout('SUPER EFFECTIVE!', '#ff8a5a');
+    else if(eff <= 0.82) pkCallout('NOT VERY EFFECTIVE…', '#8b95bd');
+    if(typeof SND !== 'undefined') SND.hit?.();
+    await pkSleep(640);
+
+    // defender fainted?
+    if(def.hp <= 0){
+      def.hp = 0; def.fainted = true; def.energy = 0; def.guard = 0; def.shield = 0;
+      b2Log(`💀 <b>${esc(def.card.name)}</b> fainted!`);
+      const dKey = other;
+      pkRender();
+      pkCardAnim(dKey, 'pk-faint', 740);
+      await pkSleep(700);
+      const out = await pkHandleFaint(dKey);
+      if(out){ await pkEndBattle(k === 'me'); return; }
+    }
+    // attacker fainted from reflect?
+    if(att.hp <= 0){
+      att.hp = 0; att.fainted = true; att.energy = 0; att.guard = 0; att.shield = 0;
+      b2Log(`💀 <b>${esc(att.card.name)}</b> fainted!`);
+      pkRender();
+      pkCardAnim(k, 'pk-faint', 740);
+      await pkSleep(700);
+      const out = await pkHandleFaint(k);
+      if(out){ await pkEndBattle(k !== 'me'); return; }
+    }
+  }
+
+  if(!B2 || B2.over) return;
+
+  // 3. end-of-turn status ticks
+  const ticks = [];
+  for(const k of [p1Key, p2Key]){
+    const f = pkActive(k);
+    if(!f || f.fainted) continue;
+    const st = f.st;
+    if(st.burn > 0){
+      const d = Math.max(1, Math.round(f.maxHp * 0.06));
+      f.hp = Math.max(0, f.hp - d); st.burn--;
+      ticks.push(`🔥 <b>${esc(f.card.name)}</b> burns for ${d}.`);
+    }
+    if(st.poison > 0){
+      const d = Math.max(1, Math.round(f.maxHp * 0.08));
+      f.hp = Math.max(0, f.hp - d); st.poison--;
+      ticks.push(`☠️ <b>${esc(f.card.name)}</b> takes ${d} poison damage.`);
+    }
+    if(st.regen > 0){
+      const h = Math.max(1, Math.round(f.maxHp * 0.07));
+      f.hp = Math.min(f.maxHp, f.hp + h); st.regen--;
+      ticks.push(`💚 <b>${esc(f.card.name)}</b> regenerates ${h} HP.`);
+    }
+    if(st.weaken > 0) st.weaken--;
+    if(st.freeze > 0) st.freeze--;
+    f.guard = 0;
+    if(f.shield > 0) f.shield--;
+  }
+  if(ticks.length){
+    ticks.forEach(n => b2Log(n));
+    pkRender();
+    await pkSleep(520);
+    for(const k of [p1Key, p2Key]){
+      const f = pkActive(k);
+      if(f && !f.fainted && f.hp <= 0){
+        f.hp = 0; f.fainted = true;
+        b2Log(`💀 <b>${esc(f.card.name)}</b> fainted!`);
+        pkRender();
+        pkCardAnim(k, 'pk-faint', 740);
+        await pkSleep(700);
+        const out = await pkHandleFaint(k);
+        if(out){ await pkEndBattle(k !== 'me'); return; }
+      }
+    }
+  }
+
+  if(!B2 || B2.over) return;
+  // 4. next turn
+  B2.turn++;
+  pkStartTurn();
 }
 
+/* ---------------- rewards / finish ---------------- */
 function b2Rewards(riskTier){
   const tiers = { 0:{coins:100,shards:0}, 1:{coins:200,shards:1}, 2:{coins:300,shards:2}, 3:{coins:400,shards:3} };
   return tiers[riskTier] || tiers[0];
 }
-
 function b2FinishMatch(won){
-  document.body.classList.add(won?'b2win':'b2lose');
+  if(!B2) return;
+  document.body.classList.add(won ? 'b2win' : 'b2lose');
   setTimeout(() => document.body.classList.remove('b2win','b2lose'), 900);
   if(B2.online && window.DuckNet && DuckNet.match){
-    const winnerId = won ? DuckNet.me.id : (DuckNet.side==='p1' ? DuckNet.match.p2 : DuckNet.match.p1);
+    const winnerId = won ? DuckNet.me.id : (DuckNet.side === 'p1' ? DuckNet.match.p2 : DuckNet.match.p1);
     DuckNet.finish(winnerId).catch(()=>{});
   }
   if(typeof logMatchLocal === 'function') logMatchLocal(B2.mode.k, won);
 
-  const reward = b2Rewards(B2.mode.riskTier||0);
+  const reward = b2Rewards(B2.mode.riskTier || 0);
   let rewardText = 'No reward this run.';
   if(won){
     S.wins++;
-    S.coins += reward.coins; S.shards += reward.shards;
-    if(typeof SND!=='undefined') SND.win?.();
-    fxBurst(window.innerWidth/2, window.innerHeight/2, 'fire', 30);
-    setTimeout(() => fxBurst(window.innerWidth/2, window.innerHeight/2, 'spark', 30), 150);
-    rewardText = `+${reward.coins} 💩${reward.shards>0?' +'+reward.shards+' 💎':''}`;
+    S.coins += reward.coins; S.shards = (S.shards || 0) + reward.shards;
+    if(typeof SND !== 'undefined') SND.win?.();
+    if(typeof fxBurst === 'function'){
+      fxBurst(window.innerWidth/2, window.innerHeight/2, 'fire', 30);
+      setTimeout(() => fxBurst(window.innerWidth/2, window.innerHeight/2, 'spark', 30), 150);
+    }
+    rewardText = `+${reward.coins} 💩${reward.shards > 0 ? ' +' + reward.shards + ' 💎' : ''}`;
   } else {
     S.losses++;
-    if(typeof SND!=='undefined') SND.lose?.();
+    if(typeof SND !== 'undefined') SND.lose?.();
   }
-  if(typeof save==='function') save(true);
-  b2Log(`<span class="win">${won?'🏆 Victory!':'Defeat.'}</span>`);
+  if(typeof save === 'function') save(true);
+  b2Log(`<span class="win">${won ? '🏆 Victory!' : 'Defeat.'}</span>`);
 
   const lastMode = B2.mode, lastOnline = B2.online;
   document.getElementById('b2EndTitle').textContent = won ? '🏆 Victory' : 'Defeat';
-  document.getElementById('b2EndTitle').className = 'b2endtitle ' + (won?'win':'lose');
+  document.getElementById('b2EndTitle').className = 'b2endtitle ' + (won ? 'win' : 'lose');
   document.getElementById('b2EndRewards').textContent = rewardText;
   document.getElementById('b2EndPanel').style.display = 'flex';
 
-  document.getElementById('b2EndExit').onclick = () => { document.getElementById('b2EndPanel').style.display='none'; b2Exit(); };
+  document.getElementById('b2EndExit').onclick = () => {
+    document.getElementById('b2EndPanel').style.display = 'none';
+    b2Exit();
+  };
   document.getElementById('b2EndRematch').onclick = () => {
-    document.getElementById('b2EndPanel').style.display='none';
+    document.getElementById('b2EndPanel').style.display = 'none';
     if(lastOnline){ toast('Rematch needs a fresh match — searching again…'); b2Exit(); startOnline(lastMode); }
     else { b2Exit(); b2Start(lastMode); }
   };
 }
-
-function b2CardArt(card){
-  return card.isItem ? ('cards/items/' + (card.art || (card.name.toLowerCase().replace(/\s+/g,'_')+'_item.png')))
-                      : ('cards/ducks/' + card.hero);
-}
-
-function b2RenderHand(){
-  const box = $('#b2Hand');
-  $('#b2HandCount').textContent = B2.myHand.length;
-  $('#b2PlacementsLeft').textContent = `${B2.maxPlacements - B2.placementsThisTurn} placements left`;
-  box.innerHTML = '';
-  B2.myHand.forEach((card, i) => {
-    const el = document.createElement('div');
-    el.className = 'hcard' + (B2.selected === i ? ' selected' : '');
-    el.appendChild(b2SimpleCard(card));
-    el.onclick = () => b2SelectCard(i);
-    box.appendChild(el);
-  });
-}
-
-function b2SelectCard(i){
-  if(B2.placementsThisTurn >= B2.maxPlacements){
-    b2Log(`<span class="win">No placements left this turn.</span>`);
-    return;
-  }
-  B2.selected = (B2.selected === i) ? null : i;
-  b2RenderHand();
-  b2ShowCardInfo(B2.selected === null ? null : B2.myHand[B2.selected]);
-  b2RenderFields();
-}
-
-function b2ShowCardInfo(card){
-  const box = $('#b2Card');
-  if(!card){ box.style.display = 'none'; return; }
-  box.style.display = 'block';
-  const body = $('#b2CardBody');
-  if(card.isItem){
-    body.innerHTML = `<b style="font:800 1rem 'Chakra Petch'">${card.name}</b>` +
-      `<div class="muted" style="margin-top:6px">${card.text || card.effect || 'Item card'}</div>` +
-      `<div class="muted" style="margin-top:6px">Tap an empty field slot to place it.</div>`;
-  }else{
-    body.innerHTML = `<b style="font:800 1rem 'Chakra Petch'">${card.name}</b>` +
-      `<div style="margin-top:6px">ATK ${card.atk} · DEF ${card.def} · SPD ${card.spd}</div>` +
-      `<div class="muted" style="margin-top:4px">${card.elementLabel || card.theme || ''} · ${'★'.repeat(card.rarity||1)}</div>` +
-      `<div class="muted" style="margin-top:6px">Tap an empty field slot to place it.</div>`;
-  }
-}
-
-function b2SimpleCard(card){
-  const el = document.createElement('div');
-  el.className = 'b2simplecard';
-  const src = card.isItem ? ('cards/items/' + (card.art || (card.name.toLowerCase().replace(/\s+/g,'_')+'_item.png')))
-                           : ('cards/ducks/' + card.hero);
-  const stars = '★'.repeat(card.rarity||1);
-  el.innerHTML = `<img src="${src}" alt="${card.name}" loading="lazy">`+
-    `<div class="b2simplename">${card.name}</div>`+
-    `<div class="b2simplemeta"><span>${stars}</span>${card.isItem?'':`<span>${card.atk} ATK</span>`}</div>`;
-  return el;
-}
-
-function b2RenderFields(){
-  const myRow = $('#b2MyRow');
-  myRow.innerHTML = '';
-  const myRoles = b2DuelistRoles(B2.myField, B2.myDuelist);
-  B2.myField.forEach((slot, i) => {
-    const el = document.createElement('div');
-    const canTarget = B2.selected !== null && !slot; // placing a hand/item card here
-    const canPickDuelist = !B2.myReady && slot;
-    const isPrimary = myRoles.primaryIdx === i;
-    const isSupport = myRoles.supportIdx === i;
-    const rarityClass = slot ? ' r' + (slot.card.rarity || 1) : '';
-    el.className = 'b2slot' + (slot ? ' filled'+rarityClass : '') +
-      (canTarget ? ' target' : '') + (canPickDuelist ? ' can-attack' : '') +
-      (isPrimary ? ' attacker' : '') + (isSupport ? ' supporter' : '');
-    if(slot) el.appendChild(b2SimpleCard(slot.card));
-    if(canTarget) el.onclick = () => b2PlaceCard(i);
-    else if(canPickDuelist) el.onclick = () => b2SelectDuelist(i);
-    myRow.appendChild(el);
-  });
-
-  const foeRow = $('#b2FoeRow');
-  const reveal = B2.myReady && B2.foeReady;
-  if(reveal){
-    foeRow.innerHTML = '';
-    B2.foeField.forEach(slot => {
-      const el = document.createElement('div');
-      el.className = 'b2slot' + (slot ? ' filled' : '');
-      if(slot) el.appendChild(b2SimpleCard(slot.card));
-      foeRow.appendChild(el);
-    });
-  }else{
-    foeRow.innerHTML = '';
-    B2.foeKnownField.forEach(known => {
-      const el = document.createElement('div');
-      el.className = 'b2slot' + (known ? ' filled' : '');
-      if(known) el.appendChild(b2SimpleCard(known.card));
-      foeRow.appendChild(el);
-    });
-  }
-
-  const stanceRow = document.getElementById('b2StanceRow');
-  if(B2.myReady || !myRoles.primary){
-    if(stanceRow) stanceRow.style.display = 'none';
-  }else{
-    if(stanceRow) stanceRow.style.display = 'flex';
-  }
-
-  if(B2.myReady){
-    $('#b2Status').textContent = '';
-  }else if(!myRoles.primary && !myRoles.support){
-    $('#b2Status').textContent = 'Tap up to 2 cards on your field: a duck to fight, plus a sidekick or item to support it (or Ready with none).';
-  }else if(!myRoles.primary && myRoles.support){
-    $('#b2Status').innerHTML = `Only items selected — <b>${myRoles.support.name}</b>${myRoles.secondaryItem?` and <b>${myRoles.secondaryItem.name}</b>`:''} will activate, but nothing will fight this round. Tap a duck too, or Ready as-is.`;
-  }else{
-    const myCard = myRoles.primary;
-    const known = (B2.foeKnownField||[]).filter(k=>k).map(k=>k.card);
-    const supportLine = myRoles.support ? ` with <b>${myRoles.support.name}</b> supporting` : '';
-    if(!known.length){
-      $('#b2Status').innerHTML = `<b>${myCard.name}</b> selected (ATK ${myCard.atk})${supportLine} — no opponent cards seen yet. Tap Ready to lock it in.`;
-    }else{
-      const lines = known.map(foe => {
-        const eb = ELB(myCard.theme, foe.theme);
-        const tag = eb>=0.20 ? '✅ favorable' : eb<=-0.20 ? '⚠️ unfavorable' : '➖ even';
-        return `${foe.name} ${tag}`;
-      });
-      $('#b2Status').innerHTML = `<b>${myCard.name}</b> (ATK ${myCard.atk}) vs known board: ${lines.join(', ')}`;
-    }
-  }
-}
-
-function b2PlaceCard(slotIdx){
-  if(B2.selected === null || B2.myField[slotIdx]) return;
-  const card = B2.myHand[B2.selected];
-  B2.myField[slotIdx] = { card, attacked:false };
-  B2.myHand.splice(B2.selected, 1);
-  B2.selected = null;
-  B2.placementsThisTurn++;
-  B2.placedThisTurn.push({slot: slotIdx, card});
-  b2Log(`Placed <b>${card.name}</b> on the field.`);
-
-  if(card.isItem && card.behaviour === 'draw'){
-    let drew = 0;
-    for(let i=0;i<3 && B2.myDeck.length && B2.myHand.length<10; i++){ B2.myHand.push(B2.myDeck.pop()); drew++; }
-    B2.maxPlacements++;
-    if(drew>0) b2Log(`<b>${card.name}</b> draws ${drew} extra card${drew===1?'':'s'} and grants an extra placement this turn.`);
-    else b2Log(`<b>${card.name}</b> grants an extra placement this turn.`);
-  }
-
-  $('#b2Card').style.display = 'none';
-  b2Render();
-  const slotEl = $('#b2MyRow').children[slotIdx];
-  if(slotEl) fxBurstAtEl(slotEl, 'splash', 14);
-}
-
-function b2SyncKnownField(){
-  B2.foeKnownField = B2.foeField.map(s => s ? { card: s.card } : null);
-}
-
-function b2AIPlace(){
-  let placed = 0;
-  while(placed < B2.maxPlacements && B2.foeHand.length){
-    const openSlots = B2.foeField.map((s,i)=>s?-1:i).filter(i=>i>=0);
-    if(!openSlots.length) break;
-    const slot = openSlots[Math.floor(Math.random()*openSlots.length)];
-    const idx = Math.floor(Math.random()*B2.foeHand.length);
-    const card = B2.foeHand.splice(idx,1)[0];
-    B2.foeField[slot] = { card, attacked:false };
-    placed++;
-    if(card.isItem && card.behaviour === 'draw'){
-      for(let i=0;i<3 && B2.foeDeck.length && B2.foeHand.length<10; i++) B2.foeHand.push(B2.foeDeck.pop());
-      B2.maxPlacements++;
-    }
-  }
-  B2.foeReady = true; b2SyncKnownField();
-}
-
-function b2Scout(){
-  if(!B2 || B2.online || B2.myReady) return;
-  if(S.coins < 50){ toast('Need 50 💩 to scout'); return; }
-  const beforeCount = B2.foeField.filter(s=>s).length;
-  if(!B2.foeReady) b2AIPlace();
-  B2.foeReady = false; // undo the side-effect: AI still needs to pick a duelist for real once player readies
-  const afterCount = B2.foeField.filter(s=>s).length;
-  if(afterCount === beforeCount){ toast('Nothing new to scout this turn'); return; }
-  S.coins -= 50; purse(); save();
-  b2SyncKnownField();
-  b2Log('🔭 You scout the opponent\'s newly placed cards.');
-  b2Render();
-}
-
-function b2NextTurn(){
-  if(!B2) return;
-  B2.turn++;
-  B2.placementsThisTurn = 0;
-  B2.maxPlacements = 3;
-  B2.placedThisTurn = [];
-  B2.myReady = false;
-  B2.foeReady = false;
-  B2.myDuelist = [];
-  B2.foeDuelist = [];
-  B2.myStance = 'attack'; B2.foeStance = 'attack';
-  const sa = document.getElementById('b2StanceAttack'), sd = document.getElementById('b2StanceDefend');
-  if(sa) sa.classList.add('on'); if(sd) sd.classList.remove('on');
-  $('#b2TurnLabel').textContent = 'Turn ' + B2.turn;
-  $('#b2Status').textContent = '';
-  $('#b2Scene').classList.remove('resolving');
-  $('#b2Scene').classList.add('placing');
-  b2CameraTo(0, 3.4, 4.8, 0,0,0.5, 800);
-  const drewMe = b2DrawOne(true);
-  b2DrawOne(false);
-  b2Log(`<b>Turn ${B2.turn}.</b> ${drewMe ? 'Drew 1 card.' : 'Deck is empty.'}`);
-  b2Render();
-}
-
-function b2UpdateFieldGradient(){
-  const el = $('#b2Scene');
-  if(!el) return;
-  const cards = (B2.myField||[]).filter(s=>s).map(s=>s.card);
-  if(!cards.length){ el.style.background = ''; return; }
-  const colors = cards.map(c => c.glow || (c.palette && c.palette[1]) || '#3a4570');
-  const stops = colors.map((c,i) => `${c} ${Math.round(i/Math.max(1,colors.length-1)*100)}%`).join(', ');
-  el.style.background =
-    `linear-gradient(135deg, ${stops}),` +
-    `repeating-linear-gradient(115deg, rgba(255,255,255,.10) 0 2px, transparent 2px 8px),` +
-    `radial-gradient(ellipse 80% 40% at 50% 0%, rgba(255,255,255,.12), transparent 60%)`;
-  el.style.backgroundBlendMode = 'overlay, normal, normal';
-}
-
-function b2UpdatePiles(){
-  const set = (id, val) => { const el = $(id); if(el) el.textContent = val; };
-  set('#b2MyDeckNum', (B2.myDeck||[]).length);
-  set('#b2FoeDeckNum', (B2.foeDeck||[]).length);
-  set('#b2MyGraveNum', (B2.myGrave||[]).length);
-  set('#b2FoeGraveNum', (B2.foeGrave||[]).length);
-}
-
-function b2ShowDeckPeek(){
-  if(!B2 || !B2.myDeck.length){ toast('Your deck is empty'); return; }
-  const byRarity = {};
-  const byTheme = {};
-  B2.myDeck.forEach(c => {
-    byRarity[c.rarity||1] = (byRarity[c.rarity||1]||0)+1;
-    byTheme[c.theme||'unknown'] = (byTheme[c.theme||'unknown']||0)+1;
-  });
-  const rarityRows = [5,4,3,2,1].filter(r=>byRarity[r]).map(r=>`<div class="muted">${'★'.repeat(r)} — ${byRarity[r]}</div>`).join('');
-  const themeRows = Object.keys(byTheme).sort((a,b)=>byTheme[b]-byTheme[a])
-    .map(t=>`<div class="muted">${t} — ${byTheme[t]}</div>`).join('');
-  $('#viewSlot').innerHTML = `<div class="panel" style="width:min(88vw,360px)">`+
-    `<h3>Your Deck (${B2.myDeck.length} left)</h3>`+
-    `<div style="margin-bottom:10px"><b style="font-size:.78rem">By rarity</b>${rarityRows}</div>`+
-    `<div><b style="font-size:.78rem">By theme</b>${themeRows}</div>`+
-    `</div>`;
-  $('#viewer').classList.add('on');
-}
-
-function b2ShowGrave(pile, title){
-  if(!pile || !pile.length){ toast('Nothing in the graveyard yet'); return; }
-  const s = $('#viewSlot');
-  s.innerHTML = `<div class="panel" style="max-height:70vh;overflow-y:auto;width:min(90vw,420px)">`+
-    `<h3>${title} (${pile.length})</h3><div class="grid">`+
-    pile.slice().reverse().map(entry => {
-      const c = entry.card;
-      return `<div class="slot">`+
-        (c.isItem ? `<div style="aspect-ratio:5/7;display:flex;align-items:center;justify-content:center;font-size:2rem">${c.icon||'🧪'}</div>`
-                  : `<img src="cards/ducks/${c.hero}" alt="">`)+
-        `<div class="cap"><span>${c.name}</span><b>${'★'.repeat(c.rarity||1)}</b></div>`+
-        `<div class="muted" style="font-size:.62rem;padding:2px 6px 6px">Turn ${entry.turn} — lost to ${entry.lostTo}</div></div>`;
-    }).join('')+
-    `</div></div>`;
-  $('#viewer').classList.add('on');
-}
-
-function b2Render(){
-  b2RenderHand();
-  b2RenderFields();
-  b2UpdateFieldGradient();
-  b2UpdatePiles();
-  const readyBtn = $('#b2ReadyBtn');
-  readyBtn.textContent = '✅ Ready';
-  readyBtn.disabled = B2.myReady;
-}
+function b2CardArt(card){ return pkArtOf(card); }
 
 document.addEventListener('DOMContentLoaded', () => {
-  $('#b2ReadyBtn')?.addEventListener('click', () => b2Ready());
-  $('#b2Concede')?.addEventListener('click', () => {
-    if(!B2) return;
+  const cc = $('#b2Concede');
+  if(cc) cc.addEventListener('click', () => {
+    if(!B2 || B2.over) return;
     if(!confirm('Concede this match? It will count as a loss.')) return;
+    clearInterval(pkPollTimer);
+    B2.over = true; B2.busy = true;
+    b2Log('<span class="win">You conceded.</span>');
+    pkRender();
     b2FinishMatch(false);
   });
-  $('#b2CardClose')?.addEventListener('click', () => { B2.selected = null; b2Render(); $('#b2Card').style.display='none'; });
-  $('#b2MyGravePile')?.addEventListener('click', () => { if(B2) b2ShowGrave(B2.myGrave, 'Your graveyard'); });
-  $('#b2MyDeckPile')?.addEventListener('click', () => { if(B2) b2ShowDeckPeek(); });
-  $('#b2StanceAttack')?.addEventListener('click', () => b2SetStance('attack'));
-  $('#b2StanceDefend')?.addEventListener('click', () => b2SetStance('defend'));
-  $('#b2ScoutBtn')?.addEventListener('click', b2Scout);
-  $('#b2FoeGravePile')?.addEventListener('click', () => { if(B2) b2ShowGrave(B2.foeGrave, "Opponent's graveyard"); });
-  $('#b2StaffLink')?.addEventListener('click', () => b2Start({k:'test', n:'TEST', riskTier:0}));
 });
+
 
 /* ============ CHAT ============ */
 let chatChannel = null, chatLoaded = false;
@@ -3589,7 +3828,7 @@ function ripPack(alreadyTorn, free){
         document.getElementById('rvCount').style.display='';
         document.getElementById('revealSlot').style.display='';
         document.getElementById('rvHit').style.display='';
-        document.getElementById('rvNext').style.display='';
+        document.getElementById('rvNext').style.display=''; document.getElementById('rvActs').style.display=''; document.getElementById('rvValue').style.display='';
         document.getElementById('packSummary').style.display='none';
         $('#reveal').classList.add('on');
         showNext();
@@ -3609,6 +3848,8 @@ function showNext(){
     document.getElementById('revealSlot').style.display='none';
     document.getElementById('rvHit').style.display='none';
     document.getElementById('rvNext').style.display='none';
+    document.getElementById('rvActs').style.display='none';
+    document.getElementById('rvValue').style.display='none';
     const grid = document.getElementById('packSummaryGrid');
     grid.innerHTML = queue.map(d => {
       const rClass = d.rarity>=5 ? ' r5' : d.rarity>=4 ? ' r4' : '';
@@ -3651,7 +3892,11 @@ function showNext(){
     SND.flip();
     $('#reveal').classList.remove('legend');
   }
-  $('#rvNext').textContent = qi===queue.length-1 ? 'Finish' : 'Next';
+  $('#rvNext').textContent = qi===queue.length-1 ? 'Keep · Finish' : 'Keep · Next';
+  const mv = marketValue(d), sbv = sellbackValue(d);
+  const vEl = $('#rvValue'); if(vEl){ vEl.style.display=''; vEl.innerHTML = `CARD VALUE · ${mv.toLocaleString()} 💩`; }
+  const actsEl = $('#rvActs'); if(actsEl) actsEl.style.display = '';
+  const sellBtn = $('#rvSell'); if(sellBtn){ sellBtn.disabled = false; sellBtn.textContent = `Sell back · +${sbv.toLocaleString()} 💩`; }
   qi++;
 }
 
@@ -4336,9 +4581,11 @@ async function startOnline(mode){
   if(!await DuckNet.signedIn()){ toast('Sign in to play online'); location.href='auth.html'; return; }
   const deck=myPool().slice(0,45).map(c=>({name:c.name,hero:c.hero,art:c.art,
     atk:c.atk,def:c.def,spd:c.spd,rarity:c.rarity,theme:c.theme,isItem:!!c.isItem,
-    icon:c.icon,value:c.value,behaviour:c.behaviour,effect:c.effect,
-    ability:c.ability,abilityName:c.abilityName,palette:c.palette}));
-  toast('Looking for an opponent…');
+    icon:c.icon,value:c.value,behaviour:c.behaviour,effect:c.effect,text:c.text,
+    ability:c.ability,abilityName:c.abilityName,abilityText:c.abilityText,
+    elementLabel:c.elementLabel,glow:c.glow,badge:c.badge,move:c.move,palette:c.palette}));
+  window._onlineDeck = deck;
+  toast('Looking for an opponent…');  toast('Looking for an opponent…');
   $('#battleSetup').innerHTML=`<div class="panel"><h3>🌐 Searching…</h3>`+
     `<p>Waiting for another player. This stays open — leave it running.</p>`+
     `<button class="btn ghost" id="cancelNet">Cancel</button></div>`;
@@ -4514,6 +4761,20 @@ $('#packsChip')?.addEventListener('click', () => {
 $('#freePackOpen')?.addEventListener('click', () => ripPack(false, true));
 
 $('#rvNext').onclick=()=>{SND.tap();showNext();};
+$('#rvSell').onclick=()=>{
+  const idx = qi - 1;
+  const d = queue[idx];
+  if(!d) return;
+  const key = ownKey(d.name, d.variant);
+  if((S.owned[key]||0) > 0){
+    S.owned[key]--;
+    const sb = sellbackValue(d);
+    S.coins = (S.coins||0) + sb;
+    purse(); save(true); SND.coin();
+    toast(`Sold back for ${sb.toLocaleString()} 💩`);
+  }
+  SND.tap(); showNext();
+};
 $('#psContinue').onclick=()=>{
   SND.tap();
   $('#reveal').classList.remove('on');
