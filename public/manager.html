@@ -198,13 +198,15 @@ async function searchPlayers(q){
       </div>
       <div class="muted">Lvl ${p.level} · ${p.wins}W-${p.losses}L</div>
       <div class="row" style="margin-top:8px">
-        ${PERMS.grant_currency ? `<button class="btn ghost" data-grant-packs="${p.id}">+3 packs</button>` : ''}
+        ${PERMS.grant_currency ? `<button class="btn ghost" data-grant-packs="${p.id}">+3 packs</button>
+        <button class="btn ghost" data-grant-coins="${p.id}">+500 coins</button>` : ''}
         <button class="btn ghost" data-mod-toggle="${p.id}">Moderate ▾</button>
       </div>
       <div id="mod-${p.id}" style="display:none;margin-top:10px"></div>
     </div>
   `).join('');
   box.querySelectorAll('[data-grant-packs]').forEach(b => b.onclick = () => grantPacks(b.dataset.grantPacks));
+  box.querySelectorAll('[data-grant-coins]').forEach(b => b.onclick = () => grantCurrency(b.dataset.grantCoins));
   box.querySelectorAll('[data-mod-toggle]').forEach(b => b.onclick = () => toggleMod(b.dataset.modToggle));
 }
 
@@ -212,6 +214,13 @@ async function grantPacks(playerId){
   const { data: p } = await sb.from('players').select('packs').eq('id', playerId).single();
   await sb.from('players').update({ packs: (p.packs || 0) + 3 }).eq('id', playerId);
   await sb.from('staff_actions').insert({ actor_id: ME.id, actor_email: ME.email, action: 'grant_packs', target: playerId, detail: { amount: 3 } });
+  searchPlayers($('#playerSearch').value.trim());
+}
+
+async function grantCurrency(playerId){
+  const { data: p } = await sb.from('players').select('coins').eq('id', playerId).single();
+  await sb.from('players').update({ coins: (p.coins || 0) + 500 }).eq('id', playerId);
+  await sb.from('staff_actions').insert({ actor_id: ME.id, actor_email: ME.email, action: 'grant_currency', target: playerId, detail: { amount: 500 } });
   searchPlayers($('#playerSearch').value.trim());
 }
 

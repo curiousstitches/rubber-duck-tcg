@@ -52,7 +52,7 @@ const $ = s => document.querySelector(s);
     location.href = 'auth.html';
     return;
   }
-  const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  const sb = getDuckClient();
   const { data: { user } } = await sb.auth.getUser();
 
   if(!user){ location.href = 'auth.html'; return; }
