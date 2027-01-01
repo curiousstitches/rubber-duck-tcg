@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="game-version" content="7c2d9a1f4b60">
+<meta name="game-version" content="9f4e2c7a1d83">
 <title>Getting Ducked</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1815,6 +1815,13 @@ function buildCard(d,big,lite){
   for(let k=0;k<3;k++){const a=(k*120+40)*Math.PI/180;
     m2+=`<i class="mote" style="left:${(50+47*Math.cos(a)).toFixed(1)}%;top:${(50+47*Math.sin(a)).toFixed(1)}%"></i>`;}
   const L='<i class="lattice"></i>';
+  const isJeep=d.kind==='jeep', isEnergy=d.kind==='energy';
+  const imgSrc=ovrUrl(d.name)||(String(d.hero||'').indexOf('data:')===0 ? d.hero : 'cards/ducks/'+d.hero);
+  const statsRow = isEnergy
+    ? `<div class="dstats foilzone popin">${L}<span class="holotext">⚡ ${d.elementLabel||String(d.theme||'energy').toUpperCase()}</span></div>`
+    : isJeep
+      ? `<div class="dstats foilzone popin">${L}<span class="holotext">ATK +${d.atk}</span><span class="holotext">DEF +${d.def}</span><span class="holotext">SPD +${d.spd}</span></div>`
+      : `<div class="dstats foilzone popin">${L}<span class="holotext">ATK ${d.atk}</span><span class="holotext">DEF ${d.def}</span><span class="holotext">SPD ${d.spd}</span></div>`;
   const pr='pr-'+(d.prop||'cradle');
   const edge=(0.55+r*0.09).toFixed(2);
   const kind=d.pkind||'twinkle';
@@ -1837,10 +1844,10 @@ function buildCard(d,big,lite){
   wrap.innerHTML=
     `<div class="dscene ${pr}" style="--foil:${foil};--fw:${fw}px;--neon:${neon}px;--shim:${shim}s;--gcol:${d.glow};--wash:${F.wash};--pat:${F.patt};--patsize:${F.size}px;--o1:${o1};--o2:${o2};--o3:${o3};--ocyc:${d.cycle||4.2}s;--edge:${edge};--t1:${t1};--t2:${t2};--t3:${t3}">`+
       `<div class="dcard">`+
-        `<div class="dart popin"><img loading="lazy" src="${ovrUrl(d.name)||('cards/ducks/'+d.hero)}" alt="${d.name}">${EDGE}</div>`+
+        `<div class="dart popin"><img loading="lazy" src="${imgSrc}" alt="${d.name}">${EDGE}</div>`+
         rband+
         `<div class="dname foilzone popin">${L}<span class="holotext">${d.name}</span></div>`+
-        `<div class="dstats foilzone popin">${L}<span class="holotext">ATK ${d.atk}</span><span class="holotext">DEF ${d.def}</span><span class="holotext">SPD ${d.spd}</span></div>`+
+        statsRow+
         `<div class="dstars foilzone popin">${L}<span class="holotext">${stars}</span></div>`+
         `<div class="dmove foilzone popin">${L}<b class="holotext">${d.icon} ${d.badge}</b><span class="holotext">${d.move}</span></div>`+
         `<div class="dframe"></div>`+
@@ -1848,6 +1855,131 @@ function buildCard(d,big,lite){
     `</div>`;
   if(!lite) setTimeout(()=>bindTilt(wrap),0);
   return wrap;
+}
+
+/* ---------------- jeep + energy cards ---------------- */
+const JEEP_BONUS = {
+  gale:{name:'Tailwind',text:'+10 SPD in battle.'},
+  void:{name:'Phase Out',text:'Ignore the first hit you take.'},
+  aurora:{name:'Dawn Shield',text:'+10 DEF on your first turn.'},
+  blood:{name:'Blood Rush',text:'+10 ATK when you have 1 life left.'},
+  frostfire:{name:'Twin Burn',text:'Once per battle, a hit takes 1 extra life.'},
+  bone:{name:'Bone Armor',text:'+5 DEF in battle.'},
+  swarm:{name:'Swarm Call',text:'Each energy card gives +15 instead of +10.'},
+  cosmic:{name:'Star Fall',text:'Once per battle, a lost attack becomes a tie.'},
+  crystal:{name:'Prism Guard',text:'+10 DEF against 4 star ducks and up.'},
+  tidal:{name:'Riptide',text:'+10 ATK while the foe has more lives.'},
+  tech:{name:'Auto-Repair',text:'Once per battle, heal 1 lost life.'},
+  dream:{name:'Dream Step',text:'Your duck attacks first on turn one.'},
+  chrono:{name:'Rewind',text:'Once per battle, undo a life you lost.'},
+  lunar:{name:'Moon Tide',text:'+5 ATK and +5 DEF on your first turn.'},
+  iron:{name:'Iron Frame',text:'+15 DEF in battle.'},
+  quantum:{name:'Split Roll',text:'+10 ATK on a turn you attach energy.'},
+  ember:{name:'Ember Charge',text:'+10 ATK in battle.'},
+  frost:{name:'Frost Bite',text:'The foe has -10 DEF on turn one.'},
+  plasma:{name:'Plasma Burst',text:'Spend 1 energy for +30 ATK.'},
+  shadow:{name:'Shade Cloak',text:'+15 DEF on your first turn.'},
+  radiant:{name:'Radiance',text:'Heal 1 life when you win a turn.'},
+  gravity:{name:'Heavy Drop',text:'The foe cannot attach energy on turn one.'},
+  abyss:{name:'Deep Fear',text:'The foe cannot use their jeep ability.'},
+  prism:{name:'Prism Shift',text:'+10 to ATK or DEF, your choice, each turn.'},
+  nectar:{name:'Sweet Sip',text:'Heal 1 life the first time you attach energy.'},
+  mirror:{name:'Copycat',text:'Once per battle, use the foe jeep ability.'},
+  venom:{name:'Venom',text:'A duck you hit has -5 DEF for the battle.'},
+  magma:{name:'Magma Shell',text:'+10 DEF and +5 ATK in battle.'},
+  static:{name:'Static Shock',text:'Your duck attacks first.'},
+  spirit:{name:'Second Wind',text:'+10 ATK after you lose a life.'},
+  storm:{name:'Storm Front',text:'+5 ATK and +5 SPD in battle.'},
+  thorn:{name:'Thorn Hide',text:'A foe who wins a turn loses 5 DEF.'},
+  sand:{name:'Sand Cloud',text:'The foe has -10 ATK on turn one.'},
+  rune:{name:'Rune Ward',text:'Once per battle, block a hit.'},
+  glass:{name:'Glass Edge',text:'+20 ATK and -10 DEF in battle.'},
+  solar:{name:'Solar Flare',text:'+10 ATK on your first turn.'},
+  sonic:{name:'Sonic Boom',text:'+10 SPD and +5 ATK in battle.'},
+  ash:{name:'Ash Veil',text:'The foe attacks second on turns one and two.'},
+  verdant:{name:'Verdant Grow',text:'+5 DEF for each energy you attach.'},
+  obsidian:{name:'Obsidian Wall',text:'+20 DEF and -10 SPD in battle.'}
+};
+const HEX = /^#[0-9a-fA-F]{3,8}$/;
+function svgData(s){ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s); }
+function artPal(d){
+  const p=(d.palette||[]).filter(c=>HEX.test(c));
+  return p.length>=5 ? p : ['#00fff2','#63f7ff','#ffffff','#ff43e0','#ffd83d','#3dff9e','#00c3ff'];
+}
+function jeepSvg(d){
+  const p=artPal(d), a=p[0], b=p[1], c=p[2], m=p[4], g=HEX.test(d.glow||'')?d.glow:a;
+  return svgData(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260">'+
+    '<defs>'+
+    '<radialGradient id="bg" cx="50%" cy="36%" r="82%"><stop offset="0" stop-color="'+b+'"/><stop offset=".55" stop-color="'+a+'"/><stop offset="1" stop-color="#090c18"/></radialGradient>'+
+    '<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c+'"/><stop offset=".5" stop-color="'+a+'"/><stop offset="1" stop-color="'+m+'"/></linearGradient>'+
+    '</defs>'+
+    '<rect width="300" height="260" fill="url(#bg)"/>'+
+    '<circle cx="150" cy="126" r="102" fill="none" stroke="'+g+'" stroke-width="3" opacity=".55"/>'+
+    '<circle cx="150" cy="126" r="116" fill="none" stroke="'+c+'" stroke-width="1" opacity=".35"/>'+
+    '<ellipse cx="150" cy="214" rx="112" ry="14" fill="#000" opacity=".5"/>'+
+    '<path d="M74 140 L96 92 Q100 84 110 84 L170 84 Q180 84 184 92 L206 140 Z" fill="'+b+'" opacity=".92"/>'+
+    '<path d="M102 96 L162 96 Q168 96 170 102 L178 130 L96 130 Z" fill="#0b1020" opacity=".85" stroke="'+c+'" stroke-width="2"/>'+
+    '<rect x="44" y="134" width="212" height="60" rx="16" fill="url(#bd)" stroke="'+c+'" stroke-width="3"/>'+
+    '<rect x="48" y="160" width="204" height="8" fill="'+c+'" opacity=".35"/>'+
+    '<rect x="226" y="168" width="26" height="18" rx="6" fill="'+m+'"/>'+
+    '<circle cx="230" cy="152" r="7" fill="#ffffff"/>'+
+    '<circle cx="230" cy="152" r="15" fill="'+g+'" opacity=".35"/>'+
+    '<rect x="196" y="138" width="34" height="7" rx="3" fill="'+m+'" opacity=".8"/>'+
+    '<circle cx="102" cy="194" r="30" fill="#070a12" stroke="'+a+'" stroke-width="8"/>'+
+    '<circle cx="102" cy="194" r="10" fill="'+c+'"/>'+
+    '<circle cx="198" cy="194" r="30" fill="#070a12" stroke="'+a+'" stroke-width="8"/>'+
+    '<circle cx="198" cy="194" r="10" fill="'+c+'"/>'+
+    '</svg>');
+}
+function energySvg(d){
+  const p=artPal(d), a=p[0], b=p[1], c=p[2], g=HEX.test(d.glow||'')?d.glow:a;
+  const label=String(d.elementLabel||d.theme||'ENERGY').toUpperCase().replace(/[^A-Z0-9 ]/g,'');
+  return svgData(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260">'+
+    '<defs>'+
+    '<radialGradient id="bg" cx="50%" cy="40%" r="85%"><stop offset="0" stop-color="'+b+'"/><stop offset=".55" stop-color="'+a+'"/><stop offset="1" stop-color="#090c18"/></radialGradient>'+
+    '<radialGradient id="orb" cx="36%" cy="30%" r="80%"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="'+c+'"/><stop offset="1" stop-color="'+a+'"/></radialGradient>'+
+    '</defs>'+
+    '<rect width="300" height="260" fill="url(#bg)"/>'+
+    '<circle cx="150" cy="112" r="92" fill="none" stroke="'+b+'" stroke-width="2" opacity=".5"/>'+
+    '<circle cx="150" cy="112" r="72" fill="'+g+'" opacity=".22"/>'+
+    '<rect x="108" y="68" width="84" height="88" rx="20" transform="rotate(45 150 112)" fill="url(#orb)" stroke="'+c+'" stroke-width="3"/>'+
+    '<polygon points="150,78 164,112 150,146 136,112" fill="#ffffff" opacity=".55"/>'+
+    '<text x="150" y="232" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="900" fill="'+c+'" letter-spacing="2">'+label+' ENERGY</text>'+
+    '</svg>');
+}
+function extraCards(ducks){
+  const out=[], seen={}, energySeen={};
+  ducks.forEach(d=>{ seen[d.name]=1; });
+  ducks.forEach(d=>{
+    const theme=String(d.theme||'calm').toLowerCase();
+    const ab=JEEP_BONUS[theme]||{name:'Lucky Ride',text:'+10 ATK in battle.'};
+    const r=d.rarity||1;
+    let jname=d.name+' jeep';
+    if(seen[jname]) jname=d.name+' jeep '+r;
+    seen[jname]=1;
+    out.push(Object.assign({}, d, {
+      name:jname, kind:'jeep', duck:d.name,
+      hero:jeepSvg(d),
+      atk:r*5, def:r*4, spd:r*3,
+      badge:ab.name, move:ab.text, icon:'🚙'
+    }));
+    const ename=theme+' energy';
+    if(!energySeen[theme] && !seen[ename]){
+      energySeen[theme]=1; seen[ename]=1;
+      const label=String(d.elementLabel||theme).toUpperCase().replace(/[^A-Z0-9 ]/g,'');
+      out.push({
+        name:ename, kind:'energy', rarity:1,
+        theme:theme, elementLabel:label,
+        hero:energySvg(d), palette:d.palette, glow:d.glow,
+        pkind:d.pkind||'twinkle', prop:'cradle', cycle:4.2,
+        atk:0, def:0, spd:0, icon:'⚡', badge:'Energy',
+        move:'Gives energy to a '+label+' duck.'
+      });
+    }
+  });
+  return out;
 }
 
 /* ---------------- data ---------------- */
@@ -1872,6 +2004,7 @@ async function loadDex(){
     const rv=await fetch('cards/ducks/variants.json?t='+Date.now());
     VAR=await rv.json();
   }catch(e){ VAR=null; }
+  if(S.dex.length){ try{ S.dex=S.dex.concat(extraCards(S.dex)); }catch(e){} }
   S.ready=true;
   if(!S.dex.length){
     $('#v-rip').innerHTML='<div class="empty"><b>No ducks found yet</b>'+
@@ -2282,8 +2415,7 @@ function shopStock(force){
     const j = Math.floor(Math.random()*pool.length);
     const d = pool.splice(j,1)[0];
     const markup = 1.4 + Math.random()*0.9;      // deliberately pricey
-    picks.push({ name:d.name, rarity:d.rarity, hero:d.hero,
-                 price: Math.round(CARD_PRICES[d.rarity]*markup) });
+    picks.push(Object.assign({}, d, { price: Math.round(CARD_PRICES[d.rarity]*markup) }));
   }
   const next = { at: Date.now(), picks, sold: [] };
   shopSave(next);
@@ -2324,7 +2456,8 @@ function renderStore(){
     const sold = (st.sold||[]).indexOf(i) >= 0;
     const el = document.createElement('div');
     el.className='shopCardSlot'; el.dataset.r=p.rarity;
-    const cardEl = buildCard(p, false);
+    const card = (S.dex.find(x => x.name === p.name) || p);
+    const cardEl = buildCard(card, false);
     el.appendChild(cardEl);
     const priceEl = document.createElement('div');
     priceEl.className = 'price';
@@ -2335,7 +2468,7 @@ function renderStore(){
     if(sold) btn.disabled = true;
     el.appendChild(btn);
     const openPreview = () => {
-      openViewer(p, {
+      openViewer(card, {
         price: p.price, sold,
         onBuy: () => {
           buyCoins(p.price, `${p.name} is yours`, () => {
@@ -2448,7 +2581,7 @@ function renderCol(){
     }
     grid.appendChild(el); shown++;
   }
-  $('#colCount').textContent=`${names.length} / ${S.dex.length} ducks · ${S.items.length} items`;
+  $('#colCount').textContent=`${names.length} / ${S.dex.length} cards · ${S.items.length} items`;
   if(!shown) grid.innerHTML='<div class="empty"><b>Nothing here yet</b>'+
     (names.length?'Try another filter.':'Rip a pack to start your collection.')+'</div>';
 }
