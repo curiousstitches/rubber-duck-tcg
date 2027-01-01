@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="game-version" content="c41b7e09d2a5">
+<meta name="game-version" content="7c2d9a1f4b60">
 <title>Getting Ducked</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -579,6 +579,9 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
 .colCardSlot .qty{position:absolute;top:4px;right:4px;z-index:6;background:rgba(6,8,16,.88);
   border:1px solid var(--edge);border-radius:999px;padding:2px 8px;font-size:.68rem;font-weight:800}
 .colCardSlot .sellbtn{position:relative;z-index:6;margin-top:4px;border-radius:8px}
+/* lite cards (collection grid): no shimmer animation, so many cards stay smooth */
+.dwrap.lite .foilzone::before,.dwrap.lite .dframe::before,.dwrap.lite .holotext{animation:none!important}
+.dwrap.lite .foilzone::before{opacity:calc(var(--foil,.6)*.3)}
 #colGrid.grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
 .lbLive{display:flex;align-items:center;gap:7px;font:700 .74rem 'Chakra Petch';
   color:var(--dim);margin:8px 0 10px}
@@ -1147,20 +1150,25 @@ input.search:focus{border-color:var(--cyan)}
   var cards = [];
 
   function reg(wrap, card){
-    var o = {wrap:wrap, card:card, tx:0, ty:0, gx:0, gy:0};
+    var o = {wrap:wrap, card:card, tx:0, ty:0, gx:0, gy:0, ptx:null, pty:null};
     cards.push(o);
     return o;
   }
 
   // one shared animation loop = buttery smooth on every card
   function loop(){
-    for (var i=0;i<cards.length;i++){
+    for (var i=cards.length-1;i>=0;i--){
       var o = cards[i];
+      // drop cards that were removed from the page
+      if (!o.wrap.isConnected) { cards.splice(i,1); continue; }
       // ease toward target (higher = snappier, lower = smoother)
       o.tx += (o.gx - o.tx) * 0.16;
       o.ty += (o.gy - o.ty) * 0.16;
       if (Math.abs(o.gx-o.tx) < 0.0006) o.tx = o.gx;
       if (Math.abs(o.gy-o.ty) < 0.0006) o.ty = o.gy;
+      // only write when the value changed, so idle cards do no work
+      if (o.tx === o.ptx && o.ty === o.pty) continue;
+      o.ptx = o.tx; o.pty = o.ty;
       o.card.style.setProperty('--tx', o.tx.toFixed(4));
       o.card.style.setProperty('--ty', o.ty.toFixed(4));
     }
@@ -1791,7 +1799,7 @@ function contrastPal(pal){
   const weak=avgS<0.34, anchor=weak?(avgH>0.5?0.09:0.55):(avgH+0.5)%1;
   return hs.map((x,i)=>hsv2rgb(anchor+(i-hs.length/2)*0.035, weak?0.95:Math.min(1,Math.max(0.72,x[1]*1.35)), Math.min(1,Math.max(0.88,x[2]*1.1))));
 }
-function buildCard(d,big){
+function buildCard(d,big,lite){
   const r=d.rarity;
   const foil=(0.40+r*0.13).toFixed(2), fw=6+r, neon=3+r*3, shim=(7.2-r*0.75).toFixed(2);
   const stars="\u2605".repeat(r)+"\u2606".repeat(5-r);
@@ -1817,12 +1825,13 @@ function buildCard(d,big){
     const pos = kind==='rise' ? 'bottom:-3%' : kind==='fall' ? 'top:-3%' : `top:${(k*37)%80+6}%`;
     motes+=`<i style="left:${left}%;${pos};animation:${anim} ${dur}s linear ${dly}s infinite"></i>`;
   }
-  const EDGE = `<div class="edgemotes">${motes}</div><div class="rimlight"></div>`+
+  const EDGE = lite ? '' :
+    `<div class="edgemotes">${motes}</div><div class="rimlight"></div>`+
     `<div class="ringmask slow"><i class="tracer"></i></div>`+
     `<div class="ringmask"><i class="tracer"></i></div>`;
 
   const wrap=document.createElement('div');
-  wrap.className='dwrap';
+  wrap.className= lite ? 'dwrap lite' : 'dwrap';
   if(big) wrap.style.width='min(84vw,360px)';
   const rband = r>=4 ? `<div class="rband popin">${stars}</div>` : '';
   wrap.innerHTML=
@@ -1837,7 +1846,7 @@ function buildCard(d,big){
         `<div class="dframe"></div>`+
       `</div>`+
     `</div>`;
-  setTimeout(()=>bindTilt(wrap),0);
+  if(!lite) setTimeout(()=>bindTilt(wrap),0);
   return wrap;
 }
 
@@ -2419,7 +2428,7 @@ function renderCol(){
     const cardData = variant?Object.assign({},d,{variant,hero:heroFor(n,variant)}):d;
     const el=document.createElement('div');
     el.className='colCardSlot';
-    const cardEl = buildCard(cardData, false);
+    const cardEl = buildCard(cardData, false, true);
     el.appendChild(cardEl);
     if(S.owned[n]>1){
       const qtyBadge=document.createElement('span');
