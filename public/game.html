@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="game-version" content="ce9a2abe9a8c">
+<meta name="game-version" content="c41b7e09d2a5">
 <title>Getting Ducked</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,64 +87,6 @@
  box-shadow:inset 0 0 calc(9px + var(--neon,6px)) var(--o1),
             inset 0 0 calc(22px + var(--neon,6px)) var(--o2);
  opacity:0;mix-blend-mode:screen}
-
-/* ---- per-weapon pulse rhythm (opacity only — nothing covers the art) ---- */
-.pr-cradle .rimlight   {animation:rhCradle  var(--ocyc) ease-in-out infinite}
-.pr-swing .rimlight,
-.pr-chop .rimlight,
-.pr-reap .rimlight     {animation:rhSwing   var(--ocyc) cubic-bezier(.5,0,.2,1) infinite}
-.pr-draw-slash .rimlight{animation:rhDrawSlash var(--ocyc) cubic-bezier(.7,0,.2,1) infinite}
-.pr-thrust .rimlight,
-.pr-bash .rimlight,
-.pr-jab .rimlight      {animation:rhThrust  var(--ocyc) cubic-bezier(.5,0,.15,1) infinite}
-.pr-slam .rimlight,
-.pr-bonk .rimlight     {animation:rhSlam    var(--ocyc) cubic-bezier(.4,0,.1,1) infinite}
-.pr-lash .rimlight,
-.pr-whirl .rimlight    {animation:rhLash    var(--ocyc) ease-in-out infinite}
-.pr-flurry .rimlight   {animation:rhFlurry  calc(var(--ocyc)*.5) ease-in-out infinite}
-.pr-beamswing .rimlight{animation:rhSwing   var(--ocyc) cubic-bezier(.5,0,.2,1) infinite}
-.pr-fire-burst .rimlight,
-.pr-charge-fire .rimlight,
-.pr-click-fire .rimlight{animation:rhFire   var(--ocyc) ease-out infinite}
-.pr-fire-reload .rimlight{animation:rhReload var(--ocyc) ease-out infinite}
-.pr-spray .rimlight    {animation:rhSpray   var(--ocyc) ease-in-out infinite}
-.pr-pull-release .rimlight,
-.pr-draw-loose .rimlight{animation:rhDraw   var(--ocyc) ease-out infinite}
-.pr-pop .rimlight,
-.pr-honk .rimlight     {animation:rhPop     var(--ocyc) ease-out infinite}
-.pr-throw-return .rimlight,
-.pr-hook-pull .rimlight{animation:rhThrow   var(--ocyc) ease-in-out infinite}
-.pr-yo .rimlight       {animation:rhYo      var(--ocyc) cubic-bezier(.4,0,.4,1) infinite}
-.pr-rev .rimlight      {animation:rhRev     calc(var(--ocyc)*.22) ease-in-out infinite}
-.pr-channel .rimlight,
-.pr-page-cast .rimlight{animation:rhChannel var(--ocyc) ease-in-out infinite}
-.pr-orbit-fire .rimlight{animation:rhOrbit  var(--ocyc) linear infinite}
-.pr-boost .rimlight    {animation:rhBoost   var(--ocyc) ease-in-out infinite}
-.pr-blow .rimlight     {animation:rhBlow    var(--ocyc) ease-out infinite}
-
-@keyframes rhCradle {0%,100%{opacity:.22}50%{opacity:.62}}
-@keyframes rhSwing  {0%,40%{opacity:.14}56%{opacity:.9}72%{opacity:.3}100%{opacity:.14}}
-@keyframes rhDrawSlash{0%,52%{opacity:.1}60%{opacity:1}70%{opacity:.2}100%{opacity:.1}}
-@keyframes rhThrust {0%,46%{opacity:.16}57%{opacity:.88}70%{opacity:.24}100%{opacity:.16}}
-@keyframes rhSlam   {0%,40%{opacity:.12}53%{opacity:.95}60%{opacity:.55}74%{opacity:.18}100%{opacity:.12}}
-@keyframes rhLash   {0%,42%{opacity:.14}53%{opacity:.85}62%{opacity:.3}100%{opacity:.14}}
-@keyframes rhFlurry {0%,100%{opacity:.2}50%{opacity:.7}}
-@keyframes rhFire   {0%,48%{opacity:.14}53%{opacity:.95}59%{opacity:.3}64%{opacity:.85}
- 74%{opacity:.2}100%{opacity:.14}}
-@keyframes rhReload {0%,32%{opacity:.14}
- 37%{opacity:.95}43%{opacity:.28}49%{opacity:.95}55%{opacity:.2}
- 66%{opacity:.5}72%{opacity:.24}78%{opacity:.5}
- 90%{opacity:.14}100%{opacity:.14}}
-@keyframes rhSpray  {0%,42%{opacity:.18}58%{opacity:.72}74%{opacity:.26}100%{opacity:.18}}
-@keyframes rhDraw   {0%,36%{opacity:.12}56%{opacity:.34}62%{opacity:.95}76%{opacity:.18}100%{opacity:.12}}
-@keyframes rhPop    {0%,50%{opacity:.14}57%{opacity:1}70%{opacity:.2}100%{opacity:.14}}
-@keyframes rhThrow  {0%,36%{opacity:.16}58%{opacity:.8}86%{opacity:.3}100%{opacity:.16}}
-@keyframes rhYo     {0%,100%{opacity:.2}50%{opacity:.75}}
-@keyframes rhRev    {0%,100%{opacity:.3}50%{opacity:.6}}
-@keyframes rhChannel{0%,100%{opacity:.2}50%{opacity:.8}}
-@keyframes rhOrbit  {0%{opacity:.2}25%{opacity:.7}50%{opacity:.28}75%{opacity:.7}100%{opacity:.2}}
-@keyframes rhBoost  {0%,100%{opacity:.18}40%{opacity:.9}70%{opacity:.34}}
-@keyframes rhBlow   {0%,46%{opacity:.16}62%{opacity:.8}76%{opacity:.2}100%{opacity:.16}}
 
 /* elemental motes — tiny, drifting along the edges only */
 .edgemotes{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:10px}
@@ -262,7 +204,7 @@ header{backdrop-filter:blur(18px) saturate(1.4);
 .brand b{filter:drop-shadow(0 0 14px rgba(0,255,242,.45));
  background-size:220% auto;animation:brandFlow 6s linear infinite}
 @keyframes brandFlow{0%{background-position:0% 50%}100%{background-position:220% 50%}}
-.panel,.diffbox,.handbar,.arenaWrap,.sitem,.slot,.lbrow,.ptile{
+.panel,.diffbox,.sitem,.slot,.lbrow,.ptile{
  backdrop-filter:blur(12px) saturate(1.25)}
 .panel{background:rgba(20,27,51,.62)!important;
  box-shadow:0 10px 34px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.07)}
@@ -381,7 +323,7 @@ main{position:relative;z-index:1;flex:1;overflow-y:auto;padding:16px 14px 96px;
 
 /* nav */
 nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:grid;
-  grid-template-columns:repeat(5,1fr);gap:2px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));
+  grid-template-columns:repeat(6,1fr);gap:2px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));
   background:linear-gradient(0deg,var(--void) 62%,rgba(7,10,20,.86));
   border-top:1px solid var(--edge);backdrop-filter:blur(9px)}
 nav button{background:none;border:0;color:var(--dim);font:700 .58rem/1 'Chakra Petch',system-ui;
@@ -408,6 +350,10 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
   background:linear-gradient(90deg,rgba(255,216,61,.18),rgba(255,67,224,.12));
   border:1px solid #7a6412;border-radius:14px;padding:11px 14px;margin-bottom:10px;
   font:700 .82rem 'Chakra Petch'}
+.streakChip{display:flex;align-items:center;justify-content:center;gap:6px;
+  font:700 .74rem 'Chakra Petch';color:#ffd83d;margin:-4px 0 10px;letter-spacing:.02em}
+.streakChip b{color:#fff}
+.streakChip.done{color:var(--dim)}
 .diffbox{background:var(--panel);border:1px solid var(--edge);border-radius:15px;
  margin-bottom:12px;overflow:hidden}
 .dhead{display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer}
@@ -585,7 +531,25 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
 .psgrid .psitem img{width:100%;height:100%;object-fit:cover}
 .psgrid .psitem.r5{border-color:#ffd83d;box-shadow:0 0 12px rgba(255,216,61,.5)}
 .psgrid .psitem.r4{border-color:#ff43e0;box-shadow:0 0 8px rgba(255,67,224,.35)}
-#revealSlot{display:flex;align-items:center;justify-content:center;min-height:60vh}
+#revealSlot{position:relative;display:flex;align-items:center;justify-content:center;min-height:60vh;isolation:isolate}
+#revealSlot::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(140vw,720px);aspect-ratio:1;
+  transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(120,80,255,.55),rgba(255,67,224,.22) 38%,transparent 68%);
+  filter:blur(8px);animation:auraBreathe 3.2s ease-in-out infinite}
+#revealSlot::after{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(150vw,820px);aspect-ratio:1;
+  transform:translate(-50%,-50%);pointer-events:none;opacity:.3;
+  background:repeating-conic-gradient(from 0deg,rgba(160,220,255,.9) 0deg 4deg,transparent 4deg 12deg);
+  -webkit-mask-image:radial-gradient(circle,transparent 26%,#000 46%,transparent 72%);
+  mask-image:radial-gradient(circle,transparent 26%,#000 46%,transparent 72%);
+  animation:auraSpin 26s linear infinite}
+@keyframes auraBreathe{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(.96)}
+  50%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}}
+@keyframes auraSpin{0%{transform:translate(-50%,-50%) rotate(0)}
+  100%{transform:translate(-50%,-50%) rotate(360deg)}}
+#reveal.rare #revealSlot::before{background:radial-gradient(circle,rgba(255,67,224,.6),rgba(120,80,255,.26) 38%,transparent 68%)}
+#reveal.rare #revealSlot::after{background:repeating-conic-gradient(from 0deg,rgba(255,150,240,.95) 0deg 4deg,transparent 4deg 12deg);opacity:.42;animation-duration:16s}
+#reveal.legend #revealSlot::before{background:radial-gradient(circle,rgba(255,216,61,.7),rgba(255,140,0,.28) 38%,transparent 68%)}
+#reveal.legend #revealSlot::after{background:repeating-conic-gradient(from 0deg,rgba(255,225,120,.95) 0deg 4deg,transparent 4deg 12deg);opacity:.5;animation-duration:14s}
 .rvcount{color:var(--dim);font:700 .78rem/1 'Chakra Petch';letter-spacing:.2em}
 .rvhit{font:800 1.06rem/1 'Chakra Petch';letter-spacing:.12em;
   background:linear-gradient(92deg,var(--gold),var(--mag));-webkit-background-clip:text;
@@ -601,17 +565,9 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
   border-radius:14px;overflow:hidden;transition:.16s}
 .slot:active{transform:scale(.96)}
 .slot img{width:100%;aspect-ratio:5/7;object-fit:cover;display:block}
-.slot .cap{padding:7px 8px;display:flex;justify-content:space-between;align-items:center;
-  font-size:.72rem;font-weight:700;text-transform:capitalize}
-.slot .cap b{color:var(--gold);letter-spacing:.05em;font-size:.66rem}
 .sellbtn{width:100%;border:0;border-top:1px solid var(--edge);
  background:#0d1224;color:var(--gold);font:800 .66rem 'Chakra Petch';padding:7px 4px;
  text-transform:uppercase;letter-spacing:.04em}
-.noart5{aspect-ratio:5/7;display:flex;align-items:center;justify-content:center;
- font-size:2rem;background:linear-gradient(160deg,#10162c,#1b1140)}
-.vbadge{position:absolute;top:7px;left:7px;background:rgba(6,8,16,.88);
- border:1px solid;border-radius:99px;padding:2px 7px;font:800 .54rem 'Chakra Petch';
- letter-spacing:.07em}
 .slot .qty{position:absolute;top:7px;right:7px;background:rgba(6,8,16,.85);
   border:1px solid var(--edge);border-radius:999px;padding:2px 8px;font-size:.68rem;font-weight:800}
 .slot[data-r="5"]{border-color:#7a6412;box-shadow:0 0 18px rgba(255,216,61,.24)}
@@ -629,13 +585,6 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
 .lbLiveDot{width:8px;height:8px;border-radius:50%;background:#3dff9e;
   box-shadow:0 0 8px #3dff9e;animation:lbPulse 1.6s ease-in-out infinite}
 @keyframes lbPulse{0%,100%{opacity:1}50%{opacity:.4}}
-#battleOnlinePanel h3{display:flex;align-items:center;gap:7px}
-.battleOnlineList{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.battleOnlineList .boChip{background:rgba(61,255,158,.12);border:1px solid rgba(61,255,158,.35);
-  border-radius:20px;padding:4px 11px;font:700 .72rem 'Outfit';color:var(--ink);
-  display:flex;align-items:center;gap:5px}
-.battleOnlineList .boChip i{width:6px;height:6px;border-radius:50%;background:#3dff9e;flex:0 0 auto}
-.battleOnlineList .boEmpty{color:var(--dim);font-size:.78rem}
 .lbrow.podium1{border-color:#ffd83d;box-shadow:0 0 16px rgba(255,216,61,.25)}
 .lbrow.podium2{border-color:#cfd8ff;box-shadow:0 0 14px rgba(207,216,255,.2)}
 .lbrow.podium3{border-color:#ffb46b;box-shadow:0 0 14px rgba(255,180,107,.2)}
@@ -710,7 +659,7 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
 .chatmsg .body{margin-top:2px;font-size:.86rem;word-break:break-word}
 .chatmsg .del{float:right;background:none;border:0;color:#ff5a5a;font-size:.7rem}
 
-/* trade + battle panels */
+/* trade panels */
 .panel{background:var(--panel);border:1px solid var(--edge);border-radius:17px;
   padding:15px;margin-bottom:13px}
 .panel h3{font-size:.94rem;margin-bottom:9px;color:var(--cyan)}
@@ -728,35 +677,6 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
   background:linear-gradient(96deg,var(--cyan),var(--mint))}
 .mini.alt{background:linear-gradient(96deg,var(--violet),var(--mag));color:#fff}
 .mini.ghost{background:var(--deep);color:var(--ink);border:1px solid var(--edge)}
-
-/* ---- deck builder ---- */
-.deckbars{display:flex;flex-direction:column;gap:8px;margin-bottom:11px}
-.dbar{display:flex;align-items:center;gap:9px;font:800 .66rem 'Chakra Petch';letter-spacing:.06em}
-.dbar span{width:46px;color:var(--dim)}
-.dbar i{flex:1;height:9px;border-radius:99px;background:#0b0f1e;overflow:hidden;
- border:1px solid #242e56;display:block}
-.dbar i b{display:block;height:100%;border-radius:99px;width:0;transition:width .35s;
- background:linear-gradient(90deg,var(--cyan),var(--mint))}
-.dbar em{width:52px;text-align:right;font-style:normal;color:var(--ink)}
-.deckpower{display:flex;align-items:center;gap:10px;background:#0b0f1e;border:1px solid var(--edge);
- border-radius:12px;padding:11px 13px;margin-bottom:10px}
-.deckpower span{font:800 .64rem 'Chakra Petch';letter-spacing:.08em;color:var(--dim)}
-.deckpower b{flex:1;font:900 1.25rem 'Chakra Petch';
- background:linear-gradient(94deg,var(--cyan),var(--gold));-webkit-background-clip:text;
- background-clip:text;color:transparent}
-.deckpower .dpb{background:var(--panel);border:1px solid var(--edge);border-radius:99px;
- padding:5px 11px;color:var(--gold)}
-.deckerr{color:#ffb4c2;font-size:.8rem;line-height:1.5;margin-bottom:10px;display:none}
-.deckerr.on{display:block}
-.deckacts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}
-.slot .dqty{position:absolute;bottom:30px;right:6px;background:rgba(6,8,16,.9);
- border:1px solid var(--cyan);color:var(--cyan);border-radius:99px;padding:1px 7px;
- font:800 .6rem 'Chakra Petch'}
-.slot.indeck{border-color:var(--cyan)}
-.addbtn{width:100%;border:0;border-top:1px solid var(--edge);background:#0d1224;
- color:var(--cyan);font:800 .64rem 'Chakra Petch';padding:7px 4px;
- text-transform:uppercase;letter-spacing:.04em}
-.addbtn.rm{color:#ff9aa8}
 
 /* ---- profile ---- */
 .fl{display:block;font:700 .68rem 'Chakra Petch',system-ui;text-transform:uppercase;
@@ -826,414 +746,6 @@ nav button.on em{filter:none;transform:translateY(-2px) scale(1.13)}
 .tierrow span{font-size:.74rem;color:var(--dim)}
 .tierrow.hit b{color:var(--cyan)}
 
-/* ============ BATTLE ARENA — table layout ============ */
-.arenaWrap{position:relative;border-radius:18px;overflow:hidden;
- background:
-  radial-gradient(900px 380px at 50% -12%,rgba(255,67,224,.16),transparent 62%),
-  radial-gradient(700px 340px at 50% 112%,rgba(0,255,242,.14),transparent 62%),
-  linear-gradient(180deg,#131a30,#0a0e1c 46%,#131a30);
- border:1px solid var(--edge);padding:10px 8px;margin-bottom:12px}
-.arenaWrap::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;
- background:linear-gradient(90deg,transparent,rgba(0,255,242,.55),rgba(255,67,224,.55),transparent);
- box-shadow:0 0 18px rgba(0,255,242,.5);transform:translateY(-1px)}
-.side{display:grid;grid-template-columns:38px 1fr 38px;gap:6px;align-items:center}
-.side.foe{margin-bottom:8px}
-.side.me{margin-top:8px}
-.pile{border-radius:9px;border:1px dashed #2d3a68;background:rgba(8,11,22,.6);
- aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;
- gap:2px;font:800 .5rem 'Chakra Petch',system-ui;color:var(--dim);letter-spacing:.04em;
- text-align:center;line-height:1.1;position:relative;overflow:hidden}
-.pile em{font-size:1.05rem;font-style:normal}
-.pile b{font-size:.72rem;color:var(--ink)}
-.b2topbar{background:rgba(20,27,51,.6);border:1px solid var(--edge);border-radius:14px;
-  padding:8px 10px;margin-bottom:8px}
-.b2topbar-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
-.b2topbar-row h2{font-size:1rem;margin:0;flex:0 0 auto}
-.b2topbar-row #b2TurnLabel{color:var(--dim);font-size:.72rem;flex:0 0 auto}
-.b2arenaIcon{flex:1;text-align:right;font-size:.68rem;color:var(--gold);
-  overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.b2iconbtn{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--edge);
-  background:rgba(255,90,90,.12);font-size:.85rem;line-height:1;padding:0}
-.b2hpCompact{display:flex;flex-direction:column;gap:3px}
-.b2hpRow{display:flex;align-items:center;gap:6px}
-.b2pileMini{flex:0 0 auto;font-size:.62rem;color:var(--dim);display:flex;align-items:center;gap:2px}
-.b2pileMini b{font-size:.68rem;color:var(--ink)}
-#b2Log{max-height:64px;overflow-y:auto;font-size:.7rem;line-height:1.4}
-.b2piles .pile{cursor:pointer}
-.pile.deck{border-style:solid;border-color:#3a4a86;
- background:repeating-linear-gradient(45deg,rgba(120,80,255,.22) 0 3px,transparent 3px 7px),
-  linear-gradient(160deg,#1d1442,#3a1f6e)}
-.pile.grave{border-color:#5a2a3a;background:linear-gradient(160deg,#1e1016,#3a1622)}
-.rows{display:flex;flex-direction:column;gap:5px}
-.slotrow{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
-.slotrow.items{opacity:.96}
-.cslot{aspect-ratio:5/7;border-radius:9px;border:1px solid #2a3560;
- background:rgba(9,12,24,.7);position:relative;overflow:hidden;transition:.15s;
- display:flex;align-items:center;justify-content:center}
-.cslot.items{aspect-ratio:5/4;border-style:dashed}
-.cslot:active{transform:scale(.95)}
-.cslot img{width:100%;height:100%;object-fit:cover;display:block}
-/* face-down card back */
-.cslot.down{border-color:#4a3a8c;
- background:repeating-linear-gradient(45deg,rgba(255,255,255,.14) 0 1px,transparent 1px 7px),
-  repeating-linear-gradient(-45deg,rgba(255,255,255,.1) 0 1px,transparent 1px 7px),
-  linear-gradient(150deg,#1b1140,#3b1a6e 48%,#6a1f7a);
- background-size:14px 14px,14px 14px,auto;
- display:flex;align-items:center;justify-content:center;font-size:.95rem}
-.cslot.down::after{content:"🦆";opacity:.6}
-.cslot.empty{border-style:dashed;border-color:#242e52;background:rgba(8,11,22,.4)}
-.cslot.sel{outline:2px solid var(--cyan);outline-offset:1px;
- box-shadow:0 0 16px rgba(0,255,242,.45)}
-.cslot.resting{border-color:var(--gold);box-shadow:0 0 14px rgba(255,216,61,.35)}
-.cslot .rest{position:absolute;bottom:2px;left:2px;right:2px;text-align:center;
- font:800 .48rem 'Chakra Petch';background:rgba(6,8,16,.85);border-radius:5px;
- color:var(--gold);padding:1px 0;letter-spacing:.06em}
-.cslot .cd{position:absolute;top:2px;right:2px;background:rgba(6,8,16,.86);
- border-radius:99px;padding:1px 5px;font:800 .5rem 'Chakra Petch';color:var(--cyan)}
-.cslot .cd.rdy{color:#06070d;background:var(--mint);animation:rdyPulse 1.1s ease-in-out infinite}
-@keyframes rdyPulse{0%,100%{opacity:.75}50%{opacity:1}}
-.cslot.items.ready{border-style:solid;border-color:var(--mint);
- box-shadow:0 0 14px rgba(61,255,158,.45)}
-.cslot .tinyStats{position:absolute;bottom:0;left:0;right:0;
- background:linear-gradient(0deg,rgba(4,6,12,.95),transparent);
- font:800 .46rem 'Chakra Petch';color:#dfe6ff;text-align:center;padding:3px 0 2px;
- letter-spacing:.03em}
-/* health bars */
-.b2arena{font:700 .68rem 'Chakra Petch';color:var(--dim);text-align:center;
-  margin-bottom:6px;letter-spacing:.03em}
-.b2arena b{color:var(--gold)}
-.b2stance{display:flex;gap:8px;justify-content:center;margin-bottom:8px}
-.b2stancebtn{flex:1;max-width:140px;padding:8px 0;border-radius:10px;border:1px solid var(--edge);
-  background:var(--panel);color:var(--dim);font:700 .74rem 'Chakra Petch';cursor:pointer}
-.b2stancebtn.on{border-color:var(--cyan);color:var(--ink);box-shadow:0 0 10px rgba(0,255,242,.25)}
-.hpwrap{display:flex;align-items:center;gap:8px;padding:2px 2px 6px}
-.hpwrap.foe{flex-direction:row-reverse}
-.hpname{font:800 .68rem 'Chakra Petch',system-ui;letter-spacing:.06em;white-space:nowrap}
-.hpbig{flex:1;height:11px;border-radius:99px;background:#0b0f1e;overflow:hidden;
- border:1px solid #242e56}
-.hpbig i{display:block;height:100%;border-radius:99px;transition:width .45s cubic-bezier(.3,1,.4,1);
- background:linear-gradient(90deg,var(--mint),var(--cyan));
- box-shadow:0 0 12px rgba(0,255,242,.55)}
-.hpwrap.foe .hpbig i{background:linear-gradient(90deg,#ff7a5a,var(--mag));
- box-shadow:0 0 12px rgba(255,67,224,.55)}
-.hpnum{font:800 .7rem 'Outfit',system-ui;color:var(--ink);min-width:64px;text-align:right}
-.hpwrap.foe .hpnum{text-align:left}
-/* ---- the hundred-sided die ---- */
-#dice{position:fixed;inset:0;z-index:36;display:none;flex-direction:column;
- align-items:center;justify-content:center;gap:18px;padding:22px;
- background:radial-gradient(circle at 50% 45%,rgba(30,20,64,.97),rgba(4,6,13,.99))}
-#dice.on{display:flex}
-.dicerow{display:flex;align-items:center;gap:16px}
-.dbox{background:rgba(20,27,51,.8);border:1px solid var(--edge);border-radius:18px;
- padding:16px 18px;min-width:112px;text-align:center;
- box-shadow:0 12px 36px rgba(0,0,0,.55);animation:dboxIn .3s cubic-bezier(.2,1.4,.4,1)}
-@keyframes dboxIn{0%{opacity:0;transform:translateY(14px) scale(.9)}100%{opacity:1;transform:none}}
-.dlabelm{display:block;font:800 .6rem 'Chakra Petch',system-ui;letter-spacing:.12em;
- color:var(--dim);margin-bottom:6px}
-.dnum{display:block;font:900 2.6rem/1 'Chakra Petch',system-ui;color:#63f7ff;
- text-shadow:0 0 20px currentColor;transition:color .2s}
-.dbox em{display:block;font:800 .64rem 'Chakra Petch';letter-spacing:.08em;
- color:var(--gold);margin-top:7px;font-style:normal;min-height:14px}
-.dvs{font-size:2rem;animation:diceSpin 1.1s linear infinite}
-@keyframes diceSpin{to{transform:rotate(360deg)}}
-#dice .btn{max-width:280px}
-
-/* ---- ducks leap out of their cards ---- */
-#clash{perspective:1200px}
-.clashRow{position:relative;display:flex;align-items:center;justify-content:center;
- gap:clamp(10px,5vw,40px);padding:16px;width:100%}
-.fighter3d{position:relative;width:min(38vw,170px);aspect-ratio:5/7;
- transform-style:preserve-3d}
-/* the card shell stays put and tilts back */
-.fcard{position:absolute;inset:0;border-radius:13px;overflow:hidden;
- border:2px solid #2a3560;background:#0b0f1e;
- box-shadow:0 14px 40px rgba(0,0,0,.65);
- transform-origin:50% 100%;animation:cardTilt 2.6s ease-out forwards}
-@keyframes cardTilt{0%{transform:rotateX(0) scale(1)}
- 22%{transform:rotateX(-26deg) scale(.94)}100%{transform:rotateX(-14deg) scale(.96)}}
-.fcard img{width:100%;height:100%;object-fit:cover;filter:brightness(.35) saturate(.5)}
-/* the duck itself pops free of the frame */
-.fduck{position:absolute;left:-14%;right:-14%;top:-26%;bottom:8%;
- background-size:cover;background-position:center;
- filter:drop-shadow(0 18px 26px rgba(0,0,0,.75));
- -webkit-mask-image:radial-gradient(ellipse 62% 72% at 50% 44%,#000 58%,transparent 82%);
- mask-image:radial-gradient(ellipse 62% 72% at 50% 44%,#000 58%,transparent 82%);
- opacity:0;transform-origin:50% 90%}
-.mine .fduck{animation:leapMine 2.6s cubic-bezier(.3,1.1,.4,1) forwards}
-.theirs .fduck{animation:leapTheirs 2.6s cubic-bezier(.3,1.1,.4,1) forwards}
-@keyframes leapMine{
-  0%{opacity:0;transform:translateY(18%) scale(.6)}
-  16%{opacity:1;transform:translateY(-16%) scale(1.06) rotate(-4deg)}
-  34%{transform:translateY(-22%) scale(1.1) rotate(-7deg)}
-  46%{transform:translate(34%,-14%) scale(1.16) rotate(9deg)}   /* the strike */
-  58%{transform:translate(8%,-18%) scale(1.08) rotate(-3deg)}
-  100%{opacity:1;transform:translateY(-14%) scale(1.02)}}
-@keyframes leapTheirs{
-  0%{opacity:0;transform:translateY(18%) scale(.6) scaleX(-1)}
-  16%{opacity:1;transform:translateY(-16%) scale(1.06) scaleX(-1) rotate(-4deg)}
-  34%{transform:translateY(-22%) scale(1.1) scaleX(-1) rotate(-7deg)}
-  46%{transform:translate(34%,-14%) scale(1.16) scaleX(-1) rotate(9deg)}
-  58%{transform:translate(8%,-18%) scale(1.08) scaleX(-1) rotate(-3deg)}
-  100%{opacity:1;transform:translateY(-14%) scale(1.02) scaleX(-1)}}
-/* defending stance instead of striking */
-.fighter3d.blocking .fduck{animation-name:blockMine!important}
-.fighter3d.blocking.theirs .fduck{animation-name:blockTheirs!important}
-@keyframes blockMine{
-  0%{opacity:0;transform:translateY(18%) scale(.6)}
-  16%{opacity:1;transform:translateY(-16%) scale(1.05)}
-  44%{transform:translate(-9%,-14%) scale(.96) rotate(-6deg)}
-  56%{transform:translate(-4%,-16%) scale(1.02) rotate(2deg)}
-  100%{opacity:1;transform:translateY(-14%) scale(1)}}
-@keyframes blockTheirs{
-  0%{opacity:0;transform:translateY(18%) scale(.6) scaleX(-1)}
-  16%{opacity:1;transform:translateY(-16%) scale(1.05) scaleX(-1)}
-  44%{transform:translate(-9%,-14%) scale(.96) scaleX(-1) rotate(-6deg)}
-  56%{transform:translate(-4%,-16%) scale(1.02) scaleX(-1) rotate(2deg)}
-  100%{opacity:1;transform:translateY(-14%) scale(1) scaleX(-1)}}
-/* aura under each fighter */
-.faura{position:absolute;left:8%;right:8%;bottom:2%;height:16%;border-radius:50%;
- background:radial-gradient(ellipse,var(--fc,#00fff2) 0%,transparent 70%);
- filter:blur(9px);opacity:0;animation:auraUp 2.6s ease-out forwards}
-@keyframes auraUp{0%{opacity:0;transform:scaleX(.4)}20%{opacity:.75;transform:scaleX(1)}
- 100%{opacity:.45;transform:scaleX(1)}}
-/* impact flash where they meet */
-.impact{position:absolute;left:50%;top:42%;width:34vw;max-width:190px;aspect-ratio:1;
- margin-left:-17vw;border-radius:50%;pointer-events:none;opacity:0;
- background:radial-gradient(circle,#fff 0%,#ffd83d 26%,rgba(255,67,224,.6) 48%,transparent 72%);
- animation:impactPop 2.6s ease-out forwards}
-@keyframes impactPop{0%,42%{opacity:0;transform:scale(.2)}
- 48%{opacity:1;transform:scale(1.25)}62%{opacity:0;transform:scale(2)}100%{opacity:0}}
-.speedline{position:absolute;inset:0;pointer-events:none;opacity:0;
- background:repeating-linear-gradient(100deg,transparent 0 12px,rgba(255,255,255,.5) 12px 14px);
- animation:speedFlash 2.6s ease-out forwards;mix-blend-mode:screen}
-@keyframes speedFlash{0%,42%{opacity:0}48%{opacity:.5}58%{opacity:0}100%{opacity:0}}
-.verdict{position:absolute;left:0;right:0;bottom:12%;text-align:center;
- font:900 1.5rem 'Chakra Petch',system-ui;letter-spacing:.06em;opacity:0;
- animation:verdictIn .6s cubic-bezier(.3,1.5,.4,1) 1.5s forwards}
-@keyframes verdictIn{0%{opacity:0;transform:scale(.5)}100%{opacity:1;transform:scale(1)}}
-.fighter3d.won .fduck{filter:drop-shadow(0 0 18px #3dff9e) drop-shadow(0 18px 26px rgba(0,0,0,.7))}
-.fighter3d.lost{animation:loseFall 1s ease-in 1.5s forwards}
-
-/* ---- feature 1: floating damage numbers ---- */
-.dmgnum{position:fixed;z-index:70;pointer-events:none;
- font:800 clamp(1.6rem,7vw,2.4rem) 'Chakra Petch',system-ui;
- text-shadow:0 0 10px currentColor,0 3px 0 rgba(0,0,0,.8);
- animation:dmgFloat 1.1s cubic-bezier(.2,.8,.3,1) forwards}
-@keyframes dmgFloat{0%{opacity:0;transform:translateY(0) scale(.5)}
- 15%{opacity:1;transform:translateY(-14px) scale(1.25)}
- 100%{opacity:0;transform:translateY(-90px) scale(1)}}
-
-/* ---- feature 2: elemental advantage callout ---- */
-.elcall{position:absolute;left:50%;top:14%;transform:translateX(-50%);z-index:65;
- font:800 clamp(.9rem,4.5vw,1.3rem) 'Chakra Petch',system-ui;letter-spacing:.06em;
- text-transform:uppercase;padding:6px 18px;border-radius:99px;
- background:rgba(6,7,13,.72);border:1px solid currentColor;text-shadow:0 0 8px currentColor;
- opacity:0;animation:elPop 1.5s cubic-bezier(.2,1.3,.3,1) forwards}
-@keyframes elPop{0%{opacity:0;transform:translateX(-50%) scale(.5) translateY(10px)}
- 20%{opacity:1;transform:translateX(-50%) scale(1.15) translateY(0)}
- 78%{opacity:1;transform:translateX(-50%) scale(1) translateY(0)}
- 100%{opacity:0;transform:translateX(-50%) scale(.9) translateY(-8px)}}
-
-/* ---- feature 3: card shatter on defeat ---- */
-.fighter3d.shatter .fcard{animation:shatterCard .6s ease-in 1.5s forwards}
-@keyframes shatterCard{0%{opacity:1;filter:none;transform:none}
- 40%{opacity:1;filter:brightness(2) saturate(0)}
- 100%{opacity:0;filter:brightness(2) saturate(0);transform:scale(1.3) rotate(8deg)}}
-.shard{position:absolute;width:14px;height:20px;pointer-events:none;z-index:66;
- background:linear-gradient(160deg,#fff,#9adfe0);opacity:0;
- animation:shardFly 1s cubic-bezier(.3,.6,.4,1) forwards}
-@keyframes shardFly{0%{opacity:1;transform:translate(0,0) rotate(0)}
- 100%{opacity:0;transform:translate(var(--sx),var(--sy)) rotate(var(--sr))}}
-
-/* ---- feature 4: rally streak banner ---- */
-.rallybanner{position:fixed;left:50%;top:22%;transform:translateX(-50%);z-index:71;
- font:800 clamp(1rem,5vw,1.5rem) 'Chakra Petch',system-ui;letter-spacing:.08em;
- text-transform:uppercase;color:#ffd83d;text-shadow:0 0 14px #ffd83d,0 2px 0 #000;
- opacity:0;pointer-events:none;animation:rallyPop 1.3s cubic-bezier(.2,1.4,.3,1) forwards}
-@keyframes rallyPop{0%{opacity:0;transform:translateX(-50%) scale(.3) rotate(-8deg)}
- 25%{opacity:1;transform:translateX(-50%) scale(1.2) rotate(3deg)}
- 40%{transform:translateX(-50%) scale(1) rotate(0)}
- 80%{opacity:1}100%{opacity:0;transform:translateX(-50%) scale(1) translateY(-16px)}}
-
-/* ---- feature 5: match-finish flash ---- */
-.finflash{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:0}
-.finflash.go{animation:finFlash .9s ease-out forwards}
-@keyframes finFlash{0%{opacity:0;background:radial-gradient(circle,#fff 0%,transparent 70%)}
- 12%{opacity:1}100%{opacity:0}}
-.finflash.win.go{background:radial-gradient(circle,#3dff9e 0%,transparent 70%)}
-.finflash.lose.go{background:radial-gradient(circle,#ff5a5a 0%,transparent 70%)}
-@keyframes loseFall{0%{opacity:1}100%{opacity:0;transform:translateY(40px) rotate(11deg) scale(.8)}}
-
-/* clash stage */
-#clash{position:fixed;inset:0;z-index:34;display:none;align-items:center;justify-content:center;
- background:radial-gradient(circle at 50% 45%,rgba(28,16,60,.96),rgba(4,6,13,.99))}
-#clash.on{display:flex}
-.clashRow{display:flex;align-items:center;gap:14px;padding:16px}
-.clashCard{width:min(38vw,168px)}
-.clashVs{font:900 1.5rem 'Chakra Petch';
- background:linear-gradient(92deg,var(--mag),var(--gold));-webkit-background-clip:text;
- background-clip:text;color:transparent;animation:vsPulse .8s ease-in-out infinite}
-@keyframes vsPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.16)}}
-.clashCard.win{animation:cWin .8s cubic-bezier(.3,1.4,.4,1)}
-.clashCard.lose{animation:cLose .9s ease-in forwards}
-@keyframes cWin{0%{transform:scale(1)}40%{transform:scale(1.14) translateY(-8px)}100%{transform:scale(1)}}
-@keyframes cLose{0%{transform:scale(1);opacity:1}
- 100%{transform:scale(.72) translateY(30px) rotate(9deg);opacity:0;filter:grayscale(1)}}
-/* hand */
-.handbar{position:relative;margin-top:10px;background:rgba(10,14,28,.82);
- border:1px solid var(--edge);border-radius:15px;padding:9px}
-.handhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px;
- font:800 .64rem 'Chakra Petch',system-ui;letter-spacing:.08em;color:var(--dim)}
-.handhead b{color:var(--cyan)}
-.hand{display:flex;gap:6px;overflow-x:auto;padding-bottom:3px}
-.hand::-webkit-scrollbar{display:none}
-.hcard{flex:0 0 auto;width:84px;min-height:118px;aspect-ratio:5/7;border-radius:8px;overflow:hidden;
- border:1px solid #2a3560;position:relative;transition:.15s;background:#0b0f1e}
-.hcard:active{transform:translateY(-4px) scale(1.05)}
-.hcard img{width:100%;height:100%;object-fit:cover}
-.hcard.sel{outline:2px solid var(--gold);outline-offset:1px}
-.hcard.item{border-color:var(--mint);background:linear-gradient(160deg,#0d2018,#12301f)}
-.hcard .hr{position:absolute;top:1px;left:2px;font-size:.44rem;color:var(--gold);
- text-shadow:0 1px 2px #000}
-.dieBtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
- border:0;border-radius:13px;padding:13px;margin-top:9px;
- font:800 .82rem 'Chakra Petch';text-transform:uppercase;letter-spacing:.06em;color:#06070d;
- background:linear-gradient(96deg,var(--gold),var(--mint))}
-.die{font-size:1.3rem;animation:dieRoll .6s ease-out}
-@keyframes dieRoll{0%{transform:rotate(0) scale(.6)}100%{transform:rotate(360deg) scale(1)}}
-.adBtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}
-
-/* ---- unified battle scene: field rows + duel stage, one reliable display ---- */
-.b2scene{width:100%;min-height:300px;border-radius:14px;overflow:hidden;margin-bottom:8px;
-  background:radial-gradient(ellipse at 50% 30%,#1a2240,#070a14 75%);position:relative;
-  display:flex;flex-direction:column;gap:10px;padding:10px;
-  transition:transform .5s cubic-bezier(.3,.8,.3,1)}
-.b2scene.placing .b2side.mine{transform:scale(1.03)}
-.b2scene.placing .b2side.foe{opacity:.5;transform:scale(.95)}
-.b2scene.resolving{transform:scale(1)}
-.b2scene.resolving .b2side{opacity:1;transform:scale(1)}
-.b2side{background:rgba(20,27,51,.6);border:1px solid var(--edge);border-radius:14px;padding:10px;
-  transition:opacity .35s ease,transform .35s ease}
-.b2side.fadeout{opacity:0;transform:scale(.96);pointer-events:none}
-.b2label{font:700 .68rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.06em;
-  color:var(--dim);margin-bottom:8px}
-.b2row{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:minmax(min(15vw,60px),auto);gap:6px}
-.b2slot{aspect-ratio:5/7;border-radius:8px;border:1.5px dashed var(--edge);
-  display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
-  background:rgba(0,0,0,.2)}
-.b2slot.filled{border-style:solid;border-color:#3a4570}
-.b2slot.filled.r5{border-color:#ff43e0;box-shadow:0 0 16px rgba(255,67,224,.5)}
-.b2slot.filled.r4{border-color:#ffd83d;box-shadow:0 0 12px rgba(255,216,61,.4)}
-.b2slot.filled{animation:b2Snap .35s cubic-bezier(.2,1.4,.4,1)}
-@keyframes b2Snap{0%{transform:scale(.7) rotate(-8deg);opacity:0}60%{transform:scale(1.08) rotate(2deg)}100%{transform:scale(1) rotate(0);opacity:1}}
-/* deliberately simple card display - plain image + text, no layered effects to distort it */
-.b2simplecard{position:absolute;inset:0;display:flex;flex-direction:column}
-.b2simplecard img{width:100%;flex:1;object-fit:cover;display:block;min-height:0}
-.b2simplecard .b2simplename{font:700 .56rem 'Chakra Petch';padding:2px 4px;
-  background:rgba(0,0,0,.75);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.b2simplecard .b2simplemeta{display:flex;justify-content:space-between;padding:1px 4px 2px;
-  font:700 .5rem 'Chakra Petch';background:rgba(0,0,0,.75);color:var(--gold)}
-.b2slot .b2mode{position:absolute;bottom:2px;left:0;right:0;text-align:center;
-  font:800 .52rem 'Chakra Petch';padding:1px 0;background:rgba(0,0,0,.6)}
-.b2slot .b2mode.atk{color:#ff5a5a}
-.b2slot .b2mode.def{color:#63f7ff}
-.b2slot.target{border-color:#3dff9e;box-shadow:0 0 0 2px #3dff9e,0 0 14px rgba(61,255,158,.5);
-  animation:targetPulse 1s ease-in-out infinite}
-@keyframes targetPulse{0%,100%{opacity:1}50%{opacity:.6}}
-.b2slot.can-attack{border-color:#ffd83d;box-shadow:0 0 0 2px #ffd83d;cursor:pointer}
-.b2slot.attacker{border-color:#00fff2;box-shadow:0 0 0 3px #00fff2,0 0 22px rgba(0,255,242,.7);
-  z-index:3;animation:attackerPulse .8s ease-in-out infinite}
-@keyframes attackerPulse{0%,100%{transform:scale(1.08) translateY(-2px)}50%{transform:scale(1.14) translateY(-4px)}}
-.b2slot.supporter{border-color:#ffd83d;box-shadow:0 0 0 3px #ffd83d,0 0 16px rgba(255,216,61,.6);
-  z-index:2;transform:scale(1.05) translateY(-1px)}
-.b2slot.spent{opacity:.45}
-.b2hidden{grid-column:1/-1;text-align:center;color:var(--dim);font-size:.78rem;padding:16px 0}
-#b2FoeRow:has(.b2hidden){grid-auto-rows:auto;display:block}
-
-/* ---- duel stage: everything else disappears, two cards take over ---- */
-.b2duelstage{position:absolute;inset:0;z-index:5;overflow-y:auto;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;
-  background:radial-gradient(circle at 50% 45%,#141b38,#05070f 78%);
-  opacity:0;pointer-events:none;transition:opacity .4s ease}
-.b2duelstage.clash{opacity:1;pointer-events:auto}
-.b2cardsRow{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;flex:0 0 auto}
-.b2duelstage .b2duelcard{width:74px;height:104px;flex:0 0 auto}
-.b2duelstage .b2duelvs{font-size:1.2rem;flex:0 0 auto}
-.b2duelstage .b2diceRow{flex:0 0 auto;margin-bottom:0}
-.b2duelstage .b2die{width:34px;height:34px;font-size:.9rem}
-.b2duelstage .b2dietag{font-size:.52rem;min-height:11px}
-.b2duelstage .b2duelresult{flex:0 0 auto;font-size:.64rem;line-height:1.3;
-  margin-top:0;text-align:center;max-width:100%}
-.b2duelcard{width:38vw;max-width:150px;min-height:min(53vw,210px);aspect-ratio:5/7;border-radius:14px;overflow:hidden;
-  border:2px solid #3a4570;box-shadow:0 10px 30px rgba(0,0,0,.6);opacity:0;
-  transform:scale(.6) translateY(20px);transition:all .8s cubic-bezier(.2,1,.3,1);
-  display:flex;flex-direction:column}
-.b2duelstage.clash .b2duelcard{opacity:1;transform:scale(1) translateY(0)}
-.b2duelcard img{width:100%;flex:1;object-fit:cover}
-.b2duelcard b{display:block;text-align:center;padding:6px;font:800 .8rem 'Chakra Petch';
-  background:rgba(0,0,0,.7)}
-.b2duelcard.mine{box-shadow:0 10px 30px rgba(0,255,242,.35),0 0 0 2px #00fff2}
-.b2duelcard.foe{box-shadow:0 10px 30px rgba(255,67,224,.35),0 0 0 2px #ff43e0}
-.b2support{font:700 .58rem 'Outfit';color:var(--gold);text-align:center;margin-top:2px}
-.b2duelempty{display:flex;align-items:center;justify-content:center;height:100%;
-  color:var(--dim);font-size:.75rem;text-align:center;padding:10px}
-.b2duelvs{font-size:2rem;opacity:0;transition:opacity .8s ease .4s}
-.b2duelstage.clash .b2duelvs{opacity:1}
-.b2diceRow{display:flex;justify-content:space-between;width:100%;padding:0 6px;margin-bottom:6px}
-.b2diecol{display:flex;flex-direction:column;align-items:center;gap:4px}
-.b2dietag{font:800 .6rem 'Chakra Petch';letter-spacing:.04em;min-height:14px;opacity:0;transition:opacity .3s}
-.b2dietag.show{opacity:1}
-.b2dietag.crit{color:#ffd83d;text-shadow:0 0 8px rgba(255,216,61,.6)}
-.b2dietag.fumble{color:#ff5a5a}
-.b2dietag.normal{color:#63f7ff}
-.b2die{width:54px;height:54px;border-radius:12px;background:linear-gradient(155deg,#1a2242,#0c1020);
-  border:2px solid var(--edge);display:flex;align-items:center;justify-content:center;
-  font:900 1.5rem 'Chakra Petch';color:#63f7ff;box-shadow:0 6px 16px rgba(0,0,0,.5);
-  opacity:0}
-.b2die.mine{box-shadow:0 6px 16px rgba(0,0,0,.5),0 0 14px rgba(0,255,242,.3)}
-.b2die.foe{box-shadow:0 6px 16px rgba(0,0,0,.5),0 0 14px rgba(255,67,224,.3)}
-.b2die.rolling{animation:b2DieTumble .7s cubic-bezier(.3,.1,.3,1) forwards}
-.b2die.mine.rolling{--tumbleX:120vw}
-.b2die.foe.rolling{--tumbleX:-120vw}
-@keyframes b2DieTumble{
-  0%{opacity:0;transform:translateX(var(--tumbleX)) rotate(0deg) scale(.5)}
-  15%{opacity:1}
-  70%{transform:translateX(0) rotate(720deg) scale(1.15)}
-  100%{opacity:1;transform:translateX(0) rotate(900deg) scale(1)}}
-.b2duelresult{width:100%;text-align:center;color:var(--ink);font:700 .88rem 'Chakra Petch';
-  margin-top:12px;opacity:0;transition:opacity .6s ease 1.1s}
-.b2duelstage.clash .b2duelresult{opacity:1}
-.b2endpanel{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;gap:16px;padding:20px;
-  background:radial-gradient(circle at 50% 40%,rgba(24,14,58,.97),rgba(5,7,14,.99))}
-.b2endtitle{font:900 1.6rem 'Chakra Petch';text-transform:uppercase;letter-spacing:.04em}
-.b2endtitle.win{background:linear-gradient(120deg,#ffd83d,#3dff9e 60%,#00fff2);
-  -webkit-background-clip:text;background-clip:text;color:transparent}
-.b2endtitle.lose{color:#ff8c9a}
-.b2endrewards{font:700 1rem 'Outfit';color:var(--gold);text-align:center}
-.b2endrow{display:flex;gap:10px;width:100%;max-width:340px}
-.b2endrow .btn{flex:1}
-@keyframes duelLunge{0%{transform:scale(1) translateX(0)}
-  45%{transform:scale(1.1) translateX(var(--lunge,0))}
-  100%{transform:scale(1) translateX(0)}}
-.b2duelcard.strike{animation:duelLunge .55s cubic-bezier(.3,.6,.3,1)}
-.b2mode.spent{position:absolute;bottom:2px;left:0;right:0;text-align:center;
-  font:800 .5rem 'Chakra Petch';padding:1px 0;background:rgba(0,0,0,.7);color:#8b95bd}
-
-.hcard.selected{outline:3px solid transparent;
-  border-image:linear-gradient(90deg,#ff5a5a,#ffd83d,#3dff9e,#00fff2,#a78bff,#ff5a5a) 1;
-  animation:rainbowSpin 2.5s linear infinite;transform:translateY(-6px) scale(1.05)}
-@keyframes rainbowSpin{0%{filter:hue-rotate(0deg)}100%{filter:hue-rotate(360deg)}}
-
-.b2card{background:rgba(8,11,22,.97);border:2px solid var(--cyan);border-radius:16px;
-  padding:14px;margin-bottom:10px;box-shadow:0 0 24px rgba(0,255,242,.25)}
-.b2status{text-align:center;color:var(--dim);font-size:.8rem;padding:6px 0;min-height:1.4em}
-#b2PlacementsLeft{color:#ffd83d;font-weight:700}
-body.b2win #v-battle2{animation:b2FlashWin .9s ease-out}
-body.b2lose #v-battle2{animation:b2FlashLose .9s ease-out}
-@keyframes b2FlashWin{0%{background:rgba(61,255,158,0)}15%{background:rgba(61,255,158,.35)}100%{background:rgba(61,255,158,0)}}
-@keyframes b2FlashLose{0%{background:rgba(255,90,90,0)}15%{background:rgba(255,90,90,.35)}100%{background:rgba(255,90,90,0)}}
-
 /* ---- collapsible bottom nav, more room for the player ---- */
 nav{transition:transform .3s cubic-bezier(.3,1,.4,1)}
 nav.collapsed{transform:translateY(100%);pointer-events:none}
@@ -1242,11 +754,6 @@ nav.collapsed{transform:translateY(100%);pointer-events:none}
   color:#06070d;font-size:1.15rem;box-shadow:0 8px 20px rgba(0,0,0,.55);
   display:flex;align-items:center;justify-content:center}
 
-/* ---- dedicated full-screen battle mode: header + nav disappear entirely ---- */
-body.in-battle header{display:none}
-body.in-battle nav{display:none}
-body.in-battle .navToggle{display:none}
-body.in-battle main{padding-top:0;min-height:100vh}
 body.in-rip header{display:none}
 body.in-rip nav{display:none}
 body.in-rip .navToggle{display:none}
@@ -1259,54 +766,11 @@ body.in-rip .packwrap{width:min(72vw,300px)!important}
   border-radius:999px;padding:11px 18px!important;font-size:.82rem!important;
   box-shadow:0 8px 22px rgba(0,255,242,.35)}
 body.in-rip .ripFloatTab{display:none}
-body.in-battle #v-battle{min-height:100vh;padding-top:env(safe-area-inset-top,10px)}
-
-/* ---- the battlefield: an actual table, not a sketch ---- */
-.arenaWrap{
-  background:
-    radial-gradient(ellipse 90% 40% at 50% 0%,rgba(255,255,255,.06),transparent 60%),
-    repeating-linear-gradient(118deg,rgba(255,255,255,.018) 0 2px,transparent 2px 7px),
-    repeating-linear-gradient(28deg,rgba(0,0,0,.05) 0 2px,transparent 2px 7px),
-    radial-gradient(900px 380px at 50% -12%,rgba(255,67,224,.15),transparent 62%),
-    radial-gradient(700px 340px at 50% 112%,rgba(0,255,242,.13),transparent 62%),
-    linear-gradient(180deg,#182036,#0c111f 46%,#182036);
-  box-shadow:inset 0 2px 24px rgba(0,0,0,.55),inset 0 -2px 24px rgba(0,0,0,.4),
-    0 12px 34px rgba(0,0,0,.45);
-  border-color:#3a4570}
-.cslot{box-shadow:0 5px 11px rgba(0,0,0,.55),0 1px 0 rgba(255,255,255,.07) inset,
-  0 0 0 1px rgba(0,0,0,.3);transform:rotate(var(--tilt,0deg))}
-.cslot:nth-child(5n+1){--tilt:-1.3deg}
-.cslot:nth-child(5n+2){--tilt:.8deg}
-.cslot:nth-child(5n+3){--tilt:-.5deg}
-.cslot:nth-child(5n+4){--tilt:1.1deg}
-.cslot:nth-child(5n+5){--tilt:-.9deg}
-.cslot:active{transform:scale(.95) rotate(0)}
-.pile{box-shadow:2px 3px 0 rgba(0,0,0,.35),4px 6px 0 rgba(0,0,0,.22),0 8px 16px rgba(0,0,0,.5)}
-.hcard{box-shadow:0 5px 12px rgba(0,0,0,.5)}
-
 /* ---- responsive: width breakpoints on top of the height ones already in place ---- */
 @media (max-width:360px){
   header{padding:8px 10px!important}
   .brand{font-size:.92rem!important}
   .chip{padding:4px 7px!important;font-size:.72rem!important;gap:3px!important}
-  .cslot{border-radius:6px}
-  .pile{font-size:.4rem}
-  .hcard{width:48px!important}
-}
-@media (orientation:landscape) and (max-height:520px){
-  body.in-battle header{display:none}
-  .arenaWrap{padding:4px}
-  .side{grid-template-columns:28px 1fr 28px}
-  .pile{font-size:.36rem}
-  .hpbig{height:6px}
-  .hpname{font-size:.56rem}
-  .handbar{padding:6px!important;margin-top:4px}
-  .hand .hcard{width:36px!important;height:50px!important}
-  .dieBtn,.adBtns button{padding:7px 0!important;font-size:.74rem!important}
-  #log{max-height:44px;overflow-y:auto}
-}
-@media (min-width:700px){
-  .arenaWrap{padding:16px}
 }
 
 /* ---- compact mode: short screens never need to scroll to reach the buttons ---- */
@@ -1314,28 +778,6 @@ body.in-battle #v-battle{min-height:100vh;padding-top:env(safe-area-inset-top,10
   .packstage{gap:8px!important;padding:2px 0!important}
   .diffbox{margin-bottom:6px!important}
   .packrow{gap:6px!important;margin-bottom:6px!important}
-  .arenaWrap{padding:6px 6px;margin-bottom:6px}
-  .side.foe{margin-bottom:4px}
-  .side.me{margin-top:4px}
-  .rows{gap:3px}
-  .slotrow{gap:3px}
-  .hpwrap{padding:1px 2px 3px}
-  .hpbig{height:8px}
-  .hpname{font-size:.6rem}
-  .hpnum{font-size:.7rem}
-  .adBtns{margin-top:5px}
-  .adBtns button{padding:9px 0!important;font-size:.82rem!important}
-  .handbar{margin-top:5px;padding:8px!important}
-  .handhead{margin-bottom:4px}
-  .hand{gap:4px}
-  .hand .hcard{width:44px!important;height:62px!important}
-  .dieBtn{padding:9px 0!important;font-size:.82rem!important}
-  .pile{font-size:.42rem}
-  .pile em{font-size:.85rem}
-  /* mode-select screen: this was the one still requiring scroll */
-  #battleSetup .panel{padding:10px 12px;margin-bottom:8px}
-  #battleSetup .panel h3{font-size:.82rem;margin-bottom:3px}
-  #battleSetup .panel p{display:none}
   .grid{gap:7px}
   .sitem{padding:10px}
   .sitem .si{font-size:1.3rem;margin-bottom:3px}
@@ -1343,65 +785,8 @@ body.in-battle #v-battle{min-height:100vh;padding-top:env(safe-area-inset-top,10
   .sitem span{font-size:.68rem;line-height:1.25}
   .sitem .price{font-size:.6rem;margin:4px 0}
   .sitem button{padding:7px 0!important;font-size:.72rem!important}
-  .modeGroupHead{margin:8px 2px 5px!important;font-size:.66rem!important}
-  #b2StaffLink{padding:8px!important;font-size:.7rem!important;margin-top:8px!important}
-}
-@media (max-height:640px){
-  .arenaWrap{padding:4px}
-  .cslot{border-radius:6px}
-  .hpbig{height:6px}
-  .rows{gap:2px}
-  .slotrow{gap:2px}
-  #log{max-height:60px;overflow-y:auto;padding:6px!important}
-  #battleSetup .panel p{display:none}
 }
 
-/* ---- mode select group headers ---- */
-.modeGroupHead{font:800 .74rem 'Chakra Petch',system-ui;letter-spacing:.06em;
- text-transform:uppercase;color:var(--dim);margin:14px 2px 8px;
- grid-column:1/-1}
-.modeGroupHead:first-child{margin-top:2px}
-.adBtns button{border:0;border-radius:13px;padding:14px;font:800 .8rem 'Chakra Petch';
- text-transform:uppercase;letter-spacing:.06em}
-.adBtns .atk{background:linear-gradient(96deg,#ff5a5a,var(--mag));color:#fff}
-.adBtns .def{background:linear-gradient(96deg,#5ab4ff,var(--cyan));color:#06070d}
-.adBtns button[disabled]{opacity:.35;pointer-events:none}
-
-/* battle */
-.arena{display:grid;grid-template-columns:1fr auto 1fr;gap:9px;align-items:center;
-  margin-bottom:13px}
-.fighter{background:var(--deep);border:1px solid var(--edge);border-radius:15px;
-  padding:11px;text-align:center}
-.fighter img{width:100%;aspect-ratio:5/7;object-fit:cover;border-radius:10px;
-  margin-bottom:8px}
-.fighter b{display:block;font-size:.8rem;text-transform:capitalize}
-.fighter span{font-size:.68rem;color:var(--dim)}
-.vs{font:900 1.16rem 'Chakra Petch';
-  background:linear-gradient(92deg,var(--mag),var(--gold));-webkit-background-clip:text;
-  background-clip:text;color:transparent}
-.hpbar{height:7px;border-radius:99px;background:#1d2444;overflow:hidden;margin-top:7px}
-.hpbar i{display:block;height:100%;border-radius:99px;transition:width .5s ease;
-  background:linear-gradient(90deg,var(--mint),var(--cyan))}
-.hpbar.foe i{background:linear-gradient(90deg,var(--mag),#ff7a5a)}
-#log{background:#080b16;border:1px solid var(--edge);border-radius:13px;padding:11px;
-  height:132px;overflow-y:auto;font-size:.79rem;line-height:1.65;color:var(--dim)}
-#log b{color:var(--cyan)}
-#log .win{color:var(--gold);font-weight:800}
-.facedown{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:11px}
-.fd{aspect-ratio:5/7;border-radius:11px;cursor:pointer;position:relative;
-  background:
-   repeating-linear-gradient(45deg,rgba(255,255,255,.28) 0 1px,transparent 1px 9px),
-   repeating-linear-gradient(-45deg,rgba(255,255,255,.22) 0 1px,transparent 1px 9px),
-   linear-gradient(140deg,#1b1140,#3b1a6e 46%,#6a1f7a);
-  background-size:18px 18px,18px 18px,auto;
-  border:2px solid #4a3a8c;display:flex;align-items:center;justify-content:center;
-  font-size:1.32rem;transition:.16s;animation:fdFloat 3.4s ease-in-out infinite}
-.fd:nth-child(2){animation-delay:.2s}.fd:nth-child(3){animation-delay:.4s}
-.fd:nth-child(4){animation-delay:.6s}.fd:nth-child(5){animation-delay:.8s}
-@keyframes fdFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.fd:active{transform:scale(.94)}
-.fd.picked{border-color:var(--gold);box-shadow:0 0 22px rgba(255,216,61,.5);
-  animation:none;transform:scale(1.05)}
 .toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%);z-index:50;
   background:var(--panel);border:1px solid var(--cyan);border-radius:13px;
   padding:12px 18px;font-weight:700;font-size:.86rem;opacity:0;pointer-events:none;
@@ -1427,180 +812,19 @@ input.search:focus{border-color:var(--cyan)}
 #rvSell:active{transform:translateY(2px) scale(.99)}
 #rvSell[disabled]{opacity:.4;pointer-events:none}
 
-/* ============ POKÉMON-STYLE DUCK DUEL ============ */
-#v-battle2{padding-bottom:28px}
-.pk-topbar{background:linear-gradient(160deg,rgba(22,30,58,.9),rgba(12,16,34,.82))!important}
-.pk-teamhp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:7px}
-.pk-thp{display:flex;align-items:center;gap:6px;font:800 .58rem 'Chakra Petch',system-ui;letter-spacing:.08em;color:var(--dim)}
-.pk-thp .hpbig{flex:1;height:8px}
-.pk-thp b{font:800 .7rem 'Outfit',system-ui;color:var(--ink);min-width:30px;text-align:right}
-.pk-thp.foe b{text-align:right}
-.pk-stadium{position:relative;border-radius:20px;overflow:hidden;padding:26px 10px 12px;margin-bottom:10px;
-  background:
-    radial-gradient(120% 95% at 50% 0%,rgba(72,98,190,.4),transparent 60%),
-    radial-gradient(120% 80% at 50% 100%,rgba(160,60,150,.28),transparent 60%),
-    repeating-linear-gradient(115deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px),
-    linear-gradient(180deg,#141d3a,#080c1a 55%,#141d3a);
-  border:1px solid #33406e;
-  box-shadow:inset 0 0 46px rgba(0,0,0,.55),0 14px 34px rgba(0,0,0,.45)}
-.pk-stadium::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;pointer-events:none;
-  background:linear-gradient(90deg,transparent,rgba(0,255,242,.5),rgba(255,67,224,.5),transparent)}
-.pk-arena-name{position:absolute;top:8px;left:0;right:0;text-align:center;z-index:4;
-  font:800 .54rem 'Chakra Petch',system-ui;letter-spacing:.14em;color:rgba(234,238,255,.6);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
-.pk-arena-bonus{color:var(--gold)}
-.pk-duel{display:flex;flex-direction:column;gap:7px;position:relative;z-index:2}
-.pk-side{display:flex;align-items:center;gap:9px;
-  background:linear-gradient(90deg,rgba(24,34,66,.82),rgba(18,26,52,.45));
-  border:1px solid rgba(74,96,160,.45);border-radius:15px;padding:8px 9px;position:relative}
-.pk-side.me{border-color:rgba(0,255,242,.28)}
-.pk-side.foe{flex-direction:row-reverse;
-  background:linear-gradient(270deg,rgba(52,22,48,.75),rgba(20,26,52,.4));
-  border-color:rgba(180,70,140,.35)}
-.pk-portrait{position:relative;flex:0 0 auto;width:82px;aspect-ratio:5/7;border-radius:11px;overflow:hidden;
-  border:2px solid #3a4a86;background:#0b0f1e;
-  box-shadow:0 8px 20px rgba(0,0,0,.6),0 0 16px var(--glow,rgba(0,0,0,0));
-  transition:transform .2s;z-index:2}
-.pk-side.foe .pk-portrait{border-color:#5a3a7a}
-.pk-portrait.r5{border-color:#ffd83d}
-.pk-portrait.r4{border-color:#ff43e0}
-.pk-portrait img{width:100%;height:100%;object-fit:cover;display:block}
-.pk-portrait.dead{opacity:.45;filter:grayscale(1)}
-.pk-portrait .pk-el{position:absolute;top:3px;left:3px;font:800 .42rem 'Chakra Petch',system-ui;
-  letter-spacing:.05em;padding:2px 5px;border-radius:99px;background:rgba(6,8,16,.86);
-  border:1px solid var(--el,#8b95bd);color:var(--el,#fff);max-width:calc(100% - 6px);
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pk-hpwrap{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
-.pk-side.foe .pk-hpwrap{align-items:flex-end;text-align:right}
-.pk-cname{font:800 .8rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.03em;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;line-height:1.15}
-.pk-sub{font:700 .52rem 'Chakra Petch',system-ui;color:var(--dim);letter-spacing:.03em;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-.pk-hpbar{width:100%;height:11px;border-radius:99px;background:#0a0e1c;border:1px solid #2d3a68;
-  overflow:hidden;position:relative}
-.pk-hpbar i{display:block;height:100%;border-radius:99px;transition:width .55s cubic-bezier(.3,1,.4,1);
-  background:linear-gradient(90deg,#3dff9e,#00fff2);box-shadow:0 0 10px rgba(0,255,242,.45)}
-.pk-side.foe .pk-hpbar i{background:linear-gradient(90deg,#ffd83d,#ff5a5a);box-shadow:0 0 10px rgba(255,90,90,.4)}
-.pk-hpnum{font:800 .6rem 'Outfit',system-ui;color:var(--dim)}
-.pk-hpnum b{font:900 .82rem 'Chakra Petch',system-ui;color:var(--ink)}
-.pk-meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
-.pk-side.foe .pk-meta{flex-direction:row-reverse}
-.pk-energy{display:flex;gap:1px;font-size:.62rem;line-height:1}
-.pk-energy>span{opacity:.2;filter:grayscale(1);transition:.2s}
-.pk-energy>span.on{opacity:1;filter:none;text-shadow:0 0 8px #ffd83d}
-.pk-statuses{display:flex;gap:3px;flex-wrap:wrap}
-.pk-st{font:800 .42rem 'Chakra Petch',system-ui;padding:1px 5px;border-radius:99px;
-  letter-spacing:.05em;text-transform:uppercase;line-height:1.5}
-.pk-st.burn{background:rgba(255,120,40,.2);color:#ff9a4d;border:1px solid #a34a1a}
-.pk-st.poison{background:rgba(61,255,158,.16);color:#8dffc4;border:1px solid #2a8a5c}
-.pk-st.freeze{background:rgba(120,200,255,.18);color:#9fe0ff;border:1px solid #357aa8}
-.pk-st.regen{background:rgba(0,255,242,.14);color:#63f7ff;border:1px solid #1e7a80}
-.pk-st.weaken{background:rgba(180,120,255,.18);color:#c9a8ff;border:1px solid #5a3a9a}
-.pk-st.guard{background:rgba(255,216,61,.16);color:#ffd83d;border:1px solid #8a7016}
-.pk-bench{display:flex;gap:4px;flex:0 0 auto;align-self:center}
-.pk-bmini{position:relative;width:30px;aspect-ratio:5/7;border-radius:6px;overflow:hidden;
-  border:1.5px solid #33406e;background:#0b0f1e;cursor:pointer;transition:.15s;flex:0 0 auto}
-.pk-bmini img{width:100%;height:100%;object-fit:cover;display:block}
-.pk-bmini.act{border-color:var(--cyan);box-shadow:0 0 8px rgba(0,255,242,.55)}
-.pk-bmini.dead{filter:grayscale(1) brightness(.42);cursor:default}
-.pk-bmini.dead::after{content:"✖";position:absolute;inset:0;display:flex;align-items:center;
-  justify-content:center;font-size:.62rem;color:#ff7a7a}
-.pk-bmini i{position:absolute;left:0;bottom:0;height:3px;background:#3dff9e;display:block}
-.pk-side.foe .pk-bmini{cursor:default}
-.pk-bmini:active:not(.dead){transform:scale(.9)}
-.pk-vsline{display:flex;align-items:center;justify-content:center;gap:8px;
-  font:900 .58rem 'Chakra Petch',system-ui;color:var(--gold);letter-spacing:.18em}
-.pk-vsline::before,.pk-vsline::after{content:"";flex:1;height:1px;
-  background:linear-gradient(90deg,transparent,rgba(255,216,61,.45),transparent)}
-.pk-portrait.pk-lunge-l{animation:pkLungeL .55s cubic-bezier(.3,.7,.3,1)}
-.pk-portrait.pk-lunge-r{animation:pkLungeR .55s cubic-bezier(.3,.7,.3,1)}
-@keyframes pkLungeL{0%{transform:none}42%{transform:translate(24px,-10px) scale(1.13) rotate(3deg)}100%{transform:none}}
-@keyframes pkLungeR{0%{transform:none}42%{transform:translate(-24px,-10px) scale(1.13) rotate(-3deg)}100%{transform:none}}
-.pk-portrait.pk-hit{animation:pkHit .46s ease-out}
-@keyframes pkHit{0%{filter:brightness(2.6) saturate(1.4)}18%{transform:translate(-7px,0)}36%{transform:translate(7px,0)}
-  54%{transform:translate(-4px,0)}72%{transform:translate(3px,0)}100%{transform:none;filter:none}}
-.pk-portrait.pk-guardfx{animation:pkGuardFx .6s ease-out}
-@keyframes pkGuardFx{0%{box-shadow:0 0 0 0 rgba(255,216,61,.85),0 0 16px var(--glow,transparent)}
-  100%{box-shadow:0 0 0 15px rgba(255,216,61,0),0 0 16px var(--glow,transparent)}}
-.pk-portrait.pk-faint{animation:pkFaint .72s ease-in forwards}
-@keyframes pkFaint{0%{opacity:1}35%{filter:brightness(2.2) grayscale(.6);transform:scale(1.04) rotate(-4deg)}
-  100%{transform:translateY(26px) rotate(12deg) scale(.66);opacity:0;filter:grayscale(1)}}
-.pk-float{position:absolute;z-index:20;pointer-events:none;
-  font:900 1.55rem 'Chakra Petch',system-ui;text-shadow:0 0 10px currentColor,0 3px 0 rgba(0,0,0,.85);
-  animation:pkFloat 1s ease-out forwards}
-@keyframes pkFloat{0%{opacity:0;transform:translateY(6px) scale(.5)}
-  18%{opacity:1;transform:translateY(-8px) scale(1.25)}
-  100%{opacity:0;transform:translateY(-54px) scale(1)}}
-.pk-callout{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);z-index:25;pointer-events:none;
-  font:900 .92rem 'Chakra Petch',system-ui;letter-spacing:.06em;text-transform:uppercase;
-  padding:6px 15px;border-radius:99px;background:rgba(6,8,16,.88);border:1px solid currentColor;
-  text-shadow:0 0 10px currentColor;opacity:0;white-space:nowrap;animation:pkCall 1.15s ease-out forwards;
-  max-width:94vw}
-@keyframes pkCall{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}
-  15%{opacity:1;transform:translate(-50%,-50%) scale(1.14)}
-  75%{opacity:1;transform:translate(-50%,-50%) scale(1)}
-  100%{opacity:0;transform:translate(-50%,-64%) scale(.9)}}
-.pk-moves{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
-.pk-move{position:relative;text-align:left;border-radius:14px;padding:9px 10px;border:1px solid #2c3a68;
-  background:linear-gradient(150deg,#1a2444,#0f152b);color:var(--ink);font-family:'Outfit',system-ui,sans-serif;
-  display:flex;flex-direction:column;gap:4px;transition:.14s;overflow:hidden;cursor:pointer}
-.pk-move:active{transform:scale(.97)}
-.pk-move.strike{border-color:#7a3a4a;background:linear-gradient(150deg,#3a1c2c,#1a1024)}
-.pk-move.sig{border-color:#5a4a9a;background:linear-gradient(150deg,#251d55,#120f2c)}
-.pk-move.guard{border-color:#3d6a58;background:linear-gradient(150deg,#12302a,#0d1a22)}
-.pk-move[disabled]{opacity:.36;pointer-events:none;filter:grayscale(.4)}
-.pk-mv-top{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%}
-.pk-mv-top b{font:800 .7rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.02em;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pk-mv-cost{font:800 .56rem 'Chakra Petch',system-ui;color:#ffd83d;flex:0 0 auto;letter-spacing:.02em}
-.pk-move small{font-size:.58rem;line-height:1.3;color:var(--dim);display:block}
-.pk-efftag{font:800 .5rem 'Chakra Petch',system-ui;padding:1px 6px;border-radius:99px;align-self:flex-start;
-  letter-spacing:.04em;text-transform:uppercase}
-.pk-efftag.up{background:rgba(61,255,158,.16);color:#8dffc4}
-.pk-efftag.down{background:rgba(255,90,90,.16);color:#ff9a9a}
-.pk-efftag.even{background:rgba(139,149,189,.14);color:var(--dim)}
-.pk-trainers{margin-bottom:8px}
-.pk-trainers h4{font:800 .56rem 'Chakra Petch',system-ui;letter-spacing:.1em;color:var(--dim);
-  margin:0 0 5px;text-transform:uppercase}
-.pk-items{display:flex;gap:6px;overflow-x:auto;padding-bottom:3px;scrollbar-width:none}
-.pk-items::-webkit-scrollbar{display:none}
-.pk-item{flex:0 0 auto;width:118px;text-align:left;border-radius:11px;border:1px solid #2c3a68;
-  background:linear-gradient(155deg,#14243a,#0d1526);padding:7px 8px;display:flex;flex-direction:column;
-  gap:2px;cursor:pointer;transition:.15s;font-family:'Outfit',system-ui,sans-serif;color:var(--ink)}
-.pk-item b{font:800 .58rem 'Chakra Petch',system-ui;text-transform:uppercase;letter-spacing:.02em;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
-.pk-item small{font-size:.53rem;line-height:1.25;color:var(--dim);flex:1;display:block}
-.pk-item em{font:800 .48rem 'Chakra Petch',system-ui;color:#3dff9e;font-style:normal;text-transform:uppercase;letter-spacing:.04em}
-.pk-item.staged{border-color:#3dff9e;box-shadow:0 0 12px rgba(61,255,158,.4);transform:translateY(-2px)}
-.pk-item.spent{opacity:.32;pointer-events:none}
-.pk-item[disabled]{opacity:.45;pointer-events:none}
-.pk-hint{font:700 .68rem 'Outfit',system-ui;color:var(--dim);text-align:center;min-height:1.2em;
-  margin-bottom:8px;line-height:1.45}
-.pk-hint b{color:var(--gold)}
-#b2Log.pk-log{background:#080b16;border:1px solid var(--edge);border-radius:13px;padding:10px 11px;
-  max-height:128px;overflow-y:auto;font-size:.72rem;line-height:1.6;color:var(--dim)}
-#b2Log.pk-log .win{color:var(--gold);font-weight:800}
-.b2iconbtn{color:#ff9a9a}
-@media (max-width:400px){
-  .pk-portrait{width:66px}
-  .pk-bmini{width:24px}
-  .pk-cname{font-size:.7rem}
-  .pk-side{gap:6px;padding:7px}
-  .pk-mv-top b{font-size:.62rem}
-  .pk-move{padding:8px 8px}
-  .pk-float{font-size:1.3rem}
-  .pk-callout{font-size:.78rem}
-}
 </style>
 </head><body>
 <script>
 // ---- cache-busting: if this page is stale, force a real reload ----
 (function(){
-  var myVersion = "7c4e9a1b2d63";
+  var mv = document.querySelector('meta[name="game-version"]');
+  var myVersion = mv ? mv.content : '';
   fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })
     .then(function(r){ return r.text(); })
     .then(function(latest){
       latest = (latest||'').trim();
-      if(latest && latest !== myVersion){
+      if(latest && myVersion && latest !== myVersion && !sessionStorage.getItem('duckReloaded')){
+        try{ sessionStorage.setItem('duckReloaded', '1'); }catch(e){}
         var url = new URL(location.href);
         url.searchParams.set('_v', latest);
         location.replace(url.toString());
@@ -1665,6 +889,7 @@ input.search:focus{border-color:var(--cyan)}
   <!-- ============ RIP ============ -->
   <section class="view on" id="v-rip">
     <div class="hd"><h2>Choose your pack</h2><span id="ripHint">Swipe down to rip</span></div>
+    <div id="streakChip" class="streakChip"></div>
     <div id="freePackBanner" class="freePackBanner" style="display:none">
       <span>🎁 <b id="freePackCount">0</b> free pack<span id="freePackPlural">s</span> waiting</span>
       <button class="btn ghost" id="freePackOpen" style="padding:8px 16px">Open one</button>
@@ -1757,7 +982,7 @@ input.search:focus{border-color:var(--cyan)}
     <div id="st-shard" class="stpane">
       <div class="panel">
         <h3>💎 Shard exclusives</h3>
-        <p>Only buyable with Diamond Shards, earned from battles.</p>
+        <p>Only buyable with Diamond Shards, earned from free packs, codes and 4★–5★ pulls.</p>
         <div id="shardShop" class="shopgrid"></div>
       </div>
     </div>
@@ -1794,7 +1019,8 @@ input.search:focus{border-color:var(--cyan)}
       <button class="btn ghost" id="marketRefresh" style="margin-top:11px">🔄 New page</button>
       <div style="margin-top:14px">
         <h3 style="margin-bottom:8px">List one of your duplicates</h3>
-        <input class="search" id="mkCardName" placeholder="Exact card name (e.g. Abyss)">
+        <input class="search" id="mkCardName" list="mkCardList" placeholder="Pick a spare card">
+        <datalist id="mkCardList"></datalist>
         <select id="mkCardKind" style="margin-top:8px">
           <option value="duck">Duck card</option>
           <option value="item">Item card</option>
@@ -1803,92 +1029,6 @@ input.search:focus{border-color:var(--cyan)}
         <button class="btn alt" id="mkListBtn" style="margin-top:8px">List it</button>
       </div>
     </div>
-  </section>
-
-  <!-- ============ BATTLE ============ -->
-  <section class="view" id="v-battle">
-    <div id="battleSetup">
-      <div class="hd"><h2>Battle</h2><span>Pick a mode</span></div>
-      <div class="panel">
-        <h3>How it works</h3>
-        <p>Your <b>3 strongest ducks</b> form a team. Each duck has its own HP and ⚡ energy.
-           Each turn pick a move: <b>Strike</b> (1⚡), your duck's <b>Signature</b> ability (2⚡), <b>Guard</b> (+1⚡, take less damage) or <b>Switch</b> to a bench duck. Faster ducks act first, and elements hit harder or weaker based on type. Knock out all 3 opposing ducks to win.</p>
-      </div>
-      <div class="panel" id="battleOnlinePanel">
-        <h3><span class="lbLiveDot"></span>Online Now</h3>
-        <div id="battleOnlineList" class="battleOnlineList">Connecting…</div>
-      </div>
-      <div class="grid" id="modeGrid"></div>
-      <button class="btn ghost" id="b2StaffLink" style="display:none;margin-top:14px">🧪 Test the new battle system (staff only)</button>
-    </div>
-  </section>
-
-  <!-- ============ BATTLE — DUCK DUEL (Pokémon-style) ============ -->
-  <section class="view" id="v-battle2">
-    <div class="b2topbar pk-topbar">
-      <div class="b2topbar-row">
-        <h2>⚔️ Duck Duel</h2>
-        <span id="b2TurnLabel">Turn 1</span>
-        <span class="b2arenaIcon" id="b2ArenaBanner" title=""></span>
-        <button class="b2iconbtn danger" id="b2Concede" title="Concede match">🏳️</button>
-      </div>
-      <div class="pk-teamhp">
-        <div class="pk-thp foe"><span>FOE</span><span class="hpbig"><i id="pkFoeTeamHp" style="width:100%"></i></span><b id="pkFoeTeamNum">0</b></div>
-        <div class="pk-thp me"><span>YOU</span><span class="hpbig"><i id="pkMyTeamHp" style="width:100%"></i></span><b id="pkMyTeamNum">0</b></div>
-      </div>
-    </div>
-
-    <div id="pkStage" class="pk-stadium"></div>
-
-    <div class="pk-moves" id="pkMoves"></div>
-
-    <div class="pk-trainers" id="pkItemsWrap">
-      <h4>🎒 Trainer items — free to use, one per turn</h4>
-      <div class="hand pk-items" id="pkItemHand"></div>
-    </div>
-
-    <div class="pk-hint" id="pkHint"></div>
-    <div id="b2Log" class="pk-log"></div>
-
-    <div id="b2EndPanel" class="b2endpanel" style="display:none">
-      <div class="b2endtitle" id="b2EndTitle"></div>
-      <div class="b2endrewards" id="b2EndRewards"></div>
-      <div class="b2endrow">
-        <button class="btn ghost" id="b2EndExit">Exit</button>
-        <button class="btn" id="b2EndRematch">Rematch</button>
-      </div>
-    </div>
-  </section>
-  <section class="view" id="v-deck">
-    <div class="hd"><h2>Your deck</h2><span id="deckCount">0 / 50</span></div>
-
-    <div class="panel">
-      <h3>Rules</h3>
-      <p><b>50 cards</b> — 35 ducks and 15 items. Up to <b>2 copies</b> of anything,
-         but only <b>1 copy</b> of a 5★. Deck power sets which league you fight in.</p>
-      <div class="deckbars">
-        <div class="dbar"><span>DUCKS</span><i><b id="dbDuck"></b></i><em id="dbDuckN">0/35</em></div>
-        <div class="dbar"><span>ITEMS</span><i><b id="dbItem"></b></i><em id="dbItemN">0/15</em></div>
-      </div>
-      <div class="deckpower">
-        <span>DECK POWER</span><b id="deckPower">0</b>
-        <span class="dpb" id="deckBracket">—</span>
-      </div>
-      <div id="deckErr" class="deckerr"></div>
-      <div class="deckacts">
-        <button class="mini" id="autoDeck">⚡ Auto-build</button>
-        <button class="mini ghost" id="clearDeck">Clear</button>
-        <button class="mini alt" id="saveDeck">Save deck</button>
-      </div>
-    </div>
-
-    <div class="stabs" id="deckTabs">
-      <button class="on" data-dt="deck">In deck</button>
-      <button data-dt="ducks">Add ducks</button>
-      <button data-dt="items">Add items</button>
-    </div>
-    <input class="search" id="deckSearch" placeholder="Search…">
-    <div class="grid" id="deckGrid"></div>
   </section>
 
   <!-- ============ PROFILE ============ -->
@@ -1956,7 +1096,6 @@ input.search:focus{border-color:var(--cyan)}
     </div>
     <div class="panel" id="myStanding"></div>
     <div id="lbList"></div>
-    <div id="histBox"></div>
     <div class="panel">
       <h3>Ranks</h3>
       <div id="tierList"></div>
@@ -1969,8 +1108,8 @@ input.search:focus{border-color:var(--cyan)}
   <button class="on" data-v="rip"><em>📦</em>Rip</button>
   <button data-v="col"><em>🗂️</em>Collection</button>
   <button data-v="store"><em>🏪</em>Store</button>
-  <button data-v="battle"><em>⚔️</em>Battle</button>
-  <button data-v="deck"><em>🃏</em>Deck</button>
+  <button data-v="trade"><em>🔁</em>Trade</button>
+  <button data-v="profile"><em>🦆</em>Profile</button>
   <button data-v="ranks"><em>🏆</em>Ranks</button>
 </nav>
 <button id="navToggle" class="navToggle">☰</button>
@@ -1996,8 +1135,6 @@ input.search:focus{border-color:var(--cyan)}
   <div id="viewSlot"></div>
   <div class="vrow"><button class="mini ghost" id="closeView">Close</button><button class="mini" id="viewBuyBtn" style="display:none"></button></div>
 </div>
-<div id="clash"><div class="clashRow"><div class="clashCard" id="clashMine"></div><div class="clashVs">VS</div><div class="clashCard" id="clashFoe"></div></div></div>
-<div id="dice"></div>
 <div class="toast" id="toast"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -2288,879 +1425,6 @@ function startPresence(){
   }catch(e){ /* presence is a nice-to-have, never block the game over it */ }
 }
 
-/* ============ BATTLE — POKÉMON-STYLE DUCK DUEL ============ */
-let B2 = null;
-let PK_TIMERS = [];
-let pkPollTimer = null;
-function pkSleep(ms){ return new Promise(r => { const t = setTimeout(r, ms); PK_TIMERS.push(t); }); }
-function pkClearTimers(){ PK_TIMERS.forEach(t => clearTimeout(t)); PK_TIMERS = []; }
-function pkRnd(){ return Math.random(); }
-
-const PK_MAX_ENERGY = 3;
-const PK_COST = { strike: 1, signature: 2, guard: 0, switch: 0 };
-
-const PK_ABILITY_CATEGORY = {
-  burn:'empower', poison:'empower', bleed:'empower', flare:'empower', crush:'empower',
-  sharpen:'empower', overload:'empower', melt:'empower', hack:'empower', shatter:'empower',
-  erase:'empower', chain:'empower', split:'empower', swarm:'empower', jolt:'empower',
-  gust:'empower', charge:'empower', pressure:'weaken',
-  freeze:'control', stun:'control', blind:'control', confuse:'control',
-  curse:'weaken', hex:'weaken', lull:'weaken', wash:'weaken', smother:'weaken',
-  shield:'shield', armor:'shield', warp:'shield', phase:'shield', reflect:'shield',
-  refract:'shield', dazzle:'shield', rewind:'shield', clash:'shield', spectrum:'shield',
-  regen:'heal', drain:'heal', siphon:'heal', soothe:'heal',
-};
-
-const B2_ARENAS = [
-  { id:'tidal',  name:'Tidal Shallows',  theme:'tidal',  desc:'Tidal ducks hit 12% harder here.' },
-  { id:'ember',  name:'Ember Fields',    theme:'ember',  desc:'Ember ducks hit 12% harder here.' },
-  { id:'frost',  name:'Frostbound Wastes', theme:'frost', desc:'Frost ducks hit 12% harder here.' },
-  { id:'verdant',name:'Verdant Grove',   theme:'verdant',desc:'Verdant ducks hit 12% harder here.' },
-  { id:'void',   name:'The Void Between',theme:'void',   desc:'Void ducks hit 12% harder here.' },
-  { id:'radiant',name:'Radiant Spire',   theme:'radiant',desc:'Radiant ducks hit 12% harder here.' },
-  { id:'neutral',name:'Open Plains',     theme:null,     desc:'No terrain advantage. A fair fight.' },
-];
-function b2PickArena(matchId){
-  if(matchId){
-    const str = String(matchId);
-    let hash = 0;
-    for(let i=0;i<str.length;i++) hash = (hash*31 + str.charCodeAt(i)) >>> 0;
-    return B2_ARENAS[hash % B2_ARENAS.length];
-  }
-  return B2_ARENAS[Math.floor(Math.random()*B2_ARENAS.length)];
-}
-
-/* ---------------- small helpers ---------------- */
-function pkAbility(card){
-  if(!card || !card.ability) return null;
-  const cat = PK_ABILITY_CATEGORY[card.ability] || 'empower';
-  return { key: card.ability, cat, name: card.abilityName || card.ability,
-           text: card.abilityText || '' };
-}
-function pkArtOf(card){
-  if(card.isItem) return 'cards/items/' + (card.art || (card.name.toLowerCase().replace(/\s+/g,'_')+'_item.png'));
-  return 'cards/ducks/' + (card.hero || (card.name+'_hero.png'));
-}
-function pkMaxHpOf(card){ return Math.round(110 + (card.def||70)*1.5 + (card.rarity||1)*10); }
-function pkEff(attTheme, defTheme){
-  if(!attTheme || !defTheme) return 1;
-  const e = (typeof ELB === 'function') ? ELB(attTheme, defTheme) : 0;
-  return Math.max(0.5, Math.min(1.8, 1 + (e||0)));
-}
-function pkEffTag(eff){
-  if(eff >= 1.25) return '<span class="pk-efftag up">▲ super effective</span>';
-  if(eff <= 0.82) return '<span class="pk-efftag down">▼ not very effective</span>';
-  return '<span class="pk-efftag even">● neutral</span>';
-}
-function pkRngFromSeeds(a, b, turn){
-  let s = ((a|0) * 73856093 ^ (b|0) * 19349663 ^ (turn|0) * 83492791) >>> 0;
-  if(!s) s = 1;
-  return function(){
-    s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0;
-    return s / 4294967296;
-  };
-}
-
-/* ---------------- team building ---------------- */
-function pkMakeFighter(card){
-  const hp = pkMaxHpOf(card);
-  return { card, hp, maxHp: hp, energy: 0, st: {}, guard: 0, shield: 0, boost: 0, fainted: false };
-}
-function pkBuildSide(list){
-  const arr = (list||[]).filter(Boolean);
-  let ducks = arr.filter(c => c && !c.isItem && c.hero);
-  const items = arr.filter(c => c && c.isItem);
-  let sorted = ducks.slice().sort((a,b) =>
-    ((b.atk||0)+(b.def||0)+(b.spd||0)) - ((a.atk||0)+(a.def||0)+(a.spd||0)));
-  if(!sorted.length && Array.isArray(S.dex) && S.dex.length){
-    sorted = S.dex.filter(d => d.rarity <= 2).slice(0,3);
-  }
-  return {
-    team: sorted.slice(0,3).map(pkMakeFighter),
-    hand: items.slice(0,3),
-    active: 0,
-    itemsUsed: {},
-  };
-}
-function pkActive(sideKey){
-  if(!B2) return null;
-  const side = B2[sideKey];
-  if(!side) return null;
-  return side.team[side.active] || null;
-}
-function pkTeamAlive(sideKey){
-  return B2[sideKey].team.filter(x => !x.fainted).length;
-}
-function pkTeamHp(sideKey){
-  return B2[sideKey].team.reduce((a,f) => a + Math.max(0, f.hp), 0);
-}
-function pkTeamMax(sideKey){
-  const m = B2[sideKey].team.reduce((a,f) => a + f.maxHp, 0);
-  return m || 1;
-}
-
-/* ---------------- items (trainer cards) ---------------- */
-function pkItemSummary(item){
-  if(!item) return '';
-  const b = item.behaviour || '';
-  if(b === 'heal') return 'Heals the active duck for 25% HP';
-  if(b === 'shield' || b === 'evasion' || b === 'stability') return 'Shield: next hit taken is cut by 50%';
-  if(b === 'tempo' || b === 'insight' || b === 'utility') return '+1 energy and heals 15% HP';
-  if(b === 'control' || b === 'bind' || b === 'deception') return 'Weakens the foe: −20% attack for 2 turns';
-  if(b === 'aura' || b === 'growth' || b === 'surge' || b === 'burst' || b === 'ambush' || b === 'rally' || b === 'amplify') return 'Boost: next attack deals +30% damage';
-  return 'Boost: next attack deals +20% damage';
-}
-function pkApplyItem(sideKey, idx, notes){
-  const side = B2[sideKey];
-  if(!side || side.itemsUsed[idx]) return;
-  const item = side.hand[idx];
-  if(!item) return;
-  side.itemsUsed[idx] = true;
-  const f = pkActive(sideKey);
-  if(!f || f.fainted) return;
-  const who = sideKey === 'me' ? 'You' : 'Foe';
-  const b = item.behaviour || '';
-  if(b === 'heal'){
-    const h = Math.round(f.maxHp * 0.25);
-    f.hp = Math.min(f.maxHp, f.hp + h);
-    notes.push(`${who} use <b>${esc(item.name)}</b>: +${h} HP.`);
-  } else if(b === 'shield' || b === 'evasion' || b === 'stability'){
-    f.shield = 2;
-    notes.push(`${who} use <b>${esc(item.name)}</b>: shield raised.`);
-  } else if(b === 'tempo' || b === 'insight' || b === 'utility'){
-    f.energy = Math.min(PK_MAX_ENERGY, f.energy + 1);
-    const h = Math.round(f.maxHp * 0.15);
-    f.hp = Math.min(f.maxHp, f.hp + h);
-    notes.push(`${who} use <b>${esc(item.name)}</b>: +1 energy, +${h} HP.`);
-  } else if(b === 'control' || b === 'bind' || b === 'deception'){
-    const foe = pkActive(sideKey === 'me' ? 'foe' : 'me');
-    if(foe){ foe.st.weaken = 2; foe.st.weakenAmt = 0.2; }
-    notes.push(`${who} use <b>${esc(item.name)}</b>: foe weakened.`);
-  } else {
-    f.boost = (b === 'aura' || b === 'growth' || b === 'surge' || b === 'burst' || b === 'ambush' || b === 'rally' || b === 'amplify') ? 0.3 : 0.2;
-    notes.push(`${who} use <b>${esc(item.name)}</b>: next attack boosted.`);
-  }
-}
-
-/* ---------------- damage ---------------- */
-function pkCalcDamage(att, def, factor, ability, rng, notes){
-  const arena = B2 && B2.arena;
-  let dmg = (att.card.atk || 70) * factor;
-  const eff = pkEff(att.card.theme, def.card.theme);
-  if(arena && arena.theme && att.card.theme === arena.theme) dmg *= 1.12;
-  if(att.st.weaken > 0) dmg *= (1 - (att.st.weakenAmt || 0.2));
-  if(att.boost > 0){
-    const b = att.boost; dmg *= 1 + b; att.boost = 0;
-    notes.push(`Item boost: +${Math.round(b*100)}% power.`);
-  }
-  const crit = rng() < 0.08;
-  const roll = 0.9 + rng() * 0.2;
-  dmg *= roll * eff * (crit ? 1.5 : 1);
-  dmg *= 100 / (100 + (def.card.def || 70) * 0.4);
-
-  // defender passives (from its card ability)
-  const dab = pkAbility(def.card);
-  let dodged = false;
-  if(dab){
-    if(dab.key === 'armor' || dab.key === 'shield') dmg *= 0.88;
-    if((dab.key === 'phase' || dab.key === 'warp') && rng() < 0.15) dodged = true;
-  }
-  if(def.guard > 0) dmg *= 0.4;
-  if(def.shield > 0) dmg *= 0.5;
-
-  dmg = Math.max(1, Math.round(dmg));
-  if(dodged) dmg = 0;
-  return { dmg, eff, crit, dodged };
-}
-
-function pkApplySignature(att, def, ab, res, rng, notes){
-  if(!ab) return;
-  if(ab.cat === 'weaken'){
-    def.st.weaken = 2; def.st.weakenAmt = 0.2;
-    notes.push(`<b>${esc(def.card.name)}</b> is weakened (−20% attack, 2 turns).`);
-  } else if(ab.cat === 'shield'){
-    att.shield = 2;
-    notes.push(`<b>${esc(att.card.name)}</b> raises a shield (−50% next hit taken).`);
-  } else if(ab.cat === 'heal'){
-    const h = Math.round(att.maxHp * 0.15);
-    att.hp = Math.min(att.maxHp, att.hp + h);
-    notes.push(`<b>${esc(att.card.name)}</b> recovers ${h} HP.`);
-    if(ab.key === 'drain' || ab.key === 'siphon'){
-      const d = Math.round(res.dmg * 0.3);
-      if(d > 0){ att.hp = Math.min(att.maxHp, att.hp + d); notes.push(`Drain restores ${d} more HP.`); }
-    }
-  } else if(ab.cat === 'control'){
-    if(res.dmg > 0 && rng() < 0.4){
-      def.st.freeze = 1;
-      notes.push(`<b>${esc(def.card.name)}</b> is frozen and will skip its next action!`);
-    }
-  } else if(ab.cat === 'empower'){
-    if(ab.key === 'burn'){ def.st.burn = 2; notes.push(`<b>${esc(def.card.name)}</b> is burning!`); }
-    if(ab.key === 'poison' || ab.key === 'bleed'){ def.st.poison = 2; notes.push(`<b>${esc(def.card.name)}</b> is poisoned!`); }
-  }
-}
-
-/* ---------------- render ---------------- */
-function pkCardAnim(sideKey, cls, ms){
-  const el = document.getElementById(sideKey === 'me' ? 'pkMyPortrait' : 'pkFoePortrait');
-  if(!el) return;
-  el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
-  if(ms) setTimeout(() => { try{ el.classList.remove(cls); }catch(e){} }, ms);
-}
-function pkFloat(sideKey, text, color){
-  const stage = document.getElementById('pkStage');
-  const el = document.getElementById(sideKey === 'me' ? 'pkMyPortrait' : 'pkFoePortrait');
-  if(!stage || !el) return;
-  const pr = stage.getBoundingClientRect(), er = el.getBoundingClientRect();
-  const d = document.createElement('div');
-  d.className = 'pk-float';
-  d.textContent = text;
-  d.style.color = color || '#fff';
-  d.style.left = Math.max(4, er.left - pr.left + er.width/2 - 22) + 'px';
-  d.style.top = Math.max(18, er.top - pr.top) + 'px';
-  stage.appendChild(d);
-  setTimeout(() => { try{ d.remove(); }catch(e){} }, 1050);
-}
-function pkCallout(text, color){
-  const stage = document.getElementById('pkStage');
-  if(!stage) return;
-  const old = stage.querySelector('.pk-callout');
-  if(old) old.remove();
-  const d = document.createElement('div');
-  d.className = 'pk-callout';
-  d.textContent = text;
-  d.style.color = color || '#ffd83d';
-  stage.appendChild(d);
-  setTimeout(() => { try{ d.remove(); }catch(e){} }, 1250);
-}
-function pkStatusChips(f){
-  const out = [];
-  if(f.guard > 0) out.push('<span class="pk-st guard">Guarding</span>');
-  if(f.shield > 0) out.push('<span class="pk-st guard">Shield</span>');
-  if(f.boost > 0) out.push('<span class="pk-st regen">Charged</span>');
-  ['burn','poison','freeze','regen','weaken'].forEach(k => {
-    if(f.st[k] > 0) out.push(`<span class="pk-st ${k}">${k}${f.st[k] > 1 ? ' ' + f.st[k] : ''}</span>`);
-  });
-  return out.join('');
-}
-function pkSideHtml(sideKey, isFoe){
-  const side = B2[sideKey];
-  const f = side.team[side.active];
-  if(!f) return '';
-  const card = f.card;
-  const stars = '★'.repeat(card.rarity || 1);
-  const pct = Math.max(0, Math.round(f.hp / f.maxHp * 100));
-  const elCol = card.glow || '#8b95bd';
-  const energy = Array.from({length: PK_MAX_ENERGY}, (_,i) => `<span class="${i < f.energy ? 'on' : ''}">⚡</span>`).join('');
-  const bench = side.team.map((m, i) => {
-    const dead = m.fainted ? ' dead' : '';
-    const act = i === side.active ? ' act' : '';
-    const mpct = Math.max(0, Math.round(m.hp / m.maxHp * 100));
-    const tip = `${m.card.name} — ${Math.max(0,Math.round(m.hp))}/${m.maxHp} HP` + (!isFoe && !dead && !act ? ' · tap to switch' : '');
-    return `<div class="pk-bmini${act}${dead}" data-i="${i}" title="${esc(tip)}"><img src="${pkArtOf(m.card)}" alt="">${dead ? '' : `<i style="width:${mpct}%"></i>`}</div>`;
-  }).join('');
-  return `<div class="pk-side ${isFoe ? 'foe' : 'me'}">
-      <div class="pk-portrait r${card.rarity||1}${f.fainted ? ' dead' : ''}" id="${isFoe ? 'pkFoePortrait' : 'pkMyPortrait'}" style="--glow:${elCol}">
-        <img id="${isFoe ? 'pkFoeCard' : 'pkMyCard'}" src="${pkArtOf(card)}" alt="${esc(card.name)}">
-        <span class="pk-el" style="--el:${elCol}">${esc(card.elementLabel || (card.theme || '').toUpperCase() || 'DUCK')}</span>
-      </div>
-      <div class="pk-hpwrap">
-        <div class="pk-cname">${esc(card.name)} <span style="color:${elCol}">${stars}</span></div>
-        <div class="pk-sub">ATK ${card.atk || '–'} · DEF ${card.def || '–'} · SPD ${card.spd || '–'}</div>
-        <div class="pk-hpbar"><i style="width:${pct}%;${pct < 30 ? 'background:linear-gradient(90deg,#ff8a5a,#ff4a5a)' : ''}"></i></div>
-        <div class="pk-hpnum">HP <b>${Math.max(0, Math.round(f.hp))}</b> / ${f.maxHp}</div>
-        <div class="pk-meta"><span class="pk-energy" title="Energy">${energy}</span><span class="pk-statuses">${pkStatusChips(f)}</span></div>
-      </div>
-      <div class="pk-bench">${bench}</div>
-    </div>`;
-}
-function pkRender(){
-  if(!B2) return;
-  const stage = $('#pkStage');
-  if(!stage) return;
-  stage.innerHTML =
-    `<div class="pk-arena-name">📍 ${esc(B2.arena.name)}${B2.arena.theme ? ` · <span class="pk-arena-bonus">${esc(B2.arena.theme.toUpperCase())} +12%</span>` : ''}</div>` +
-    `<div class="pk-duel">${pkSideHtml('foe', true)}<div class="pk-vsline">VS</div>${pkSideHtml('me', false)}</div>`;
-
-  const myHp = pkTeamHp('me'), foeHp = pkTeamHp('foe');
-  const mh = $('#pkMyTeamHp'), fh = $('#pkFoeTeamHp');
-  if(mh) mh.style.width = Math.max(0, Math.round(myHp / pkTeamMax('me') * 100)) + '%';
-  if(fh) fh.style.width = Math.max(0, Math.round(foeHp / pkTeamMax('foe') * 100)) + '%';
-  const mn = $('#pkMyTeamNum'), fn = $('#pkFoeTeamNum');
-  if(mn) mn.textContent = Math.max(0, Math.round(myHp));
-  if(fn) fn.textContent = Math.max(0, Math.round(foeHp));
-
-  pkRenderMoves();
-  pkRenderItems();
-
-  $$('#pkStage .pk-side.me .pk-bmini').forEach(el => {
-    el.onclick = () => {
-      if(!B2 || B2.busy || B2.ready || B2.over) return;
-      const i = +el.dataset.i;
-      const m = B2.me.team[i];
-      if(!m || m.fainted || i === B2.me.active) return;
-      pkChooseAction({ type: 'switch', bench: i });
-    };
-  });
-}
-function pkRenderMoves(){
-  const box = $('#pkMoves');
-  if(!box || !B2) return;
-  const my = pkActive('me'), foe = pkActive('foe');
-  if(!my || !foe || my.fainted){ box.innerHTML = ''; pkRenderHint(); return; }
-  const ab = pkAbility(my.card);
-  const locked = B2.busy || B2.ready || B2.over;
-  const eff = pkEff(my.card.theme, foe.card.theme);
-  const tag = pkEffTag(eff);
-  const canStrike = my.energy >= 1 && !locked;
-  const canSig = my.energy >= 2 && !locked;
-  const hasBench = B2.me.team.some((m,i) => !m.fainted && i !== B2.me.active);
-  box.innerHTML =
-    `<button class="pk-move strike" id="pkMvStrike" ${canStrike ? '' : 'disabled'}>
-      <span class="pk-mv-top"><b>${esc(my.card.move || 'Strike')}</b><span class="pk-mv-cost">⚡1</span></span>
-      <small>Strike · ${esc(my.card.elementLabel || my.card.theme || '')} · power ${Math.round(my.card.atk || 70)}</small>
-      ${tag}
-    </button>
-    <button class="pk-move sig" id="pkMvSig" ${canSig ? '' : 'disabled'}>
-      <span class="pk-mv-top"><b>${esc(ab ? ab.name : 'Signature')}</b><span class="pk-mv-cost">⚡2</span></span>
-      <small>Signature · ${esc(ab && ab.text ? ab.text : 'a powerful technique')}</small>
-      ${tag}
-    </button>
-    <button class="pk-move guard" id="pkMvGuard" ${locked ? 'disabled' : ''}>
-      <span class="pk-mv-top"><b>Guard</b><span class="pk-mv-cost">+⚡</span></span>
-      <small>Brace: −60% damage this turn · +1 energy · heal 5% HP</small>
-      <span class="pk-efftag even">defensive</span>
-    </button>
-    <button class="pk-move guard" id="pkMvSwitch" ${locked || !hasBench ? 'disabled' : ''}>
-      <span class="pk-mv-top"><b>Switch</b><span class="pk-mv-cost">free</span></span>
-      <small>Tap a bench duck above, or press here to rotate to the next one</small>
-      <span class="pk-efftag even">uses your turn</span>
-    </button>`;
-  const s = $('#pkMvStrike'); if(s) s.onclick = () => pkChooseAction({ type: 'strike' });
-  const sg = $('#pkMvSig'); if(sg) sg.onclick = () => pkChooseAction({ type: 'signature' });
-  const g = $('#pkMvGuard'); if(g) g.onclick = () => pkChooseAction({ type: 'guard' });
-  const sw = $('#pkMvSwitch'); if(sw) sw.onclick = () => {
-    if(!B2 || B2.busy || B2.ready || B2.over) return;
-    const team = B2.me.team;
-    for(let k = 1; k < team.length; k++){
-      const i = (B2.me.active + k) % team.length;
-      if(i !== B2.me.active && !team[i].fainted){ pkChooseAction({ type: 'switch', bench: i }); return; }
-    }
-  };
-  pkRenderHint();
-}
-function pkRenderHint(){
-  const hint = $('#pkHint');
-  if(!hint || !B2) return;
-  if(B2.over){ hint.innerHTML = '&nbsp;'; return; }
-  if(B2.ready){ hint.innerHTML = '⏳ Waiting for opponent…'; return; }
-  if(B2.busy){ hint.innerHTML = '&nbsp;'; return; }
-  const my = pkActive('me');
-  const staged = (B2.stagedItem !== null && B2.stagedItem !== undefined) ? B2.me.hand[B2.stagedItem] : null;
-  hint.innerHTML = `Pick a move for <b>${esc(my ? my.card.name : 'your duck')}</b>` +
-    (staged ? ` · item staged: <b>${esc(staged.name)}</b>` : '') +
-    `<br>⚡ fills every turn. Guard earns energy. Faster ducks act first.`;
-}
-function pkRenderItems(){
-  const wrap = $('#pkItemsWrap'), box = $('#pkItemHand');
-  if(!wrap || !box || !B2) return;
-  if(!B2.me.hand.length){ wrap.style.display = 'none'; return; }
-  wrap.style.display = '';
-  const locked = B2.busy || B2.ready || B2.over;
-  box.innerHTML = B2.me.hand.map((it, i) => {
-    const used = !!B2.me.itemsUsed[i];
-    const staged = B2.stagedItem === i;
-    return `<button class="pk-item${staged ? ' staged' : ''}${used ? ' spent' : ''}" data-i="${i}" ${locked || used ? 'disabled' : ''}>
-      <b>${it.icon || '🧪'} ${esc(it.effect || it.name)}</b>
-      <small>${esc(pkItemSummary(it))}</small>
-      <em>${used ? 'used' : staged ? 'staged ✓ tap to cancel' : 'tap to stage'}</em>
-    </button>`;
-  }).join('');
-  box.querySelectorAll('.pk-item').forEach(el => {
-    el.onclick = () => {
-      if(!B2 || B2.busy || B2.ready || B2.over) return;
-      const i = +el.dataset.i;
-      if(B2.me.itemsUsed[i]) return;
-      B2.stagedItem = (B2.stagedItem === i) ? null : i;
-      SND.tap?.();
-      pkRenderItems(); pkRenderMoves();
-    };
-  });
-}
-function b2Log(html){
-  const log = $('#b2Log');
-  if(!log) return;
-  const line = document.createElement('div');
-  line.innerHTML = html;
-  log.appendChild(line);
-  log.scrollTop = log.scrollHeight;
-}
-
-/* ---------------- start / exit ---------------- */
-function b2Start(mode, foeDeck, foeName){
-  const online = !!foeDeck && !!(window.DuckNet && DuckNet.match);
-  const mineList = (online && Array.isArray(window._onlineDeck) && window._onlineDeck.length)
-    ? window._onlineDeck.slice()
-    : myPool();
-  const foeList = online ? foeDeck.slice() : foePool(mode);
-  const mySide = pkBuildSide(mineList);
-  const foeSide = pkBuildSide(foeList);
-  if(!mySide.team.length || !foeSide.team.length){
-    toast('You need at least one duck card to battle'); return;
-  }
-  const matchId = online ? DuckNet.match.id : null;
-  pkClearTimers();
-  clearInterval(pkPollTimer);
-  B2 = {
-    mode, online, foeName: foeName || 'Opponent',
-    me: mySide, foe: foeSide,
-    side: online ? (DuckNet.side || 'p1') : 'p1',
-    arena: b2PickArena(matchId),
-    turn: 1, busy: false, ready: false, over: false,
-    stagedItem: null, mySeed: 0, myLastAction: null,
-  };
-  $('#battleSetup').style.display = 'none';
-  $$('.view').forEach(v => v.classList.remove('on'));
-  $('#v-battle2').classList.add('on');
-  document.body.classList.add('in-battle');
-  const endPanel = document.getElementById('b2EndPanel'); if(endPanel) endPanel.style.display = 'none';
-  const pkStage = document.getElementById('pkStage');
-  if(pkStage) pkStage.innerHTML = '';
-  $('#b2Log').innerHTML = '';
-  const arenaBanner = document.getElementById('b2ArenaBanner');
-  if(arenaBanner){ arenaBanner.innerHTML = '📍 ' + B2.arena.name; arenaBanner.title = B2.arena.desc; }
-  b2Log(`<b>${esc(mode.n || mode.k || 'Battle')}</b> begins${online ? ' against ' + esc(B2.foeName) : ''}.`);
-  b2Log(`📍 <b>${esc(B2.arena.name)}</b> — ${B2.arena.desc}`);
-  b2Log(`🦆 Your team: ${mySide.team.map(f => '<b>' + esc(f.card.name) + '</b>').join(', ')}.`);
-  pkStartTurn(true);
-}
-function b2Exit(){
-  clearInterval(pkPollTimer);
-  pkClearTimers();
-  if(B2 && B2.online && window.DuckNet && DuckNet.match){ DuckNet.leave().catch(()=>{}); NET = false; }
-  const endPanel = document.getElementById('b2EndPanel'); if(endPanel) endPanel.style.display = 'none';
-  $('#v-battle2').classList.remove('on');
-  $('#battleSetup').style.display = 'block';
-  $('#v-battle').classList.add('on');
-  document.body.classList.remove('in-battle');
-  B2 = null;
-}
-function pkStartTurn(first){
-  if(!B2 || B2.over) return;
-  ['me','foe'].forEach(k => {
-    const f = pkActive(k);
-    if(f && !f.fainted) f.energy = Math.min(PK_MAX_ENERGY, f.energy + 1);
-  });
-  B2.busy = false; B2.ready = false; B2.stagedItem = null;
-  const tl = $('#b2TurnLabel'); if(tl) tl.textContent = 'Turn ' + B2.turn;
-  if(!first) b2Log(`<b>— Turn ${B2.turn} —</b>`);
-  else b2Log(`<b>— Turn 1 —</b> Pick your move!`);
-  pkRender();
-}
-
-/* ---------------- player actions ---------------- */
-async function pkChooseAction(action){
-  if(!B2 || B2.busy || B2.ready || B2.over) return;
-  if(action.type === 'switch'){
-    const m = B2.me.team[action.bench];
-    if(!m || m.fainted || action.bench === B2.me.active) return;
-  } else if(action.type === 'strike' || action.type === 'signature'){
-    const my = pkActive('me');
-    const cost = PK_COST[action.type] || 0;
-    if(!my || my.energy < cost){ toast('Not enough energy'); return; }
-  }
-  action.item = (B2.stagedItem === undefined) ? null : B2.stagedItem;
-  if(B2.online){ await pkOnlineSubmit(action); return; }
-  const foeAction = pkAIDecide();
-  await pkResolveTurn(action, foeAction, pkRnd);
-}
-async function pkOnlineSubmit(action){
-  if(!window.DuckNet || !DuckNet.match){ toast('Connection lost'); return; }
-  B2.busy = true; B2.ready = true; B2.myLastAction = action;
-  const seed = 1 + Math.floor(Math.random() * 1000000000);
-  B2.mySeed = seed;
-  pkRender();
-  try{
-    await DuckNet.move(B2.turn, { active: B2.me.active, action }, action.type, seed);
-  }catch(e){
-    toast('Could not send your move — try again');
-    B2.busy = false; B2.ready = false; B2.myLastAction = null;
-    pkRender(); return;
-  }
-  pkPollOnline();
-}
-function pkPollOnline(){
-  clearInterval(pkPollTimer);
-  const turnAt = B2.turn;
-  pkPollTimer = setInterval(async () => {
-    if(!B2 || B2.over || B2.turn !== turnAt){ clearInterval(pkPollTimer); return; }
-    if(!window.DuckNet || !DuckNet.match){ clearInterval(pkPollTimer); return; }
-    let moves = [];
-    try{ moves = await DuckNet.movesFor(turnAt); }catch(e){ return; }
-    if(!moves || moves.length < 2) return;
-    const foeMove = moves.find(m => m.player_id !== DuckNet.me.id);
-    if(!foeMove) return;
-    clearInterval(pkPollTimer);
-    if(!B2 || B2.over || B2.turn !== turnAt) return;
-    const fa = (foeMove.card && foeMove.card.action) || { type: foeMove.stance || 'guard', item: null };
-    const foeAction = Object.assign({ type: 'guard', item: null, bench: -1 }, fa);
-    const foeSeed = foeMove.roll | 0;
-    const seedP1 = B2.side === 'p1' ? B2.mySeed : foeSeed;
-    const seedP2 = B2.side === 'p1' ? foeSeed : B2.mySeed;
-    const rng = pkRngFromSeeds(seedP1, seedP2, turnAt);
-    await pkResolveTurn(B2.myLastAction, foeAction, rng);
-  }, 900);
-}
-
-/* ---------------- AI ---------------- */
-function pkAIDecide(){
-  const foe = pkActive('foe'), me = pkActive('me');
-  const side = B2.foe;
-  const action = { type: 'strike', bench: -1, item: null };
-  if(!foe || !me || foe.fainted || me.fainted) return action;
-
-  // pick an item
-  let healIdx = -1, shieldIdx = -1, tempoIdx = -1, boostIdx = -1;
-  side.hand.forEach((it, i) => {
-    if(side.itemsUsed[i]) return;
-    const b = it.behaviour || '';
-    if(b === 'heal'){ if(healIdx < 0) healIdx = i; }
-    else if(b === 'shield' || b === 'evasion' || b === 'stability'){ if(shieldIdx < 0) shieldIdx = i; }
-    else if(b === 'tempo' || b === 'insight' || b === 'utility'){ if(tempoIdx < 0) tempoIdx = i; }
-    else if(boostIdx < 0) boostIdx = i;
-  });
-  const hpPct = foe.hp / foe.maxHp;
-  if(healIdx >= 0 && hpPct < 0.55) action.item = healIdx;
-  else if(shieldIdx >= 0 && hpPct < 0.7) action.item = shieldIdx;
-  else if(tempoIdx >= 0 && foe.energy < 2) action.item = tempoIdx;
-  else if(boostIdx >= 0 && foe.energy >= 1) action.item = boostIdx;
-
-  const eff = pkEff(foe.card.theme, me.card.theme);
-  const est = (factor) => Math.round((foe.card.atk || 70) * factor * eff * 100 / (100 + (me.card.def || 70) * 0.4));
-  const strikeDmg = est(1.0), sigDmg = est(0.85);
-
-  // sometimes switch to a better matchup when in trouble
-  const bench = side.team.map((m, i) => ({ m, i })).filter(x => !x.m.fainted && x.i !== side.active);
-  if(bench.length && hpPct < 0.5 && eff <= 0.85){
-    const better = bench.find(x => pkEff(x.m.card.theme, me.card.theme) >= 1.15);
-    if(better && pkRnd() < 0.5) return { type: 'switch', bench: better.i, item: action.item };
-  }
-  if(foe.energy >= 2){
-    if(sigDmg >= me.hp) return Object.assign(action, { type: 'signature' });
-    if(eff >= 1.0 || pkRnd() < 0.6) return Object.assign(action, { type: 'signature' });
-  }
-  if(foe.energy >= 1){
-    if(strikeDmg >= me.hp || hpPct > 0.3 || pkRnd() < 0.65) return Object.assign(action, { type: 'strike' });
-    return Object.assign(action, { type: 'guard' });
-  }
-  return Object.assign(action, { type: 'guard' });
-}
-
-/* ---------------- faints / end ---------------- */
-function pkSendNext(sideKey){
-  const side = B2[sideKey];
-  const cur = side.team[side.active];
-  if(cur && !cur.fainted) return;
-  const next = side.team.findIndex(x => !x.fainted);
-  if(next >= 0){
-    side.active = next;
-    b2Log(`${sideKey === 'me' ? '🦆 You send' : '🦆 Foe sends'} out <b>${esc(side.team[next].card.name)}</b>!`);
-  }
-}
-async function pkHandleFaint(sideKey){
-  const f = pkActive(sideKey);
-  if(!f || !f.fainted) return false;
-  if(pkTeamAlive(sideKey) === 0) return true;
-  pkSendNext(sideKey);
-  pkRender();
-  await pkSleep(360);
-  return false;
-}
-async function pkEndBattle(won){
-  if(!B2 || B2.over) return;
-  B2.over = true; B2.busy = true;
-  b2Log(won ? '<span class="win">🏆 All opposing ducks fainted — you win!</span>'
-            : '<span class="win">All your ducks fainted — defeat.</span>');
-  pkRender();
-  await pkSleep(1100);
-  if(!B2) return;
-  b2FinishMatch(won);
-}
-
-/* ---------------- turn resolution ---------------- */
-async function pkResolveTurn(myAction, foeAction, rng){
-  if(!B2 || B2.over) return;
-  B2.busy = true; B2.ready = false; B2.myLastAction = null;
-  pkRender();
-
-  const p1Key = B2.side === 'p2' ? 'foe' : 'me';
-  const p2Key = p1Key === 'me' ? 'foe' : 'me';
-  const actOf = k => k === 'me' ? myAction : foeAction;
-
-  // 1. staged items resolve first, p1 then p2 (same order on both clients)
-  const usedItemNotes = [];
-  for(const k of [p1Key, p2Key]){
-    const a = actOf(k);
-    if(!a) continue;
-    if(a.item !== null && a.item !== undefined && !B2[k].itemsUsed[a.item]){
-      pkApplyItem(k, a.item, usedItemNotes);
-    }
-  }
-  B2.me.stagedItem = null; B2.foe.stagedItem = null;
-  if(usedItemNotes.length){
-    usedItemNotes.forEach(n => b2Log('🎒 ' + n));
-    pkRender();
-    await pkSleep(650);
-  }
-
-  // 2. speed decides who acts first (p1 wins speed ties on both clients)
-  const mySpd = (pkActive('me') || {card:{}}).card.spd || 50;
-  const foeSpd = (pkActive('foe') || {card:{}}).card.spd || 50;
-  let meFirst;
-  if(mySpd === foeSpd) meFirst = (B2.side !== 'p2');
-  else meFirst = mySpd > foeSpd;
-  const order = meFirst ? ['me','foe'] : ['foe','me'];
-
-  for(const k of order){
-    if(!B2 || B2.over) return;
-    const other = k === 'me' ? 'foe' : 'me';
-    const action = actOf(k) || { type: 'guard', item: null };
-    const att = pkActive(k), def = pkActive(other);
-    if(!att || att.fainted || !def) continue;
-
-    if(action.type === 'switch'){
-      const side = B2[k];
-      const target = side.team[action.bench];
-      if(target && !target.fainted && action.bench !== side.active){
-        side.active = action.bench;
-        b2Log(`🔄 ${k === 'me' ? 'You send' : 'Foe sends'} out <b>${esc(target.card.name)}</b>!`);
-        pkRender();
-        pkCardAnim(k, 'pk-guardfx', 600);
-        await pkSleep(600);
-      }
-      continue;
-    }
-
-    if(att.st.freeze > 0){
-      b2Log(`🧊 <b>${esc(att.card.name)}</b> is frozen solid and can't move!`);
-      pkCardAnim(k, 'pk-hit', 400);
-      await pkSleep(560);
-      continue;
-    }
-
-    if(action.type === 'guard'){
-      att.guard = 1;
-      att.energy = Math.min(PK_MAX_ENERGY, att.energy + 1);
-      const h = Math.round(att.maxHp * 0.05);
-      att.hp = Math.min(att.maxHp, att.hp + h);
-      b2Log(`🛡️ <b>${esc(att.card.name)}</b> braces (+1⚡, +${h} HP).`);
-      pkRender();
-      pkCardAnim(k, 'pk-guardfx', 600);
-      await pkSleep(560);
-      continue;
-    }
-
-    // strike or signature
-    const cost = PK_COST[action.type] || 1;
-    if(att.energy < cost){
-      att.guard = 1; att.energy = Math.min(PK_MAX_ENERGY, att.energy + 1);
-      b2Log(`🛡️ <b>${esc(att.card.name)}</b> is out of energy and braces.`);
-      pkRender();
-      await pkSleep(480);
-      continue;
-    }
-    att.energy -= cost;
-    const ab = pkAbility(att.card);
-    const isSig = action.type === 'signature';
-    let factor = isSig ? 0.85 : 1.0;
-    if(isSig && ab && ab.cat === 'empower') factor = 1.05;
-
-    pkRender();
-    pkCardAnim(k, k === 'me' ? 'pk-lunge-l' : 'pk-lunge-r', 560);
-    if(typeof SND !== 'undefined') SND.tap?.();
-    await pkSleep(260);
-
-    const notes = [];
-    const res = pkCalcDamage(att, def, factor, ab, rng, notes);
-    const label = isSig
-      ? `${esc(att.card.name)}'s <b>${esc(ab ? ab.name : 'Signature')}</b>`
-      : `${esc(att.card.name)}'s strike`;
-
-    if(res.dodged){
-      b2Log(`💨 ${label} — <b>${esc(def.card.name)}</b> dodged it!`);
-      pkRender();
-      pkCardAnim(other, 'pk-guardfx', 500);
-      pkCallout('DODGED!', '#9fe0ff');
-      await pkSleep(600);
-      continue;
-    }
-
-    const dmg = res.dmg;
-    def.hp = Math.max(0, def.hp - dmg);
-    if(isSig && ab) pkApplySignature(att, def, ab, res, rng, notes);
-
-    // reflect passive
-    const dab = pkAbility(def.card);
-    if(dab && (dab.key === 'reflect' || dab.key === 'refract') && dmg > 0){
-      const refl = Math.max(1, Math.round(dmg * 0.15));
-      att.hp = Math.max(0, att.hp - refl);
-      notes.push(`<b>${esc(def.card.name)}</b> reflects ${refl} damage back!`);
-    }
-
-    const eff = res.eff;
-    const effTxt = eff >= 1.25 ? ' — super effective!' : eff <= 0.82 ? ' — not very effective…' : '';
-    b2Log(`⚔️ ${label} hits <b>${esc(def.card.name)}</b> for <b>${dmg}</b>${res.crit ? ' (critical!)' : ''}${effTxt}`);
-    if(notes.length) notes.forEach(n => b2Log('✨ ' + n));
-
-    pkRender();
-    pkFloat(other, '-' + dmg, res.crit ? '#ffd83d' : eff >= 1.25 ? '#ff6b6b' : '#ffffff');
-    pkCardAnim(other, 'pk-hit', 450);
-    if(res.crit) pkCallout('CRITICAL HIT!', '#ffd83d');
-    else if(eff >= 1.25) pkCallout('SUPER EFFECTIVE!', '#ff8a5a');
-    else if(eff <= 0.82) pkCallout('NOT VERY EFFECTIVE…', '#8b95bd');
-    if(typeof SND !== 'undefined') SND.hit?.();
-    await pkSleep(640);
-
-    // defender fainted?
-    if(def.hp <= 0){
-      def.hp = 0; def.fainted = true; def.energy = 0; def.guard = 0; def.shield = 0;
-      b2Log(`💀 <b>${esc(def.card.name)}</b> fainted!`);
-      const dKey = other;
-      pkRender();
-      pkCardAnim(dKey, 'pk-faint', 740);
-      await pkSleep(700);
-      const out = await pkHandleFaint(dKey);
-      if(out){ await pkEndBattle(k === 'me'); return; }
-    }
-    // attacker fainted from reflect?
-    if(att.hp <= 0){
-      att.hp = 0; att.fainted = true; att.energy = 0; att.guard = 0; att.shield = 0;
-      b2Log(`💀 <b>${esc(att.card.name)}</b> fainted!`);
-      pkRender();
-      pkCardAnim(k, 'pk-faint', 740);
-      await pkSleep(700);
-      const out = await pkHandleFaint(k);
-      if(out){ await pkEndBattle(k !== 'me'); return; }
-    }
-  }
-
-  if(!B2 || B2.over) return;
-
-  // 3. end-of-turn status ticks
-  const ticks = [];
-  for(const k of [p1Key, p2Key]){
-    const f = pkActive(k);
-    if(!f || f.fainted) continue;
-    const st = f.st;
-    if(st.burn > 0){
-      const d = Math.max(1, Math.round(f.maxHp * 0.06));
-      f.hp = Math.max(0, f.hp - d); st.burn--;
-      ticks.push(`🔥 <b>${esc(f.card.name)}</b> burns for ${d}.`);
-    }
-    if(st.poison > 0){
-      const d = Math.max(1, Math.round(f.maxHp * 0.08));
-      f.hp = Math.max(0, f.hp - d); st.poison--;
-      ticks.push(`☠️ <b>${esc(f.card.name)}</b> takes ${d} poison damage.`);
-    }
-    if(st.regen > 0){
-      const h = Math.max(1, Math.round(f.maxHp * 0.07));
-      f.hp = Math.min(f.maxHp, f.hp + h); st.regen--;
-      ticks.push(`💚 <b>${esc(f.card.name)}</b> regenerates ${h} HP.`);
-    }
-    if(st.weaken > 0) st.weaken--;
-    if(st.freeze > 0) st.freeze--;
-    f.guard = 0;
-    if(f.shield > 0) f.shield--;
-  }
-  if(ticks.length){
-    ticks.forEach(n => b2Log(n));
-    pkRender();
-    await pkSleep(520);
-    for(const k of [p1Key, p2Key]){
-      const f = pkActive(k);
-      if(f && !f.fainted && f.hp <= 0){
-        f.hp = 0; f.fainted = true;
-        b2Log(`💀 <b>${esc(f.card.name)}</b> fainted!`);
-        pkRender();
-        pkCardAnim(k, 'pk-faint', 740);
-        await pkSleep(700);
-        const out = await pkHandleFaint(k);
-        if(out){ await pkEndBattle(k !== 'me'); return; }
-      }
-    }
-  }
-
-  if(!B2 || B2.over) return;
-  // 4. next turn
-  B2.turn++;
-  pkStartTurn();
-}
-
-/* ---------------- rewards / finish ---------------- */
-function b2Rewards(riskTier){
-  const tiers = { 0:{coins:100,shards:0}, 1:{coins:200,shards:1}, 2:{coins:300,shards:2}, 3:{coins:400,shards:3} };
-  return tiers[riskTier] || tiers[0];
-}
-function b2FinishMatch(won){
-  if(!B2) return;
-  document.body.classList.add(won ? 'b2win' : 'b2lose');
-  setTimeout(() => document.body.classList.remove('b2win','b2lose'), 900);
-  if(B2.online && window.DuckNet && DuckNet.match){
-    const winnerId = won ? DuckNet.me.id : (DuckNet.side === 'p1' ? DuckNet.match.p2 : DuckNet.match.p1);
-    DuckNet.finish(winnerId).catch(()=>{});
-  }
-  if(typeof logMatchLocal === 'function') logMatchLocal(B2.mode.k, won);
-
-  const reward = b2Rewards(B2.mode.riskTier || 0);
-  let rewardText = 'No reward this run.';
-  if(won){
-    S.wins++;
-    S.coins += reward.coins; S.shards = (S.shards || 0) + reward.shards;
-    if(typeof SND !== 'undefined') SND.win?.();
-    if(typeof fxBurst === 'function'){
-      fxBurst(window.innerWidth/2, window.innerHeight/2, 'fire', 30);
-      setTimeout(() => fxBurst(window.innerWidth/2, window.innerHeight/2, 'spark', 30), 150);
-    }
-    rewardText = `+${reward.coins} 💩${reward.shards > 0 ? ' +' + reward.shards + ' 💎' : ''}`;
-  } else {
-    S.losses++;
-    if(typeof SND !== 'undefined') SND.lose?.();
-  }
-  if(typeof save === 'function') save(true);
-  b2Log(`<span class="win">${won ? '🏆 Victory!' : 'Defeat.'}</span>`);
-
-  const lastMode = B2.mode, lastOnline = B2.online;
-  document.getElementById('b2EndTitle').textContent = won ? '🏆 Victory' : 'Defeat';
-  document.getElementById('b2EndTitle').className = 'b2endtitle ' + (won ? 'win' : 'lose');
-  document.getElementById('b2EndRewards').textContent = rewardText;
-  document.getElementById('b2EndPanel').style.display = 'flex';
-
-  document.getElementById('b2EndExit').onclick = () => {
-    document.getElementById('b2EndPanel').style.display = 'none';
-    b2Exit();
-  };
-  document.getElementById('b2EndRematch').onclick = () => {
-    document.getElementById('b2EndPanel').style.display = 'none';
-    if(lastOnline){ toast('Rematch needs a fresh match — searching again…'); b2Exit(); startOnline(lastMode); }
-    else { b2Exit(); b2Start(lastMode); }
-  };
-}
-function b2CardArt(card){ return pkArtOf(card); }
-
-document.addEventListener('DOMContentLoaded', () => {
-  const cc = $('#b2Concede');
-  if(cc) cc.addEventListener('click', () => {
-    if(!B2 || B2.over) return;
-    if(!confirm('Concede this match? It will count as a loss.')) return;
-    clearInterval(pkPollTimer);
-    B2.over = true; B2.busy = true;
-    b2Log('<span class="win">You conceded.</span>');
-    pkRender();
-    b2FinishMatch(false);
-  });
-});
-
-
 /* ============ CHAT ============ */
 let chatChannel = null, chatLoaded = false;
 
@@ -3256,16 +1520,6 @@ async function checkMaintenance(){
   }catch(e){ /* fail open -- never block play on a check error */ }
 }
 
-async function checkStaffTestAccess(){
-  try{
-    if(!(window.DuckSave && window.DuckSave.sb)) return;
-    const { data: { user } } = await window.DuckSave.sb.auth.getUser();
-    if(!user) return;
-    const { data } = await window.DuckSave.sb.from('staff').select('role').eq('user_id', user.id).maybeSingle();
-    if(data) $('#b2StaffLink').style.display = 'block';
-  }catch(e){ /* not staff, or check failed -- link stays hidden either way */ }
-}
-
 async function renderPremiumShop(){
   const box = $('#premiumShop');
   if(!box) return;
@@ -3315,8 +1569,9 @@ async function loadMarket(){
   shuffled.forEach(l => {
     const row = document.createElement('div');
     row.className = 'offer';
+    const seller = (Array.isArray(l.players) ? l.players[0]?.handle : l.players?.handle) || 'a player';
     row.innerHTML = `<div class="info"><b>${l.card_name}</b>` +
-      `<span>from ${l.players?.handle || 'a player'} · ${l.asking_coins||0} 💩${l.asking_shards? ' + '+l.asking_shards+' 💎':''}</span></div>`;
+      `<span>from ${seller} · ${l.asking_coins||0} 💩${l.asking_shards? ' + '+l.asking_shards+' 💎':''}</span></div>`;
     const b = document.createElement('button');
     b.className = 'mini'; b.textContent = 'Buy';
     b.onclick = async () => {
@@ -3401,7 +1656,8 @@ document.addEventListener('DOMContentLoaded', () => {
 /* ---------------- state ---------------- */
 const S = {
   coins: 500, shards: 0, packs: 3, owned: {}, itemsOwned: {}, inventory: {},
-  dex: [], items: [], ready: false, wins: 0, losses: 0, level: 1, xp: 0, tier: 'bronze'
+  dex: [], items: [], ready: false, wins: 0, losses: 0, level: 1, xp: 0, tier: 'bronze',
+  streak: 0, lastLogin: ''
 };
 const SAVE = 'duck_tcg_save_v1';
 const $ = s => document.querySelector(s);
@@ -3412,7 +1668,8 @@ function snapshot(){
           luckTier:S.luckTier||0, luckExtra:S.luckExtra||0, luckFloor:S.luckFloor||0,
           luckBoost:S.luckBoost||0, packs:S.packs, owned:S.owned, itemsOwned:S.itemsOwned||{},
           inventory:S.inventory||{}, wins:S.wins, losses:S.losses,
-          level:S.level||1, xp:S.xp||0, tier:S.tier||'bronze'};
+          level:S.level||1, xp:S.xp||0, tier:S.tier||'bronze',
+          streak:S.streak||0, lastLogin:S.lastLogin||''};
 }
 function applyState(r){
   if(!r) return;
@@ -3422,6 +1679,7 @@ function applyState(r){
   S.itemsOwned=r.itemsOwned||{}; S.inventory=r.inventory||{};
   S.wins=r.wins||0; S.losses=r.losses||0;
   S.level=r.level||1; S.xp=r.xp||0; S.tier=r.tier||'bronze';
+  S.streak=r.streak||0; S.lastLogin=r.lastLogin||'';
 }
 function save(immediate){
   if(window.DuckSave && window.DuckSave.ready){ window.DuckSave.save(snapshot(), immediate); }
@@ -3439,6 +1697,30 @@ async function load(){
   try{ applyState(JSON.parse(localStorage.getItem(SAVE))); }catch(e){}
   return {mode:'local'};
 }
+/* ---------------- daily free pack streak ---------------- */
+const DAILY_REWARD = [1,1,2,2,3,3,5];
+function dayKey(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function checkDailyStreak(){
+  const today = dayKey(new Date());
+  const prev = String(S.lastLogin||'').slice(0,10);
+  if(prev === today) return;
+  const y = new Date(); y.setDate(y.getDate()-1);
+  const continued = prev === dayKey(y);
+  S.streak = continued ? Math.min((S.streak||0)+1, 7) : 1;
+  S.lastLogin = today;
+  const reward = DAILY_REWARD[Math.min(S.streak,7)-1] || 1;
+  S.packs = (S.packs||0) + reward;
+  purse(); save(true);
+  setTimeout(()=>toast(`Day ${S.streak} streak — +${reward} free pack${reward>1?'s':''}`), 700);
+}
+function paintStreak(){
+  const el=$('#streakChip'); if(!el) return;
+  const claimed = String(S.lastLogin||'').slice(0,10) === dayKey(new Date());
+  const nextDay = Math.min((S.streak||0)+1, 7);
+  el.classList.toggle('done', claimed);
+  el.innerHTML = `🔥 <b>Day ${claimed ? (S.streak||1) : (S.streak||0)}</b> streak · ` +
+    (claimed ? `next free pack tomorrow` : `claim +${DAILY_REWARD[nextDay-1]||1} pack now`);
+}
 function paintAcct(){
   const b = $('#acctBtn'); if(!b) return;
   const who = window.DuckSave && window.DuckSave.who ? window.DuckSave.who() : null;
@@ -3452,6 +1734,7 @@ function toast(msg){
 function purse(){
   rollTo($('#coins'), S.coins|0);
   rollTo($('#shards'), S.shards|0);
+  paintStreak();
   const pk=$('#packs'); if(pk) pk.textContent=S.packs;
   const banner=$('#freePackBanner');
   if(banner){
@@ -3624,7 +1907,7 @@ function paintPacks(){
     const badge = p.guarantee>0 ? `<div class="pguar">${p.guarantee}★+ guaranteed</div>` : '';
     el.innerHTML=`<div class="ptileswatch"></div><span class="pf">${p.face}</span><div class="pn">${p.name}</div>`+
                  `<div class="pc">${p.cost} 💩</div>${badge}`;
-    el.onclick=()=>{ SND.tap(); CHOSEN=p; paintPacks(); dressPack(); paintDiff(); profLoad(); paintProfileForm(); deckLoad(); };
+    el.onclick=()=>{ SND.tap(); CHOSEN=p; paintPacks(); dressPack(); paintDiff(); profLoad(); paintProfileForm(); };
     row.appendChild(el);
   });
 }
@@ -3716,12 +1999,6 @@ function fxBurst(x, y, type, count){
   setTimeout(() => layer.remove(), 1300);
 }
 
-function fxBurstAtEl(el, type, count){
-  if(!el) return;
-  const r = el.getBoundingClientRect();
-  fxBurst(r.left + r.width/2, r.top + r.height/2, type, count);
-}
-
 function sparkBurst(n, colors){
   const b=$('#burst'); let h='';
   for(let i=0;i<n;i++){
@@ -3807,6 +2084,8 @@ function ripPack(alreadyTorn, free){
     }
     if(S.luckTier>0){ S.luckTier--; }
     if(S.luckBoost>0){ S.luckBoost=0; }
+    const gems = queue.reduce((a,d)=> a + (d.rarity>=5 ? 5 : d.rarity===4 ? 1 : 0), 0);
+    if(gems){ S.shards = (S.shards||0) + gems; setTimeout(()=>toast(`+${gems} 💎 from a big pull`), 900); }
     queue.forEach(d=>bumpPity(d.rarity>=4));
     if(window.DuckSave && window.DuckSave.sb){
       queue.forEach(d => {
@@ -3884,13 +2163,15 @@ function showNext(){
     fxBurst(rr.left+rr.width/2, rr.top+rr.height/2, 'fire', 22);
     shake(true);
     $('#reveal').classList.add('legend');
+    $('#reveal').classList.remove('rare');
   } else if(d.rarity>=4){
     SND.rare();
     sparkBurst(40,['#ff43e0','#c896ff','#ffffff']);
     $('#reveal').classList.remove('legend');
+    $('#reveal').classList.add('rare');
   } else {
     SND.flip();
-    $('#reveal').classList.remove('legend');
+    $('#reveal').classList.remove('legend','rare');
   }
   $('#rvNext').textContent = qi===queue.length-1 ? 'Keep · Finish' : 'Keep · Next';
   const mv = marketValue(d), sbv = sellbackValue(d);
@@ -3900,18 +2181,6 @@ function showNext(){
   qi++;
 }
 
-/* ---------------- element matchups (real data) ---------------- */
-const EL_MATRIX = {"tidal": {"ember": 0.45, "magma": 0.3, "ash": 0.3, "solar": 0.18, "frost": 0.1, "sand": 0.18, "static": -0.2, "venom": -0.32, "storm": -0.2, "verdant": -0.2}, "ember": {"verdant": 0.45, "frost": 0.3, "swarm": 0.3, "thorn": 0.3, "bone": 0.18, "nectar": 0.18, "glass": 0.1, "tidal": -0.32, "abyss": -0.2, "obsidian": -0.2}, "magma": {"iron": 0.45, "frost": 0.3, "glass": 0.3, "crystal": 0.3, "verdant": 0.18, "bone": 0.18, "tidal": -0.32, "abyss": -0.2}, "frost": {"verdant": 0.3, "tidal": 0.18, "venom": 0.3, "swarm": 0.3, "nectar": 0.18, "thorn": 0.18, "ember": -0.2, "magma": -0.32, "solar": -0.2}, "storm": {"tidal": 0.18, "iron": 0.3, "tech": 0.18, "swarm": 0.18, "gravity": -0.2, "void": -0.2, "sand": -0.32, "abyss": -0.2, "bone": -0.2, "obsidian": -0.2}, "static": {"tech": 0.45, "iron": 0.3, "tidal": 0.3, "mirror": 0.18, "quantum": 0.18, "sand": -0.2, "bone": -0.2, "glass": -0.2}, "verdant": {"tidal": 0.3, "sand": 0.3, "obsidian": 0.18, "gravity": 0.1, "nectar": 0.18, "ember": -0.32, "frost": -0.2, "venom": -0.2}, "thorn": {"nectar": 0.3, "verdant": 0.18, "spirit": 0.18, "blood": 0.3, "ember": -0.32, "ash": -0.2}, "venom": {"verdant": 0.3, "blood": 0.3, "nectar": 0.18, "swarm": 0.18, "tidal": 0.18, "iron": -0.2, "crystal": -0.2, "radiant": -0.2, "bone": -0.2, "frost": -0.2}, "swarm": {"verdant": 0.3, "nectar": 0.45, "blood": 0.3, "bone": 0.18, "ember": -0.32, "gale": -0.2, "frost": -0.2}, "nectar": {"spirit": 0.18, "dream": 0.3, "sonic": 0.18, "shadow": 0.3, "void": 0.18, "chrono": 0.18, "blood": 0.3, "thorn": 0.18, "venom": -0.2, "swarm": -0.32}, "iron": {"glass": 0.45, "crystal": 0.3, "bone": 0.3, "thorn": 0.3, "swarm": 0.18, "static": -0.32, "storm": -0.32, "magma": -0.2}, "obsidian": {"glass": 0.3, "crystal": 0.3, "mirror": 0.3, "bone": 0.18, "magma": -0.2, "gravity": -0.2}, "crystal": {"radiant": 0.3, "prism": 0.18, "sonic": 0.18, "void": 0.1, "iron": -0.2, "gravity": -0.32, "magma": -0.2}, "glass": {"prism": 0.3, "radiant": 0.18, "mirror": 0.18, "iron": -0.32, "gravity": -0.2, "static": 0.1}, "mirror": {"radiant": 0.45, "solar": 0.3, "prism": 0.3, "aurora": 0.18, "plasma": 0.18, "shadow": -0.2, "void": -0.2, "obsidian": -0.2}, "radiant": {"shadow": 0.45, "void": 0.3, "bone": 0.3, "blood": 0.18, "spirit": 0.18, "dream": 0.1, "mirror": -0.32, "prism": -0.2}, "solar": {"frost": 0.3, "shadow": 0.3, "lunar": 0.18, "spirit": 0.18, "verdant": 0.1, "mirror": -0.2, "tidal": -0.2, "abyss": -0.2}, "lunar": {"tidal": 0.18, "dream": 0.3, "spirit": 0.3, "chrono": 0.1, "solar": -0.2, "radiant": -0.2}, "shadow": {"spirit": 0.3, "dream": 0.3, "mirror": 0.18, "sonic": 0.18, "bone": 0.1, "radiant": -0.32, "solar": -0.2, "prism": -0.2}, "void": {"cosmic": 0.18, "quantum": 0.18, "chrono": 0.3, "rune": 0.18, "radiant": -0.2, "gravity": -0.2, "nectar": -0.2, "blood": -0.2, "prism": -0.2, "aurora": -0.2}, "gravity": {"crystal": 0.3, "glass": 0.18, "iron": 0.18, "gale": 0.3, "void": -0.2, "spirit": -0.32, "quantum": -0.2, "blood": -0.2, "cosmic": -0.2}, "cosmic": {"chrono": 0.18, "lunar": 0.18, "dream": 0.3, "rune": 0.1, "aurora": 0.1, "void": -0.32, "gravity": -0.2}, "quantum": {"chrono": 0.3, "tech": 0.3, "mirror": 0.18, "rune": 0.18, "void": -0.2, "static": -0.2}, "chrono": {"bone": 0.3, "ash": 0.3, "blood": 0.18, "spirit": 0.18, "void": -0.32, "quantum": -0.2}, "tech": {"iron": 0.18, "rune": 0.3, "spirit": 0.1, "swarm": 0.18, "static": -0.32, "storm": -0.32, "quantum": -0.2}, "rune": {"spirit": 0.3, "bone": 0.3, "dream": 0.18, "shadow": 0.18, "tech": -0.2, "void": -0.2}, "spirit": {"blood": 0.3, "bone": 0.3, "iron": 0.18, "obsidian": 0.18, "tech": 0.3, "gravity": 0.3, "sand": 0.18, "ash": 0.18, "swarm": 0.18, "radiant": -0.2, "rune": -0.2}, "bone": {"blood": 0.3, "nectar": 0.18, "verdant": 0.18, "venom": 0.3, "dream": 0.18, "tidal": 0.18, "storm": 0.18, "gale": 0.18, "iron": -0.2, "radiant": -0.32}, "blood": {"nectar": 0.3, "dream": 0.3, "shadow": 0.18, "void": 0.18, "gravity": 0.3, "chrono": 0.18, "swarm": 0.3, "verdant": 0.18, "venom": -0.32, "radiant": -0.2}, "dream": {"sonic": 0.18, "spirit": 0.18, "chrono": 0.1, "quantum": 0.1, "radiant": -0.2, "shadow": -0.2, "cosmic": -0.2}, "sonic": {"glass": 0.45, "crystal": 0.3, "mirror": 0.18, "spirit": 0.18, "swarm": 0.1, "gale": -0.2, "void": -0.32, "shadow": -0.2}, "gale": {"ash": 0.45, "sand": 0.3, "ember": 0.18, "swarm": 0.3, "sonic": 0.18, "gravity": -0.32, "iron": -0.2, "storm": -0.2}, "sand": {"tech": 0.3, "static": 0.3, "glass": 0.18, "swarm": 0.18, "verdant": -0.2, "tidal": -0.2, "gale": -0.32}, "ash": {"verdant": 0.3, "nectar": 0.3, "radiant": 0.18, "solar": 0.18, "gale": -0.32, "tidal": -0.2, "storm": -0.2}, "abyss": {"ember": 0.3, "magma": 0.3, "solar": 0.18, "radiant": 0.18, "gravity": 0.1, "storm": -0.2, "static": -0.32}, "aurora": {"shadow": 0.18, "void": 0.1, "dream": 0.18, "spirit": 0.18, "mirror": -0.2, "storm": -0.2}, "prism": {"shadow": 0.3, "void": 0.18, "mirror": 0.18, "crystal": 0.1, "glass": -0.2, "radiant": -0.2}, "plasma": {"iron": 0.3, "tech": 0.3, "crystal": 0.18, "bone": 0.18, "mirror": -0.2, "void": -0.2, "abyss": -0.2}, "frostfire": {"verdant": 0.3, "iron": 0.18, "spirit": 0.18, "glass": 0.3, "tidal": -0.2, "void": -0.2}};
-const ABILITIES = {"burn": {"name": "Burn", "text": "deals 6 damage each round"}, "freeze": {"name": "Freeze", "text": "foe loses a turn"}, "chain": {"name": "Chain", "text": "strikes twice at half power"}, "regen": {"name": "Regen", "text": "heals 8 each round"}, "wash": {"name": "Undertow", "text": "cuts foe attack by 15%"}, "warp": {"name": "Warp", "text": "dodges the first hit"}, "stun": {"name": "Stun", "text": "foe skips their opener"}, "drain": {"name": "Drain", "text": "heals for a third of damage"}, "shield": {"name": "Shield", "text": "blocks 12 of the first hit"}, "armor": {"name": "Plating", "text": "takes 20% less damage"}, "poison": {"name": "Poison", "text": "deals 9 on the final round"}, "refract": {"name": "Refract", "text": "returns 25% of damage"}, "blind": {"name": "Blind", "text": "foe misses 1 in 3"}, "erase": {"name": "Erase", "text": "ignores foe defence"}, "phase": {"name": "Phase", "text": "30% chance to avoid a hit"}, "hack": {"name": "Hack", "text": "steals 10 attack"}, "siphon": {"name": "Siphon", "text": "heals 10 per landed hit"}, "confuse": {"name": "Confuse", "text": "foe may strike itself"}, "rewind": {"name": "Rewind", "text": "undoes the worst round"}, "crush": {"name": "Crush", "text": "+30% damage, -10% speed"}, "overload": {"name": "Overload", "text": "huge crit on round three"}, "curse": {"name": "Curse", "text": "foe loses 5 defence a round"}, "reflect": {"name": "Reflect", "text": "bounces the first attack"}, "smother": {"name": "Smother", "text": "halves foe healing"}, "melt": {"name": "Melt", "text": "strips foe armour"}, "dazzle": {"name": "Dazzle", "text": "foe attacks last"}, "bleed": {"name": "Bleed", "text": "damage grows each round"}, "gust": {"name": "Gust", "text": "always strikes first"}, "split": {"name": "Split", "text": "attacks land twice in three"}, "lull": {"name": "Lull", "text": "foe attack drops each round"}, "flare": {"name": "Flare", "text": "opens with a burst"}, "pressure": {"name": "Pressure", "text": "foe speed cut by a quarter"}, "hex": {"name": "Hex", "text": "foe crits are cancelled"}, "shatter": {"name": "Shatter", "text": "ignores shields"}, "swarm": {"name": "Swarm", "text": "extra hit each round"}, "clash": {"name": "Clash", "text": "damage swings wildly"}, "spectrum": {"name": "Spectrum", "text": "rolls a random effect"}, "sharpen": {"name": "Sharpen", "text": "+10% damage each round"}, "soothe": {"name": "Soothe", "text": "heals 15 once at half health"}, "jolt": {"name": "Jolt", "text": "20% chance to double a hit"}};
-/* 1.5x so a matchup is decisive when it exists — without overriding stats,
-   since rarity is meant to stay king */
-const EL_AMP = 1.5;
-function ELB(attackEl, defendEl){
-  if(!attackEl || !defendEl) return 0;
-  const row = EL_MATRIX[attackEl];
-  if(!row) return 0;
-  return (row[defendEl] || 0) * EL_AMP;
-}
 /* ---------------- alternate art variants ---------------- */
 let VAR = null;
 function variantsFor(name){
@@ -3961,7 +2230,7 @@ function paintDiff(){
     const b = document.createElement('button');
     b.className = k === DIFF ? 'on' : '';
     b.textContent = DIFFS[k].label;
-    b.onclick = e => { e.stopPropagation(); SND.tap(); DIFF = k; paintDiff(); paintPacks(); dressPack(); profLoad(); paintProfileForm(); deckLoad(); save(); };
+    b.onclick = e => { e.stopPropagation(); SND.tap(); DIFF = k; paintDiff(); paintPacks(); dressPack(); profLoad(); paintProfileForm(); save(); };
     pick.appendChild(b);
   });
   const bar = $('#oddsBar'); bar.innerHTML = '';
@@ -4194,14 +2463,20 @@ function openViewer(d, buyInfo){
 function renderOffers(){
   const box=$('#offers'); box.innerHTML='';
   const dupes=Object.keys(S.owned).filter(n=>S.owned[n]>1);
+  const dl=$('#mkCardList');
+  if(dl) dl.innerHTML=[...new Set(Object.keys(S.owned||{})
+    .filter(k=>(S.owned[k]||0)>1).map(k=>splitKey(k)[0]))]
+    .map(n=>`<option value="${n}">`).join('');
   if(!dupes.length){
     box.innerHTML='<div class="empty" style="padding:22px 6px"><b>No duplicates yet</b>'+
       'Offers appear once you have spare ducks.</div>';
     return;
   }
+  const missing=S.dex.filter(d=>!(S.owned[d.name]>0));
   for(let i=0;i<Math.min(3,dupes.length);i++){
     const give=byName(dupes[Math.floor(Math.random()*dupes.length)]);
-    const want=S.dex[Math.floor(Math.random()*S.dex.length)];
+    const pool=missing.length?missing:S.dex;
+    const want=pool[Math.floor(Math.random()*pool.length)];
     if(!give||!want||give.name===want.name) continue;
     const row=document.createElement('div');
     row.className='offer';
@@ -4241,13 +2516,14 @@ function importCode(){
 /* ---------------- ranks ---------------- */
 const TIERS = [
   {k:'bronze',   n:'BRONZE',   need:0,    col:'#c87a3c', note:'Everyone starts here.'},
-  {k:'silver',   n:'SILVER',   need:10,   col:'#c8d2e6', note:'10 wins.'},
-  {k:'gold',     n:'GOLD',     need:30,   col:'#ffd83d', note:'30 wins — you appear on the leaderboard.'},
-  {k:'platinum', n:'PLATINUM', need:75,   col:'#9fe8ff', note:'75 wins.'},
-  {k:'diamond',  n:'DIAMOND',  need:150,  col:'#a0f0ff', note:'150 wins.'},
-  {k:'mythic',   n:'MYTHIC',   need:300,  col:'#ff43e0', note:'300 wins. Very few get here.'},
+  {k:'silver',   n:'SILVER',   need:15,   col:'#c8d2e6', note:'15 different cards collected.'},
+  {k:'gold',     n:'GOLD',     need:35,   col:'#ffd83d', note:'35 cards — you appear on the leaderboard.'},
+  {k:'platinum', n:'PLATINUM', need:70,   col:'#9fe8ff', note:'70 cards.'},
+  {k:'diamond',  n:'DIAMOND',  need:120,  col:'#a0f0ff', note:'120 cards.'},
+  {k:'mythic',   n:'MYTHIC',   need:180,  col:'#ff43e0', note:'180 cards. Very few get here.'},
 ];
 function tierOf(w){ let t=TIERS[0]; TIERS.forEach(x=>{ if(w>=x.need) t=x; }); return t; }
+function collectionSize(){ return Object.keys(S.owned||{}).filter(k=>(S.owned[k]||0)>0).length; }
 const LB_VISIBLE = 'gold';
 
 /* ---------------- profile ---------------- */
@@ -4258,12 +2534,13 @@ const PCOLS=[['#00fff2','#ff43e0','#ffd83d'],['#7850ff','#c896ff','#5ab4ff'],
 let PROF={name:'',dob:'',country:'',element:'',bio:'',title:'',col:0,avatar:'🦆'};
 function profLoad(){ try{ PROF=Object.assign(PROF,JSON.parse(localStorage.getItem(PROF_KEY))||{});}catch(e){} }
 function profSave(){ try{ localStorage.setItem(PROF_KEY,JSON.stringify(PROF)); }catch(e){} }
-function maxHp(){ return 800 + (S.level-1)*50; }
 function paintPlayerCard(){
-  const t=tierOf(S.wins), c=PCOLS[PROF.col%PCOLS.length];
+  const cards=collectionSize();
+  const t=tierOf(cards), c=PCOLS[PROF.col%PCOLS.length];
+  const next=TIERS.find(x=>x.need>cards);
+  const pct=next?Math.max(0,Math.min(100,Math.round((cards-t.need)/(next.need-t.need)*100))):100;
   const who=(window.DuckSave&&window.DuckSave.who?window.DuckSave.who():null);
   const name=PROF.name||who||'Unnamed duck';
-  const cards=Object.keys(S.owned||{}).filter(n=>S.owned[n]>0).length;
   const legends=Object.keys(S.owned||{}).filter(n=>{const d=byName(n);return d&&d.rarity>=5;}).length;
   const el=$('#playerCard');
   el.style.setProperty('--pc1',c[0]); el.style.setProperty('--pc2',c[1]); el.style.setProperty('--pc3',c[2]);
@@ -4275,14 +2552,14 @@ function paintPlayerCard(){
     `<div class="pctier" style="color:${t.col}">${t.n}</div></div>`+
     `<div class="pcbody">`+
       `<div class="pcstats">`+
-        `<div class="pcstat"><b>${S.wins}</b><span>wins</span></div>`+
-        `<div class="pcstat"><b>${S.losses}</b><span>losses</span></div>`+
         `<div class="pcstat"><b>${cards}</b><span>cards</span></div>`+
         `<div class="pcstat"><b>${legends}</b><span>5★</span></div>`+
+        `<div class="pcstat"><b>${S.packs||0}</b><span>packs</span></div>`+
+        `<div class="pcstat"><b>${S.shards||0}</b><span>shards</span></div>`+
       `</div>`+
-      `<div class="pchp"><i style="width:100%"></i></div>`+
+      `<div class="pchp"><i style="width:${pct}%"></i></div>`+
       `<div style="display:flex;justify-content:space-between;margin-top:5px;font-size:.7rem;color:var(--dim)">`+
-        `<span>HEALTH</span><span>${maxHp()} · LEVEL ${S.level}</span></div>`+
+        `<span>COLLECTION</span><span>${next ? (next.need-cards)+' TO '+next.n : 'TOP TIER'} · LEVEL ${S.level}</span></div>`+
       (PROF.bio?`<div class="pcbio">“${PROF.bio}”</div>`:'')+
       `<div class="pcmeta">`+
         (PROF.country?`<span>📍 ${PROF.country}</span>`:'')+
@@ -4334,26 +2611,6 @@ function lbStartLive(){
   refresh();
 }
 
-let battleLiveWired = false;
-function renderBattleOnline(){
-  const el = $('#battleOnlineList');
-  if(!el) return;
-  if(!presenceChannel){ el.innerHTML = '<span class="boEmpty">Connecting…</span>'; return; }
-  const myHandle = window.DuckSave && window.DuckSave.who ? window.DuckSave.who() : null;
-  const refresh = () => {
-    try{
-      const state = presenceChannel.presenceState();
-      const handles = [...new Set(Object.values(state).flat().filter(p=>p.handle).map(p=>p.handle))]
-        .filter(h => h !== myHandle);
-      el.innerHTML = handles.length
-        ? handles.map(h => `<span class="boChip"><i></i>${chatEsc(h)}</span>`).join('')
-        : '<span class="boEmpty">No one else online right now — try a practice mode, or check back soon.</span>';
-    }catch(e){}
-  };
-  if(!battleLiveWired){ battleLiveWired = true; presenceChannel.on('presence', {event:'sync'}, refresh); }
-  refresh();
-}
-
 async function renderBoard(){
   const list=$('#lbList');
   if(!(window.DuckSave && window.DuckSave.sb)){
@@ -4368,7 +2625,7 @@ async function renderBoard(){
   const myHandle = window.DuckSave.who ? window.DuckSave.who() : null;
   list.innerHTML='';
   rows.forEach((r,i)=>{
-    const t=tierOf(r.wins);
+    const t=tierOf(r.cards!=null ? r.cards : (r.value||0));
     const isMe = myHandle && r.name === myHandle;
     const podiumClass = i===0?' podium1':i===1?' podium2':i===2?' podium3':'';
     const posDisplay = i===0?'🥇':i===1?'🥈':i===2?'🥉':(i+1);
@@ -4381,15 +2638,16 @@ async function renderBoard(){
       `<div class="lbinfo"><b>${r.name}</b><span style="color:${t.col}">${t.n}</span></div>`+
       `<div class="lbval">${(r.value||0).toLocaleString()}</div></div>`;
   });
-  const t=tierOf(S.wins);
+  const myCards=collectionSize();
+  const t=tierOf(myCards);
   const onIt = rows.some(r => r.name === myHandle);
   $('#myStanding').innerHTML = onIt
-    ? `<h3>You're on the board</h3><p>Ranked <b>${t.n}</b> with ${S.wins} wins. Keep climbing.</p>`
-    : `<h3>Not on the board yet</h3><p>You're <b>${t.n}</b> with ${S.wins} wins. `+
-      `Reach <b>GOLD</b> at 30 wins and your player card goes public.</p>`;
+    ? `<h3>You're on the board</h3><p>Ranked <b>${t.n}</b> with ${myCards} cards. Keep collecting.</p>`
+    : `<h3>Not on the board yet</h3><p>You're <b>${t.n}</b> with ${myCards} cards. `+
+      `Reach <b>GOLD</b> at 35 cards and your player card goes public.</p>`;
   const tl=$('#tierList'); tl.innerHTML='';
   TIERS.forEach(x=>{
-    tl.innerHTML+=`<div class="tierrow${S.wins>=x.need?' hit':''}">`+
+    tl.innerHTML+=`<div class="tierrow${myCards>=x.need?' hit':''}">`+
       `<span class="tierdot" style="background:${x.col};color:${x.col}"></span>`+
       `<b>${x.n}</b><span>${x.note}</span></div>`;
   });
@@ -4399,346 +2657,10 @@ $$('#lbTabs button').forEach(b=>b.onclick=()=>{
   b.classList.add('on'); LB=b.dataset.lb; renderBoard();
 });
 
-/* ---------------- deck builder ---------------- */
-const DECK_RULES = {total:50, ducks:35, items:15, maxCopies:2, maxLegend:1};
-let DECK = {ducks:{}, items:{}};   // key -> count
-const DECK_KEY='duck_deck_v1';
-async function deckCloudSync(){
-  if(!(window.DuckSave && window.DuckSave.sb)) return;
-  try{
-    const { data: { user } } = await window.DuckSave.sb.auth.getUser();
-    if(!user) return;
-    const { data } = await window.DuckSave.sb.from('players').select('deck').eq('id', user.id).maybeSingle();
-    if(data && data.deck && (Object.keys(data.deck.ducks||{}).length || Object.keys(data.deck.items||{}).length)){
-      DECK = data.deck;
-      DECK.ducks = DECK.ducks || {}; DECK.items = DECK.items || {};
-      try{ localStorage.setItem(DECK_KEY, JSON.stringify(DECK)); }catch(e){}
-      if(typeof renderDeck === 'function') renderDeck();
-    }
-  }catch(e){ /* cloud sync is a nice-to-have, local copy already loaded */ }
-}
-
-function deckLoad(){ try{ DECK=JSON.parse(localStorage.getItem(DECK_KEY))||{ducks:{},items:{}}; }catch(e){ DECK={ducks:{},items:{}}; }
-  DECK.ducks=DECK.ducks||{}; DECK.items=DECK.items||{}; }
-function deckSave(){
-  try{ localStorage.setItem(DECK_KEY,JSON.stringify(DECK)); }catch(e){}
-  if(window.DuckSave && window.DuckSave.sb){
-    window.DuckSave.sb.rpc('save_my_deck', { deck_in: DECK }).catch(()=>{});
-  }
-}
-function deckCount(kind){ const o=DECK[kind]||{}; return Object.keys(o).reduce((a,k)=>a+o[k],0); }
-function deckPower(){
-  let p=0;
-  Object.keys(DECK.ducks).forEach(k=>{
-    const [n]=splitKey(k); const d=byName(n);
-    if(d) p += (d.atk+d.def+d.spd) * DECK.ducks[k];
-  });
-  Object.keys(DECK.items).forEach(k=>{
-    const it=S.items.find(x=>x.name===k);
-    if(it) p += (it.value*2) * DECK.items[k];
-  });
-  return p;
-}
-const BRACKETS=[
-  {n:'ROOKIE',   max:3000},
-  {n:'CHALLENGER',max:6500},
-  {n:'VETERAN',  max:11000},
-  {n:'ELITE',    max:17000},
-  {n:'APEX',     max:Infinity},
-];
-function bracketOf(p){ return BRACKETS.find(b=>p<=b.max) || BRACKETS[BRACKETS.length-1]; }
-function deckErrors(){
-  const e=[];
-  const dn=deckCount('ducks'), it=deckCount('items');
-  if(dn!==DECK_RULES.ducks) e.push(`${dn}/35 ducks`);
-  if(it!==DECK_RULES.items) e.push(`${it}/15 items`);
-  Object.keys(DECK.ducks).forEach(k=>{
-    const [n]=splitKey(k); const d=byName(n);
-    if(d && d.rarity>=5 && DECK.ducks[k]>DECK_RULES.maxLegend) e.push(`only 1 copy of ${n} (5★)`);
-    if(DECK.ducks[k]>DECK_RULES.maxCopies) e.push(`max 2 of ${n}`);
-  });
-  return e;
-}
-function deckReady(){ return deckErrors().length===0; }
-function ownedCount(key){ return S.owned[key]||0; }
-function canAdd(kind,key,rarity){
-  const cur=(DECK[kind][key]||0);
-  const cap = (rarity>=5) ? DECK_RULES.maxLegend : DECK_RULES.maxCopies;
-  if(cur>=cap) return 'limit';
-  if(kind==='ducks' && deckCount('ducks')>=DECK_RULES.ducks) return 'full';
-  if(kind==='items' && deckCount('items')>=DECK_RULES.items) return 'full';
-  if(kind==='ducks' && cur>=ownedCount(key)) return 'own';
-  return null;
-}
-function deckAdd(kind,key,rarity){
-  const why=canAdd(kind,key,rarity);
-  if(why==='limit'){ toast(rarity>=5?'Only 1 copy of a 5★':'Max 2 copies'); return; }
-  if(why==='full'){ toast(kind==='ducks'?'35 ducks already':'15 items already'); return; }
-  if(why==='own'){ toast("You don't own another copy"); return; }
-  DECK[kind][key]=(DECK[kind][key]||0)+1; deckSave(); SND.tap(); renderDeck();
-}
-function deckRemove(kind,key){
-  if(!DECK[kind][key]) return;
-  DECK[kind][key]--; if(DECK[kind][key]<=0) delete DECK[kind][key];
-  deckSave(); SND.tap(); renderDeck();
-}
-function autoDeck(){
-  DECK={ducks:{},items:{}};
-  const owned=Object.keys(S.owned||{}).filter(k=>S.owned[k]>0);
-  const scored=owned.map(k=>{
-    const [n]=splitKey(k); const d=byName(n);
-    return {k, d, score: d?(d.atk+d.def+d.spd):0};
-  }).filter(x=>x.d).sort((a,b)=>b.score-a.score);
-  for(const x of scored){
-    if(deckCount('ducks')>=DECK_RULES.ducks) break;
-    const cap = x.d.rarity>=5?1:2;
-    const put=Math.min(cap, S.owned[x.k], DECK_RULES.ducks-deckCount('ducks'));
-    if(put>0) DECK.ducks[x.k]=put;
-  }
-  const items=(S.items||[]).slice().sort((a,b)=>b.value-a.value);
-  for(const it of items){
-    if(deckCount('items')>=DECK_RULES.items) break;
-    const cap = it.rarity>=5?1:2;
-    const put=Math.min(cap, DECK_RULES.items-deckCount('items'));
-    if(put>0) DECK.items[it.name]=put;
-  }
-  deckSave(); renderDeck();
-  toast(deckReady()?'Deck built':'Built what it could — need more cards');
-}
-let DTAB='deck';
-function renderDeck(){
-  const dn=deckCount('ducks'), it=deckCount('items'), p=deckPower(), br=bracketOf(p);
-  $('#deckCount').textContent=`${dn+it} / 50`;
-  $('#dbDuck').style.width=Math.min(100,dn/35*100)+'%';
-  $('#dbItem').style.width=Math.min(100,it/15*100)+'%';
-  $('#dbDuckN').textContent=dn+'/35'; $('#dbItemN').textContent=it+'/15';
-  $('#deckPower').textContent=p.toLocaleString();
-  $('#deckBracket').textContent=br.n;
-  const errs=deckErrors(), ee=$('#deckErr');
-  if(errs.length){ ee.className='deckerr on'; ee.textContent='Needs: '+errs.slice(0,3).join(' · '); }
-  else { ee.className='deckerr on'; ee.style.color='#a8ffd4'; ee.textContent='✅ Legal deck — ready to battle'; }
-
-  const q=($('#deckSearch').value||'').toLowerCase();
-  const g=$('#deckGrid'); g.innerHTML='';
-  const add=(kind,key,label,img,rarity,inDeck)=>{
-    const el=document.createElement('div');
-    el.className='slot'+(inDeck?' indeck':''); el.dataset.r=rarity;
-    el.innerHTML=(img?`<img loading="lazy" src="${img}" alt="" onerror="this.outerHTML='<div class='noart5'>🧪</div>'">`
-                     :`<div class="noart5">🧪</div>`)+
-      (inDeck?`<span class="dqty">x${inDeck}</span>`:'')+
-      `<div class="cap"><span>${label}</span><b>${'★'.repeat(rarity)}</b></div>`;
-    const b=document.createElement('button');
-    b.className='addbtn'+(DTAB==='deck'?' rm':'');
-    b.textContent=DTAB==='deck'?'Remove':'Add';
-    b.onclick=()=>DTAB==='deck'?deckRemove(kind,key):deckAdd(kind,key,rarity);
-    el.appendChild(b); g.appendChild(el);
-  };
-  if(DTAB==='deck'){
-    Object.keys(DECK.ducks).sort().forEach(k=>{
-      const [n,v]=splitKey(k); const d=byName(n); if(!d) return;
-      if(q&&!n.includes(q)) return;
-      add('ducks',k,n,'cards/ducks/'+heroFor(n,v),d.rarity,DECK.ducks[k]);
-    });
-    Object.keys(DECK.items).sort().forEach(k=>{
-      const it=(S.items||[]).find(x=>x.name===k); if(!it) return;
-      if(q&&!k.toLowerCase().includes(q)) return;
-      add('items',k,k,'cards/items/'+it.art,it.rarity,DECK.items[k]);
-    });
-    if(!g.children.length) g.innerHTML='<div class="empty"><b>Deck is empty</b>Tap Auto-build, or add cards from the other tabs.</div>';
-  } else if(DTAB==='ducks'){
-    Object.keys(S.owned||{}).filter(k=>S.owned[k]>0).sort().forEach(k=>{
-      const [n,v]=splitKey(k); const d=byName(n); if(!d) return;
-      if(q&&!n.includes(q)) return;
-      add('ducks',k,n,'cards/ducks/'+heroFor(n,v),d.rarity,DECK.ducks[k]||0);
-    });
-    if(!g.children.length) g.innerHTML='<div class="empty"><b>No ducks yet</b>Rip a pack first.</div>';
-  } else {
-    (S.items||[]).forEach(it=>{
-      if(q&&!it.name.toLowerCase().includes(q)) return;
-      add('items',it.name,it.name,'cards/items/'+it.art,it.rarity,DECK.items[it.name]||0);
-    });
-  }
-}
-$$('#deckTabs button').forEach(b=>b.onclick=()=>{
-  SND.tap(); $$('#deckTabs button').forEach(x=>x.classList.remove('on'));
-  b.classList.add('on'); DTAB=b.dataset.dt; renderDeck();
-});
-$('#deckSearch').oninput=renderDeck;
-$('#autoDeck').onclick=autoDeck;
-$('#clearDeck').onclick=()=>{ DECK={ducks:{},items:{}}; deckSave(); renderDeck(); toast('Deck cleared'); };
-$('#autoDeck').onclick=autoDeck;
-$('#saveDeck').onclick=()=>{
-  deckSave();
-  if(deckReady()){ toast('Deck saved and legal'); SND.coin(); }
-  else toast('Saved, but not legal yet');
-};
-
-/* ---------------- live multiplayer ---------------- */
-let NET=false;
-async function startOnline(mode){
-  mode = mode || {k:'online', n:'ONLINE', icon:'🌐', riskTier:2, note:'Live player vs player.'};
-  if(!window.DuckNet || !DuckNet.ready()){ toast('Accounts not set up yet'); return; }
-  if(!await DuckNet.signedIn()){ toast('Sign in to play online'); location.href='auth.html'; return; }
-  const deck=myPool().slice(0,45).map(c=>({name:c.name,hero:c.hero,art:c.art,
-    atk:c.atk,def:c.def,spd:c.spd,rarity:c.rarity,theme:c.theme,isItem:!!c.isItem,
-    icon:c.icon,value:c.value,behaviour:c.behaviour,effect:c.effect,text:c.text,
-    ability:c.ability,abilityName:c.abilityName,abilityText:c.abilityText,
-    elementLabel:c.elementLabel,glow:c.glow,badge:c.badge,move:c.move,palette:c.palette}));
-  window._onlineDeck = deck;
-  toast('Looking for an opponent…');  toast('Looking for an opponent…');
-  $('#battleSetup').innerHTML=`<div class="panel"><h3>🌐 Searching…</h3>`+
-    `<p>Waiting for another player. This stays open — leave it running.</p>`+
-    `<button class="btn ghost" id="cancelNet">Cancel</button></div>`;
-  $('#cancelNet').onclick=async()=>{
-    const btn = $('#cancelNet'); if(btn){ btn.disabled = true; btn.textContent = 'Cancelling…'; }
-    try{ await DuckNet.leave(); }catch(e){}
-    location.reload();
-  };
-
-  DuckNet.onMatch=(m,side)=>{
-    NET=true;
-    const foeName = side==='p1' ? (m.p2_handle||'Opponent') : (m.p1_handle||'Opponent');
-    const foeDeck = (side==='p1' ? m.p2_deck : m.p1_deck)||[];
-    toast('Matched with '+foeName);
-    b2Start(mode, foeDeck, foeName);
-  };
-  DuckNet.onEnd=(m)=>{
-    NET=false;
-    const won = m.winner===DuckNet.me.id;
-    if(typeof B2!=='undefined' && B2 && B2.online){
-      b2Log(won?'<span class="win">🏆 You win the online match.</span>'
-               :'<span class="win">Your opponent won.</span>');
-    }else{
-      logLine(won?'<span class="win">🏆 You win the online match.</span>'
-                 :'<span class="win">Your opponent won.</span>');
-    }
-  };
-  const r=await DuckNet.find(deckPower(), (PROF.name||'duck'), deck);
-  if(r.error) toast(r.error);
-}
-
-/* ---------------- the arena ---------------- */
-const MODES=[
-  {k:'norisk',    n:'NO RISK',        icon:'🕊️', group:'bot',  riskTier:0, note:'Practice. Bragging rights only.'},
-  {k:'ranked_ai', n:'RANKED PRACTICE',icon:'🏆', group:'bot',  riskTier:3, note:'Full stakes vs AI. Cards on the line.'},
-  {k:'casual',    n:'CASUAL',         icon:'⚔️', group:'live', riskTier:1, note:'Live player vs player. Light stakes.'},
-  {k:'random',    n:'RANDOM',         icon:'🎲', group:'live', riskTier:1, note:'Random live opponent, light stakes.'},
-  {k:'ranked',    n:'RANKED',         icon:'🌐', group:'live', riskTier:3, note:'Highest stakes. Cards on the line, rank moves.'},
-];
-const RISK_LABEL = {0:'safe', 1:'⚠️ light stakes', 2:'⚠️ real stakes', 3:'⚠️⚠️ cards at risk'};
-let B=null;
-function renderModes(){
-  try{ renderBattleOnline(); }catch(e){}
-  const g=$('#modeGrid'); g.innerHTML='';
-  const groups = [
-    {key:'bot',  title:'🤖 PRACTICE — vs AI'},
-    {key:'live', title:'🌐 MULTIPLAYER — vs real players'},
-  ];
-  groups.forEach(grp=>{
-    const items = MODES.filter(m=>m.group===grp.key);
-    if(!items.length) return;
-    const hd=document.createElement('div');
-    hd.className='modeGroupHead';
-    hd.textContent=grp.title;
-    g.appendChild(hd);
-    items.forEach(m=>{
-      const el=document.createElement('div');
-      el.className='sitem';
-      el.innerHTML=`<div class="si">${m.icon}</div><b>${m.n}</b><span>${m.note}</span>`+
-        `<div class="price">${RISK_LABEL[m.riskTier||0]}</div><button>Enter</button>`;
-      el.querySelector('button').onclick=()=>{
-        if(m.group==='live') return startOnline(m);
-        b2Start(m);
-      };
-      g.appendChild(el);
-    });
-  });
-}
-function myPool(){
-  const pool=[];
-  // your saved deck first
-  Object.keys(DECK.ducks||{}).forEach(k=>{
-    const [n,v]=splitKey(k); const d=byName(n);
-    if(d) for(let i=0;i<DECK.ducks[k];i++)
-      pool.push(v?Object.assign({},d,{variant:v,hero:heroFor(n,v)}):d);
-  });
-  Object.keys(DECK.items||{}).forEach(k=>{
-    const it=(S.items||[]).find(x=>x.name===k);
-    if(it) for(let i=0;i<DECK.items[k];i++) pool.push(Object.assign({},it,{isItem:true}));
-  });
-  // no legal deck? fall back to whatever you own
-  if(pool.length<20){
-    Object.keys(S.owned||{}).filter(n=>S.owned[n]>0).forEach(k=>{
-      const [n,v]=splitKey(k); const d=byName(n);
-      if(d) pool.push(v?Object.assign({},d,{variant:v,hero:heroFor(n,v)}):d);
-    });
-    (S.items||[]).slice(0,12).forEach(it=>pool.push(Object.assign({},it,{isItem:true})));
-  }
-  return pool.sort(()=>Math.random()-0.5).slice(0,50);
-}
-function foePool(mode){
-  // opponent scales to your deck power, so brackets actually mean something
-  const target=deckPower()||6000;
-  const cap = mode.k==='ranked' ? 5 : 4;
-  const p=[];
-  for(let i=0;i<45;i++){
-    const band=S.dex.filter(d=>d.rarity<=cap);
-    p.push(band[Math.floor(Math.random()*band.length)]);
-  }
-  // trim or boost so their power lands within 15% of yours
-  const power=(arr)=>arr.reduce((a,d)=>a+d.atk+d.def+d.spd,0);
-  let guard=0;
-  while(power(p) > target*1.15 && guard++<200){
-    const i=p.findIndex(d=>d.rarity>=4); if(i<0) break;
-    const weak=S.dex.filter(d=>d.rarity<=2);
-    if(weak.length) p[i]=weak[Math.floor(Math.random()*weak.length)]; else break;
-  }
-  (S.items||[]).slice(0,10).forEach(it=>p.push(Object.assign({},it,{isItem:true})));
-  return p.sort(()=>Math.random()-0.5);
-}
-function logMatchLocal(mode,won){
-  try{
-    const h=JSON.parse(localStorage.getItem(HIST_KEY))||[];
-    h.unshift({mode,won,at:Date.now()});
-    localStorage.setItem(HIST_KEY,JSON.stringify(h.slice(0,60)));
-  }catch(e){}
-}
-function renderHistory(){
-  const box=$('#histBox'); if(!box) return;
-  let h=[]; try{ h=JSON.parse(localStorage.getItem(HIST_KEY))||[]; }catch(e){}
-  if(!h.length){ box.innerHTML='<div class="panel"><h3>Match history</h3><p>No battles yet.</p></div>'; return; }
-  const w=h.filter(x=>x.won).length;
-  box.innerHTML=`<div class="panel"><h3>Match history</h3>`+
-    `<p><b>${w}</b> wins from <b>${h.length}</b> recent battles (${Math.round(w/h.length*100)}%).</p>`+
-    h.slice(0,12).map(x=>`<div class="tierrow"><span class="tierdot" style="background:${x.won?'#3dff9e':'#ff5a5a'};color:${x.won?'#3dff9e':'#ff5a5a'}"></span>`+
-      `<b>${x.won?'WIN':'LOSS'}</b><span>${x.mode} · ${new Date(x.at).toLocaleDateString()}</span></div>`).join('')+
-    `</div>`;
-}
-
-function rollD100(who){
-  return 1 + Math.floor(Math.random()*100);
-}
-function rollPower(r){
-  if(r === 100) return {mult:1.60, tag:'CRITICAL', col:'#ffd83d'};
-  if(r === 1)   return {mult:0.40, tag:'FUMBLE',   col:'#ff5a5a'};
-  return {mult: 0.65 + (r/100)*0.70, tag:null, col:'#63f7ff'};
-}
-function logLine(html){
-  const log = $('#log');
-  if(!log) return;
-  const line = document.createElement('div');
-  line.innerHTML = html;
-  log.appendChild(line);
-  log.scrollTop = log.scrollHeight;
-}
-
 /* ---------------- wiring ---------------- */
 function renderAll(){ purse(); renderCol(); renderOffers(); renderStore();
-  if(typeof renderModes==='function') renderModes();
   if(typeof paintPlayerCard==='function') paintPlayerCard();
-  if(typeof renderBoard==='function') renderBoard();
-  if(typeof renderHistory==='function') renderHistory();
-  if(typeof renderDeck==='function') renderDeck(); }
+  if(typeof renderBoard==='function') renderBoard(); }
 
 $$('nav button').forEach(b=>b.onclick=()=>{
   $$('nav button').forEach(x=>x.classList.remove('on'));
@@ -4746,9 +2668,10 @@ $$('nav button').forEach(b=>b.onclick=()=>{
   $$('.view').forEach(v=>v.classList.remove('on'));
   $('#v-'+b.dataset.v).classList.add('on');
   document.querySelector('main').scrollTop=0;
-  if(b.dataset.v==='ranks'){ renderBoard(); renderHistory(); lbStartLive(); }
+  if(b.dataset.v==='ranks'){ renderBoard(); lbStartLive(); }
+  if(b.dataset.v==='trade'){ renderOffers(); loadMarket(); }
   if(b.dataset.v==='rip'){ try{ dressPack(); }catch(e){} }
-  if(b.dataset.v==='battle'){ try{ renderBattleOnline(); }catch(e){} }
+  if(b.dataset.v==='profile'){ try{ paintPlayerCard(); }catch(e){} }
 });
 $('#ripBtn').onclick=()=>ripPack();
 $('#packsChip')?.addEventListener('click', () => {
@@ -4777,7 +2700,7 @@ $('#rvSell').onclick=()=>{
 };
 $('#psContinue').onclick=()=>{
   SND.tap();
-  $('#reveal').classList.remove('on');
+  $('#reveal').classList.remove('on','legend','rare');
   document.body.classList.remove('in-rip');
   toast(`${queue.length} card${queue.length>1?'s':''} added`);
 };
@@ -4871,7 +2794,7 @@ function shake(big){
   sky.insertAdjacentHTML('beforeend',h);
 })();
 
-paintPacks(); dressPack(); paintDiff(); profLoad(); paintProfileForm(); deckLoad();
+paintPacks(); dressPack(); paintDiff(); profLoad(); paintProfileForm();
 $('#pfSave').onclick=()=>{ grabProfile(); toast('Profile saved'); SND.coin(); };
 
 $('#acctBtn').addEventListener('click',()=>{},{once:true});
@@ -4883,7 +2806,7 @@ $('#acctBtn').addEventListener('click',()=>{},{once:true});
         latest = (latest||'').trim();
         var mine = document.querySelector('meta[name="game-version"]');
         mine = mine ? mine.content : '';
-        if(latest && mine && latest !== mine && !B2 && !B){
+        if(latest && mine && latest !== mine){
           location.reload();
         }
       }).catch(function(){});
@@ -4893,14 +2816,13 @@ $('#acctBtn').addEventListener('click',()=>{},{once:true});
   await loadLivePrices();
   purse();
   await loadDex();
+  checkDailyStreak(); paintStreak();
   renderPremiumShop();
   loadMarket();
   renderTicker();
   renderReferral();
   startPresence();
   startKickListener();
-  checkStaffTestAccess();
-  deckCloudSync();
   renderAvatarPicker();
   if(info && info.mode === 'cloud') toast('Welcome back, ' + window.DuckSave.who());
 })();

@@ -1,7 +1,7 @@
 {
   "name": "Getting Ducked",
   "short_name": "Ducked",
-  "description": "Rip packs, collect duck cards, and battle AI or live players.",
+  "description": "Rip packs, chase rare duck cards, and build your collection.",
   "start_url": "/game.html",
   "scope": "/",
   "display": "standalone",
