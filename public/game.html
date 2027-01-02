@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="game-version" content="9f4e2c7a1d83">
+<meta name="game-version" content="4b8d2e7c9a15">
 <title>Getting Ducked</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1380,7 +1380,7 @@ document.addEventListener('DOMContentLoaded', () => {
 let MY_AVATAR = null;
 function avatarArt(duckName){
   const d = byName(duckName);
-  return d ? ('cards/ducks/'+d.hero) : 'cards/ducks/'+duckName+'_hero.png';
+  return d ? imgOf(d) : 'cards/ducks/'+duckName+'_hero.png';
 }
 async function renderAvatarPicker(){
   const grid = $('#avatarGrid'), cur = $('#avatarCurrent');
@@ -1401,7 +1401,7 @@ async function renderAvatarPicker(){
 
   const pool = (S.dex||[]).slice(0, 50);
   grid.innerHTML = pool.map(d =>
-    `<img src="cards/ducks/${d.hero}" alt="${d.name}" title="${d.name}"
+    `<img src="${imgOf(d)}" alt="${d.name}" title="${d.name}"
        class="${MY_AVATAR===d.name?'sel':''}" data-avname="${d.name}">`
   ).join('');
   grid.querySelectorAll('img').forEach(img => img.onclick = async () => {
@@ -1816,7 +1816,7 @@ function buildCard(d,big,lite){
     m2+=`<i class="mote" style="left:${(50+47*Math.cos(a)).toFixed(1)}%;top:${(50+47*Math.sin(a)).toFixed(1)}%"></i>`;}
   const L='<i class="lattice"></i>';
   const isJeep=d.kind==='jeep', isEnergy=d.kind==='energy';
-  const imgSrc=ovrUrl(d.name)||(String(d.hero||'').indexOf('data:')===0 ? d.hero : 'cards/ducks/'+d.hero);
+  const imgSrc=ovrUrl(d.name)||imgOf(d);
   const statsRow = isEnergy
     ? `<div class="dstats foilzone popin">${L}<span class="holotext">⚡ ${d.elementLabel||String(d.theme||'energy').toUpperCase()}</span></div>`
     : isJeep
@@ -1949,8 +1949,9 @@ function energySvg(d){
     '<text x="150" y="232" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="900" fill="'+c+'" letter-spacing="2">'+label+' ENERGY</text>'+
     '</svg>');
 }
-function extraCards(ducks){
+function extraCards(ducks, art){
   const out=[], seen={}, energySeen={};
+  const JA=(art&&art.jeeps)||{}, EA=(art&&art.energy)||{};
   ducks.forEach(d=>{ seen[d.name]=1; });
   ducks.forEach(d=>{
     const theme=String(d.theme||'calm').toLowerCase();
@@ -1961,7 +1962,7 @@ function extraCards(ducks){
     seen[jname]=1;
     out.push(Object.assign({}, d, {
       name:jname, kind:'jeep', duck:d.name,
-      hero:jeepSvg(d),
+      hero: JA[d.name] ? ('cards/extras/'+JA[d.name]) : jeepSvg(d),
       atk:r*5, def:r*4, spd:r*3,
       badge:ab.name, move:ab.text, icon:'🚙'
     }));
@@ -1972,7 +1973,7 @@ function extraCards(ducks){
       out.push({
         name:ename, kind:'energy', rarity:1,
         theme:theme, elementLabel:label,
-        hero:energySvg(d), palette:d.palette, glow:d.glow,
+        hero: EA[theme] ? ('cards/extras/'+EA[theme]) : energySvg(d), palette:d.palette, glow:d.glow,
         pkind:d.pkind||'twinkle', prop:'cradle', cycle:4.2,
         atk:0, def:0, spd:0, icon:'⚡', badge:'Energy',
         move:'Gives energy to a '+label+' duck.'
@@ -2004,7 +2005,9 @@ async function loadDex(){
     const rv=await fetch('cards/ducks/variants.json?t='+Date.now());
     VAR=await rv.json();
   }catch(e){ VAR=null; }
-  if(S.dex.length){ try{ S.dex=S.dex.concat(extraCards(S.dex)); }catch(e){} }
+  let EX={};
+  try{ const rx=await fetch('cards/extras/manifest.json?t='+Date.now()); if(rx.ok) EX=await rx.json(); }catch(e){}
+  if(S.dex.length){ try{ S.dex=S.dex.concat(extraCards(S.dex, EX)); }catch(e){} }
   S.ready=true;
   if(!S.dex.length){
     $('#v-rip').innerHTML='<div class="empty"><b>No ducks found yet</b>'+
@@ -2274,7 +2277,7 @@ function showNext(){
     const grid = document.getElementById('packSummaryGrid');
     grid.innerHTML = queue.map(d => {
       const rClass = d.rarity>=5 ? ' r5' : d.rarity>=4 ? ' r4' : '';
-      return `<div class="psitem${rClass}"><img src="cards/ducks/${d.hero}" alt=""></div>`;
+      return `<div class="psitem${rClass}"><img src="${imgOf(d)}" alt=""></div>`;
     }).join('');
     document.getElementById('packSummary').style.display='flex';
     renderAll(); save(true);
@@ -2349,6 +2352,7 @@ function variantMeta(v){
 const OV_KEY='duck_overrides_v1';
 let OVR={}; try{ OVR=JSON.parse(localStorage.getItem(OV_KEY))||{}; }catch(e){}
 function ovrUrl(n){ const o=OVR[n]; return o?((typeof o==='string')?o:o.url):null; }
+function imgOf(d){ const h=String((d&&d.hero)||''); return (h.indexOf('data:')===0||h.indexOf('cards/')===0) ? h : 'cards/ducks/'+h; }
 function heroFor(name, variant){
   const o=ovrUrl(name);
   if(o && !variant) return o;
@@ -2622,7 +2626,7 @@ function renderOffers(){
     if(!give||!want||give.name===want.name) continue;
     const row=document.createElement('div');
     row.className='offer';
-    row.innerHTML=`<img src="cards/ducks/${want.hero}" alt="">
+    row.innerHTML=`<img src="${imgOf(want)}" alt="">
       <div class="info"><b>${want.name}</b>
       <span>for your spare ${give.name}</span></div>`;
     const b=document.createElement('button');

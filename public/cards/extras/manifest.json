@@ -1,0 +1,13 @@
+{
+"energy": {
+"gale": "energy/gale_energy.jpg",
+"solar": "energy/solar_energy.jpg",
+"void": "energy/void_energy.jpg"
+},
+"jeeps": {
+"alpha": "jeeps/alpha_jeep.jpg",
+"antimatter": "jeeps/antimatter_jeep.jpg",
+"aurora": "jeeps/aurora_jeep.jpg",
+"bio": "jeeps/bio_jeep.jpg"
+}
+}
